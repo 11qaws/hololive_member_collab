@@ -1,6 +1,6 @@
 {
   "target": "koganei_niko",
-  "count": 1830,
+  "count": 1833,
   "entries": [
     {
       "video_id": "S0sVsWiJTcs",
@@ -35,6 +35,42 @@
       "thumbnail": "https://img.youtube.com/vi/1izBd_B1_Ld/mqdefault.jpg",
       "partner_handle": "hololive",
       "partner_name": "hololive ホロライブ - VTuber Group",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "3pjEecXBWi4",
+      "title": "【 同時視聴 】ReGLOSS先輩の AR LIVEみるぞ~🐯【虎金妃笑虎】",
+      "published_at": "20261129",
+      "url": "https://youtu.be/3pjEecXBWi4",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/3pjEecXBWi4/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "mKGPxYB55S0",
+      "title": "【 同時視聴 】ReGLOSS 先輩のAR LIVEをリオニコでみるぞ~!!【虎金妃笑虎/虎金妃笑虎】",
+      "published_at": "20261128",
+      "url": "https://youtu.be/mKGPxYB55S0",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/mKGPxYB55S0/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "R20juZiqbEk",
+      "title": "【オリジナル曲】好きにしてやる/虎金妃笑虎",
+      "published_at": "20261128",
+      "url": "https://youtu.be/R20juZiqbEk",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/R20juZiqbEk/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
       "sub_entries": [],
       "paired_self": null
     },
@@ -2836,7 +2872,7 @@
     },
     {
       "video_id": "z2gIkj-Swlo",
-      "title": "星炎 / 虎金妃笑虎 (official)",
+      "title": "【オリジナル曲】星炎 / 虎金妃笑虎",
       "published_at": "20260725",
       "url": "https://youtu.be/z2gIkj-Swlo",
       "entry_type": "stream",

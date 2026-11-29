@@ -1,6 +1,6 @@
 {
   "target": "akirose",
-  "count": 1339,
+  "count": 1340,
   "appearances": [
     {
       "video_id": "h0jykfxgmj0",
@@ -14728,6 +14728,17 @@
       "published_at": "20261122",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/OHQMiWqTiJg",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "7cbFlaw_0G0",
+      "title": "【ARK】12時間でどこまでいけるか!アキちょこ挑戦ARK!【ホロライブ/癒月ちょこ/アキロゼ】",
+      "channel_handle": "yuzuki_choco",
+      "channel_name": "Choco Ch. 癒月ちょこ",
+      "published_at": "20261128",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/7cbFlaw_0G0",
       "status": "unreviewed",
       "note": null
     }

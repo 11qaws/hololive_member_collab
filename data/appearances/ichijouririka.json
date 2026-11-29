@@ -1,6 +1,6 @@
 {
   "target": "ichijouririka",
-  "count": 1525,
+  "count": 1528,
   "appearances": [
     {
       "video_id": "RGlLewvi5i4",
@@ -16774,6 +16774,39 @@
       "published_at": "20261122",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/OHQMiWqTiJg",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "OEVnjgkzn-0",
+      "title": "【チラ見せ】ReGLOSS AR LIVE \"X-ReCHORD\" #ReGLOSS_ARLIVE",
+      "channel_handle": "hololivedev_is",
+      "channel_name": "hololive ReGLOSS",
+      "published_at": "20261117",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/OEVnjgkzn-0",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "Lxz0tn9amp8",
+      "title": "#ReGLOSS_ARLIVE  \"X-ReCHORD\" は本日開催✨ チケットは概要欄から👀  #ReGLOSS #VTuber #Shorts",
+      "channel_handle": "hololivedev_is",
+      "channel_name": "hololive ReGLOSS",
+      "published_at": "20261129",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/Lxz0tn9amp8",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "0IIHYTIPRCA",
+      "title": "#ReGLOSS_ARLIVE  \"X-ReCHORD\" はついに明日✨ 一緒に盛り上がりましょう🙌  #ReGLOSS #VTuber #Shorts",
+      "channel_handle": "hololivedev_is",
+      "channel_name": "hololive ReGLOSS",
+      "published_at": "20261128",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/0IIHYTIPRCA",
       "status": "unreviewed",
       "note": null
     }

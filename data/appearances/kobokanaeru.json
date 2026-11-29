@@ -1,6 +1,6 @@
 {
   "target": "kobokanaeru",
-  "count": 867,
+  "count": 868,
   "appearances": [
     {
       "video_id": "B8vLpzLFK-Q",
@@ -9536,6 +9536,17 @@
       "published_at": "20261123",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/gr3hePAjGgc",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "vGyY1qFPzpE",
+      "title": "NO MORE SITTING DOWN🪑, GET UP & DANCE!!!!!!!!!",
+      "channel_handle": "vestia_zeta",
+      "channel_name": "Vestia Zeta Ch. hololive",
+      "published_at": "20261128",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/vGyY1qFPzpE",
       "status": "unreviewed",
       "note": null
     }

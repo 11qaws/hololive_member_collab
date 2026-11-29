@@ -1,6 +1,6 @@
 {
   "target": "ayunda_risu",
-  "count": 1157,
+  "count": 1158,
   "appearances": [
     {
       "video_id": "1YmpbSWWDaI",
@@ -12726,6 +12726,17 @@
       "published_at": "20261126",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/kGcmjwoK_oo",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "ZPl-zFoTo3k",
+      "title": "Yuk keliling #holoshopHarajuku bersama Risu! 🛒 #jepang #travel #harajuku",
+      "channel_handle": "hololiveindonesia",
+      "channel_name": "hololive Indonesia",
+      "published_at": "20261129",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/ZPl-zFoTo3k",
       "status": "unreviewed",
       "note": null
     }

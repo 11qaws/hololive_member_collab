@@ -1,6 +1,6 @@
 {
   "target": "shishirobotan",
-  "count": 1678,
+  "count": 1679,
   "appearances": [
     {
       "video_id": "aVnsgjemlxz",
@@ -18457,6 +18457,17 @@
       "published_at": "20261125",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/TyqCKSlacLc",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "VMWwn9Ekf-c",
+      "title": "【#ねぽっくす あと1日】アイスはいつ食べたっておいしいよな🍨",
+      "channel_handle": "kazamairoha",
+      "channel_name": "Iroha ch. 風真いろは - holoX -",
+      "published_at": "20260925",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/VMWwn9Ekf-c",
       "status": "unreviewed",
       "note": null
     }

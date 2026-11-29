@@ -1,6 +1,6 @@
 {
   "target": "moricalliope",
-  "count": 1545,
+  "count": 1546,
   "appearances": [
     {
       "video_id": "b0h8kilUBQk",
@@ -16994,6 +16994,17 @@
       "published_at": "20261126",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/14spSJF0gdQ",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "cu49RD2Rx0A",
+      "title": "Check out #holoshopHarajuku with Calli! 🛒 #japan #travel #harajuku",
+      "channel_handle": "hololiveenglish",
+      "channel_name": "hololive English",
+      "published_at": "20261129",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/cu49RD2Rx0A",
       "status": "unreviewed",
       "note": null
     }

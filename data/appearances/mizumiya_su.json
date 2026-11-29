@@ -1,6 +1,6 @@
 {
   "target": "mizumiya_su",
-  "count": 1354,
+  "count": 1355,
   "appearances": [
     {
       "video_id": "cHJXLXU79Nc",
@@ -14893,6 +14893,17 @@
       "published_at": "20251204",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/ITLwwIC-WxU",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "ILqXN07MZNA",
+      "title": "【 インボキア 】呪いのボードゲームで遊びましょ★【角巻わため/ホロライブ4期生】",
+      "channel_handle": "tsunomakiwatame",
+      "channel_name": "Watame Ch. 角巻わため",
+      "published_at": "20261128",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/ILqXN07MZNA",
       "status": "unreviewed",
       "note": null
     }

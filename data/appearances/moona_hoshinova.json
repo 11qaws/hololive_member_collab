@@ -1,6 +1,6 @@
 {
   "target": "moona_hoshinova",
-  "count": 1269,
+  "count": 1270,
   "appearances": [
     {
       "video_id": "1YmpbSWWDaI",
@@ -13958,6 +13958,17 @@
       "published_at": "20261126",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/htiUtuEF59A",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "w7eiwKFyVXA",
+      "title": "Watch till the very end ! - Night Train to Nowhere Dance !",
+      "channel_handle": "holoen_erbloodflame",
+      "channel_name": "Elizabeth Rose Bloodflame Ch. hololive",
+      "published_at": "20261128",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/w7eiwKFyVXA",
       "status": "unreviewed",
       "note": null
     }

@@ -1,6 +1,6 @@
 {
   "target": "tsunomakiwatame",
-  "count": 1896,
+  "count": 1897,
   "appearances": [
     {
       "video_id": "C58svASFnvI",
@@ -20855,6 +20855,17 @@
       "published_at": "20261124",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/PhaSyPoF098",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "X-BHGI5pv-U",
+      "title": "【インボキア】呪いのボードゲームであそぶ【水宮枢/ホロライブ】",
+      "channel_handle": "mizumiya_su",
+      "channel_name": "Su Ch. 水宮枢 - FLOW GLOW",
+      "published_at": "20261128",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/X-BHGI5pv-U",
       "status": "unreviewed",
       "note": null
     }

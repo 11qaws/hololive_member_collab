@@ -1,6 +1,6 @@
 {
   "target": "aniamelfissa",
-  "count": 1560,
+  "count": 1562,
   "appearances": [
     {
       "video_id": "BADL5x3Ftzc",
@@ -17159,6 +17159,28 @@
       "published_at": "20261127",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/Jd_h_-28xM8",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "ILqXN07MZNA",
+      "title": "【 インボキア 】呪いのボードゲームで遊びましょ★【角巻わため/ホロライブ4期生】",
+      "channel_handle": "tsunomakiwatame",
+      "channel_name": "Watame Ch. 角巻わため",
+      "published_at": "20261128",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/ILqXN07MZNA",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "X-BHGI5pv-U",
+      "title": "【インボキア】呪いのボードゲームであそぶ【水宮枢/ホロライブ】",
+      "channel_handle": "mizumiya_su",
+      "channel_name": "Su Ch. 水宮枢 - FLOW GLOW",
+      "published_at": "20261128",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/X-BHGI5pv-U",
       "status": "unreviewed",
       "note": null
     }

@@ -1,6 +1,6 @@
 {
   "target": "himemoriluna",
-  "count": 1081,
+  "count": 1082,
   "appearances": [
     {
       "video_id": "BADL5x3Ftzc",
@@ -11890,6 +11890,17 @@
       "published_at": "20270312",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/nHXh0p-xEQd",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "YhFY-ilIF9E",
+      "title": "【マリカ8DX】仁義なき風船バトル🎈💥【ホロライブ/星街すいせい】",
+      "channel_handle": "hoshimachisuisei",
+      "channel_name": "Suisei Channel",
+      "published_at": "20200430",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/YhFY-ilIF9E",
       "status": "unreviewed",
       "note": null
     }

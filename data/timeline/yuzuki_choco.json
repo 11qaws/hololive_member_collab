@@ -1,6 +1,6 @@
 {
   "target": "yuzuki_choco",
-  "count": 3229,
+  "count": 3232,
   "entries": [
     {
       "video_id": "oq62Hmf6VCU",
@@ -15,6 +15,30 @@
       "paired_self": null
     },
     {
+      "video_id": "VUX-R1My_FU",
+      "title": "黎明Compass踊ってみた#踊ってみた #dance #vtuber #ホロライブ #hololive #癒月ちょこ",
+      "published_at": "20261129",
+      "url": "https://youtu.be/VUX-R1My_FU",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/VUX-R1My_FU/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "7cbFlaw_0G0",
+      "title": "【ARK】12時間でどこまでいけるか!アキちょこ挑戦ARK!【ホロライブ/癒月ちょこ/アキロゼ】",
+      "published_at": "20261128",
+      "url": "https://youtu.be/7cbFlaw_0G0",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/7cbFlaw_0G0/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
       "video_id": "xWs5eZ_TF-o",
       "title": "キスキツネ踊ってみた#踊ってみた #dance #vtuber #hololive #ホロライブ #癒月ちょこ",
       "published_at": "20261128",
@@ -23,6 +47,18 @@
       "thumbnail": "https://img.youtube.com/vi/xWs5eZ_TF-o/mqdefault.jpg",
       "partner_handle": "",
       "partner_name": "",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "67uIk1nlpZA",
+      "title": "【 ASA│Center 】12時間で文明開化RTA🦕アキちょこのARK挑戦企画!【ホロライブ/アキロゼ】",
+      "published_at": "20261128",
+      "url": "https://youtu.be/67uIk1nlpZA",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/67uIk1nlpZA/mqdefault.jpg",
+      "partner_handle": "akirose",
+      "partner_name": "アキロゼCh。Vtuber/ホロライブ所属",
       "sub_entries": [],
       "paired_self": null
     },

@@ -1,6 +1,6 @@
 {
   "target": "kaelakovalskia",
-  "count": 3015,
+  "count": 3016,
   "entries": [
     {
       "video_id": "oq62Hmf6VCU",
@@ -11,6 +11,18 @@
       "thumbnail": "https://img.youtube.com/vi/oq62Hmf6VCU/mqdefault.jpg",
       "partner_handle": "hololive",
       "partner_name": "hololive ホロライブ - VTuber Group",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "XjhYuiOnEVA",
+      "title": "【WATCH PARTY】GRAND FINAL HONOR OF KINGS NATION CLASH 2026",
+      "published_at": "20261129",
+      "url": "https://youtu.be/XjhYuiOnEVA",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/XjhYuiOnEVA/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
       "sub_entries": [],
       "paired_self": null
     },
@@ -53,7 +65,7 @@
     {
       "video_id": "qJReLF1TemQ",
       "title": "【Spelunky 2】saving animals【Coppersmith】",
-      "published_at": "20261126",
+      "published_at": "20261127",
       "url": "https://youtu.be/qJReLF1TemQ",
       "entry_type": "stream",
       "thumbnail": "https://img.youtube.com/vi/qJReLF1TemQ/mqdefault.jpg",
