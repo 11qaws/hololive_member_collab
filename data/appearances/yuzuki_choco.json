@@ -1,6 +1,6 @@
 {
   "target": "yuzuki_choco",
-  "count": 1076,
+  "count": 1078,
   "appearances": [
     {
       "video_id": "QpYSkEMJeTM",
@@ -11835,6 +11835,28 @@
       "published_at": "20261128",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/67uIk1nlpZA",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "-GJvp2_jIQM",
+      "title": "【 ASA│Center 】枠ちぎれ部分!12時間で文明開化RTA🦕アキちょこのARK挑戦企画!【ホロライブ/アキロゼ】",
+      "channel_handle": "akirose",
+      "channel_name": "アキロゼCh。Vtuber/ホロライブ所属",
+      "published_at": "20261129",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/-GJvp2_jIQM",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "mJs4Az0-GZc",
+      "title": "480【しぐれうい】完パケ",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261129",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/mJs4Az0-GZc",
       "status": "unreviewed",
       "note": null
     }

@@ -1,6 +1,6 @@
 {
   "target": "kaelakovalskia",
-  "count": 3016,
+  "count": 3018,
   "entries": [
     {
       "video_id": "oq62Hmf6VCU",
@@ -11,6 +11,18 @@
       "thumbnail": "https://img.youtube.com/vi/oq62Hmf6VCU/mqdefault.jpg",
       "partner_handle": "hololive",
       "partner_name": "hololive ホロライブ - VTuber Group",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "EzeL22G68mA",
+      "title": "【PEAK】one last ride....... true ending..... pretty please...........?【4K】",
+      "published_at": "20261129",
+      "url": "https://youtu.be/EzeL22G68mA",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/EzeL22G68mA/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
       "sub_entries": [],
       "paired_self": null
     },
@@ -27,6 +39,30 @@
       "paired_self": null
     },
     {
+      "video_id": "InECKvtnrnE",
+      "title": "【PEAK】WE'RE GOING UP UP UP IT'S OUR MOMENT",
+      "published_at": "20261129",
+      "url": "https://youtu.be/InECKvtnrnE",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/InECKvtnrnE/mqdefault.jpg",
+      "partner_handle": "kosekibijou",
+      "partner_name": "Koseki Bijou Ch. hololive",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "Jd_h_-28xM8",
+      "title": "【Dumb Ways to Build】nothing would go wrong, because OMET is back in action to build cool stuff!!!",
+      "published_at": "20261128",
+      "url": "https://youtu.be/Jd_h_-28xM8",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/Jd_h_-28xM8/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
       "video_id": "oOB_kvUv3bY",
       "title": "【Dumb Ways to Build】Omet Building Stuff【hololive holoro | Anya Melfissa】",
       "published_at": "20261128",
@@ -35,18 +71,6 @@
       "thumbnail": "https://img.youtube.com/vi/oOB_kvUv3bY/mqdefault.jpg",
       "partner_handle": "aniamelfissa",
       "partner_name": "Anya Melfissa Ch. hololive",
-      "sub_entries": [],
-      "paired_self": null
-    },
-    {
-      "video_id": "Jd_h_-28xM8",
-      "title": "【Dumb Ways to Build】nothing would go wrong, because OMET is back in action to build cool stuff!!!",
-      "published_at": "20261127",
-      "url": "https://youtu.be/Jd_h_-28xM8",
-      "entry_type": "stream",
-      "thumbnail": "https://img.youtube.com/vi/Jd_h_-28xM8/mqdefault.jpg",
-      "partner_handle": "",
-      "partner_name": "",
       "sub_entries": [],
       "paired_self": null
     },

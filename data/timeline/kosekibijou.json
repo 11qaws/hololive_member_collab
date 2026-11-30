@@ -1,6 +1,6 @@
 {
   "target": "kosekibijou",
-  "count": 2648,
+  "count": 2650,
   "entries": [
     {
       "video_id": "nHXh0p-xEQd",
@@ -23,6 +23,30 @@
       "thumbnail": "https://img.youtube.com/vi/GZQn5p_QiU1/mqdefault.jpg",
       "partner_handle": "rindo_chihaya",
       "partner_name": "Chihaya Ch. 輪堂 千速 - FLOW GLOW",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "InECKvtnrnE",
+      "title": "【PEAK】WE'RE GOING UP UP UP IT'S OUR MOMENT",
+      "published_at": "20261129",
+      "url": "https://youtu.be/InECKvtnrnE",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/InECKvtnrnE/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "EzeL22G68mA",
+      "title": "【PEAK】one last ride....... true ending..... pretty please...........?【4K】",
+      "published_at": "20261129",
+      "url": "https://youtu.be/EzeL22G68mA",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/EzeL22G68mA/mqdefault.jpg",
+      "partner_handle": "kaelakovalskia",
+      "partner_name": "Kaela Kovalskia Ch. hololive",
       "sub_entries": [],
       "paired_self": null
     },
@@ -53,7 +77,7 @@
     {
       "video_id": "0EI8lFBrbn0",
       "title": "【RESIDENT EVIL 5】I wanna punch a rock with @IRyS",
-      "published_at": "20261127",
+      "published_at": "20261128",
       "url": "https://youtu.be/0EI8lFBrbn0",
       "entry_type": "stream",
       "thumbnail": "https://img.youtube.com/vi/0EI8lFBrbn0/mqdefault.jpg",

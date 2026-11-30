@@ -1,6 +1,6 @@
 {
   "target": "juufuuteiraden",
-  "count": 959,
+  "count": 961,
   "appearances": [
     {
       "video_id": "azxyUy7t_gw",
@@ -10548,6 +10548,28 @@
       "published_at": "20261128",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/0IIHYTIPRCA",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "mCrVExul35w",
+      "title": "Gratitune",
+      "channel_handle": "hololivedev_is",
+      "channel_name": "hololive ReGLOSS",
+      "published_at": "20261129",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/mCrVExul35w",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "2WTp92X4U-Y",
+      "title": "Gratitune (Instrumental)",
+      "channel_handle": "hololivedev_is",
+      "channel_name": "hololive ReGLOSS",
+      "published_at": "20261129",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/2WTp92X4U-Y",
       "status": "unreviewed",
       "note": null
     }

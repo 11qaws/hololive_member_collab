@@ -1,6 +1,6 @@
 {
   "target": "hoshimachisuisei",
-  "count": 1500,
+  "count": 1504,
   "appearances": [
     {
       "video_id": "2qwcnPaszhA",
@@ -16499,6 +16499,50 @@
       "published_at": "20261125",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/jOD7xEtXBfE",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "EU0R3xGeOR0",
+      "title": "【マリオカート8DX】マリカしよ【水宮枢/ホロライブ】",
+      "channel_handle": "mizumiya_su",
+      "channel_name": "Su Ch. 水宮枢 - FLOW GLOW",
+      "published_at": "20261129",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/EU0R3xGeOR0",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "RtajkwPy_T0",
+      "title": "【#ホロ年末CUP2026】早速練習だ!1位勝ち抜け?!?!?!いくぞお【#輪堂千速 / #hololive #FLOWGLOW 】",
+      "channel_handle": "rindo_chihaya",
+      "channel_name": "Chihaya Ch. 輪堂 千速 - FLOW GLOW",
+      "published_at": "20261129",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/RtajkwPy_T0",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "obTwgWXANYY",
+      "title": "【#ホロ年末CUP2026】1位勝ち抜け耐久!?ヴィヴィ参戦🔥【#綺々羅々ヴィヴィ #hololive  #FLOWGLOW】",
+      "channel_handle": "kikirara_vivi",
+      "channel_name": "Vivi Ch. 綺々羅々ヴィヴィ - FLOW GLOW",
+      "published_at": "20261129",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/obTwgWXANYY",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "UcfZUp2dNPw",
+      "title": "【コラボ】1位勝ち抜けマリカ8DX!!!!!!!!ぺこ!【ホロライブ/兎田ぺこら】#ホロ年末CUP2026 練習",
+      "channel_handle": "usadapekora",
+      "channel_name": "Pekora Ch. 兎田ぺこら",
+      "published_at": "20261129",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/UcfZUp2dNPw",
       "status": "unreviewed",
       "note": null
     }

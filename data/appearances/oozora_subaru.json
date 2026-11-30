@@ -1,6 +1,6 @@
 {
   "target": "oozora_subaru",
-  "count": 2164,
+  "count": 2165,
   "appearances": [
     {
       "video_id": "_pr72KtKeXw",
@@ -23803,6 +23803,17 @@
       "published_at": "20261121",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/kP3DVAi_eXA",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "Q6mCZw30Pds",
+      "title": "≪CALL INS ・凸待ち≫ pre-live totsumachi as I hyperventilate【#RoadToREGALIA】",
+      "channel_handle": "hakosbaelz",
+      "channel_name": "Hakos Baelz Ch. hololive",
+      "published_at": "20261127",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/Q6mCZw30Pds",
       "status": "unreviewed",
       "note": null
     }

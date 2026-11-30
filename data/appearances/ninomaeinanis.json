@@ -1,6 +1,6 @@
 {
   "target": "ninomaeinanis",
-  "count": 1184,
+  "count": 1185,
   "appearances": [
     {
       "video_id": "b0h8kilUBQk",
@@ -13023,6 +13023,17 @@
       "published_at": "20261123",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/tgE4n3G6Va4",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "Q6mCZw30Pds",
+      "title": "≪CALL INS ・凸待ち≫ pre-live totsumachi as I hyperventilate【#RoadToREGALIA】",
+      "channel_handle": "hakosbaelz",
+      "channel_name": "Hakos Baelz Ch. hololive",
+      "published_at": "20261127",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/Q6mCZw30Pds",
       "status": "unreviewed",
       "note": null
     }

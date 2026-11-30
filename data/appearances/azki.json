@@ -1,6 +1,6 @@
 {
   "target": "azki",
-  "count": 1148,
+  "count": 1149,
   "appearances": [
     {
       "video_id": "BADL5x3Ftzc",
@@ -12627,6 +12627,17 @@
       "published_at": "20261126",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/rCM4qSWy1HA",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "EYDSiEYb-9Q",
+      "title": "博衣こより / 推したら引けない恋でした #姫森ルーナ #博衣こより #hololive #shorts #dance",
+      "channel_handle": "himemoriluna",
+      "channel_name": "Luna Ch. 姫森ルーナ",
+      "published_at": "20261129",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/EYDSiEYb-9Q",
       "status": "unreviewed",
       "note": null
     }

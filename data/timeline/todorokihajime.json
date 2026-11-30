@@ -1,6 +1,6 @@
 {
   "target": "todorokihajime",
-  "count": 2559,
+  "count": 2562,
   "entries": [
     {
       "video_id": "QhiKqajK5OI",
@@ -51,6 +51,18 @@
       "paired_self": null
     },
     {
+      "video_id": "LelHEcRfR44",
+      "title": "【 #ホロ年末CUP2026 】マリカ思い出すぞおお【轟はじめ】",
+      "published_at": "20261130",
+      "url": "https://youtu.be/LelHEcRfR44",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/LelHEcRfR44/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
       "video_id": "RUB0bEwTJeL",
       "title": "X-ReCHORD - ReGLOSS AR LIVE",
       "published_at": "20261129",
@@ -69,6 +81,30 @@
       "url": "https://youtu.be/Lxz0tn9amp8",
       "entry_type": "collab",
       "thumbnail": "https://img.youtube.com/vi/Lxz0tn9amp8/mqdefault.jpg",
+      "partner_handle": "hololivedev_is",
+      "partner_name": "hololive ReGLOSS",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "mCrVExul35w",
+      "title": "Gratitune",
+      "published_at": "20261129",
+      "url": "https://youtu.be/mCrVExul35w",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/mCrVExul35w/mqdefault.jpg",
+      "partner_handle": "hololivedev_is",
+      "partner_name": "hololive ReGLOSS",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "2WTp92X4U-Y",
+      "title": "Gratitune (Instrumental)",
+      "published_at": "20261129",
+      "url": "https://youtu.be/2WTp92X4U-Y",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/2WTp92X4U-Y/mqdefault.jpg",
       "partner_handle": "hololivedev_is",
       "partner_name": "hololive ReGLOSS",
       "sub_entries": [],

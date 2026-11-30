@@ -1,6 +1,6 @@
 {
   "target": "yuzuki_choco",
-  "count": 3232,
+  "count": 3236,
   "entries": [
     {
       "video_id": "oq62Hmf6VCU",
@@ -15,6 +15,30 @@
       "paired_self": null
     },
     {
+      "video_id": "qBdbSWg6UFQ",
+      "title": "MUSE踊ってみた#踊ってみた #dance #vtuber #ホロライブ #hololive #癒月ちょこ",
+      "published_at": "20261130",
+      "url": "https://youtu.be/qBdbSWg6UFQ",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/qBdbSWg6UFQ/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "o-GOzlQmpxM",
+      "title": "【ARK】12時間でどこまでいけるか!アキちょこ挑戦ARK!【ホロライブ/癒月ちょこ/アキロゼ】",
+      "published_at": "20261129",
+      "url": "https://youtu.be/o-GOzlQmpxM",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/o-GOzlQmpxM/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
       "video_id": "VUX-R1My_FU",
       "title": "黎明Compass踊ってみた#踊ってみた #dance #vtuber #ホロライブ #hololive #癒月ちょこ",
       "published_at": "20261129",
@@ -23,6 +47,30 @@
       "thumbnail": "https://img.youtube.com/vi/VUX-R1My_FU/mqdefault.jpg",
       "partner_handle": "",
       "partner_name": "",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "-GJvp2_jIQM",
+      "title": "【 ASA│Center 】枠ちぎれ部分!12時間で文明開化RTA🦕アキちょこのARK挑戦企画!【ホロライブ/アキロゼ】",
+      "published_at": "20261129",
+      "url": "https://youtu.be/-GJvp2_jIQM",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/-GJvp2_jIQM/mqdefault.jpg",
+      "partner_handle": "akirose",
+      "partner_name": "アキロゼCh。Vtuber/ホロライブ所属",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "mJs4Az0-GZc",
+      "title": "480【しぐれうい】完パケ",
+      "published_at": "20261129",
+      "url": "https://youtu.be/mJs4Az0-GZc",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/mJs4Az0-GZc/mqdefault.jpg",
+      "partner_handle": "hololive",
+      "partner_name": "hololive ホロライブ - VTuber Group",
       "sub_entries": [],
       "paired_self": null
     },

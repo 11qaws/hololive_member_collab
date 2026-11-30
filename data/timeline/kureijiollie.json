@@ -1,6 +1,6 @@
 {
   "target": "kureijiollie",
-  "count": 3511,
+  "count": 3513,
   "entries": [
     {
       "video_id": "oq62Hmf6VCU",
@@ -23,6 +23,30 @@
       "thumbnail": "https://img.youtube.com/vi/QhiKqajK5OI/mqdefault.jpg",
       "partner_handle": "hololive",
       "partner_name": "hololive ホロライブ - VTuber Group",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "5sWQyWZhHbk",
+      "title": "【EVERYONE'S TIER LIST!】 TIER LIST WITH ME!! YOU CAN TIER LIST TOO!! 【Kureiji Ollie】",
+      "published_at": "20261130",
+      "url": "https://youtu.be/5sWQyWZhHbk",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/5sWQyWZhHbk/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "r9635imd8a0",
+      "title": "RIONA'S SONGS ARE ALWAYS SO POWERFUL!! 📢❤️‍🔥 #響咲リオナ #Reverberate",
+      "published_at": "20261130",
+      "url": "https://youtu.be/r9635imd8a0",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/r9635imd8a0/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
       "sub_entries": [],
       "paired_self": null
     },

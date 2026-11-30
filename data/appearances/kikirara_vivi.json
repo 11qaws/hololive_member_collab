@@ -1,6 +1,6 @@
 {
   "target": "kikirara_vivi",
-  "count": 1417,
+  "count": 1421,
   "appearances": [
     {
       "video_id": "Mj0dkQj0AHU",
@@ -15586,6 +15586,50 @@
       "published_at": "20261127",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/BQHj3YuBJLo",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "EU0R3xGeOR0",
+      "title": "【マリオカート8DX】マリカしよ【水宮枢/ホロライブ】",
+      "channel_handle": "mizumiya_su",
+      "channel_name": "Su Ch. 水宮枢 - FLOW GLOW",
+      "published_at": "20261129",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/EU0R3xGeOR0",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "RtajkwPy_T0",
+      "title": "【#ホロ年末CUP2026】早速練習だ!1位勝ち抜け?!?!?!いくぞお【#輪堂千速 / #hololive #FLOWGLOW 】",
+      "channel_handle": "rindo_chihaya",
+      "channel_name": "Chihaya Ch. 輪堂 千速 - FLOW GLOW",
+      "published_at": "20261129",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/RtajkwPy_T0",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "UcfZUp2dNPw",
+      "title": "【コラボ】1位勝ち抜けマリカ8DX!!!!!!!!ぺこ!【ホロライブ/兎田ぺこら】#ホロ年末CUP2026 練習",
+      "channel_handle": "usadapekora",
+      "channel_name": "Pekora Ch. 兎田ぺこら",
+      "published_at": "20261129",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/UcfZUp2dNPw",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "kyyOmPWHF5I",
+      "title": "[3D LIVE CLIP] 綺々羅々ヴィヴィ💅✨ PICK-UP!!【#FG2周年】",
+      "channel_handle": "dev_is_flowglow",
+      "channel_name": "hololive FLOW GLOW",
+      "published_at": "20261129",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/kyyOmPWHF5I",
       "status": "unreviewed",
       "note": null
     }

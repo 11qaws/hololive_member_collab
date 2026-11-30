@@ -1,6 +1,6 @@
 {
   "target": "kosekibijou",
-  "count": 1582,
+  "count": 1583,
   "appearances": [
     {
       "video_id": "b0h8kilUBQk",
@@ -17401,6 +17401,17 @@
       "published_at": "20261127",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/eqlaH2wZUm4",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "EzeL22G68mA",
+      "title": "【PEAK】one last ride....... true ending..... pretty please...........?【4K】",
+      "channel_handle": "kaelakovalskia",
+      "channel_name": "Kaela Kovalskia Ch. hololive",
+      "published_at": "20261129",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/EzeL22G68mA",
       "status": "unreviewed",
       "note": null
     }

@@ -1,6 +1,6 @@
 {
   "target": "isakiriona",
-  "count": 1321,
+  "count": 1322,
   "appearances": [
     {
       "video_id": "KP63-KJkjvg",
@@ -14530,6 +14530,17 @@
       "published_at": "20261128",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/mKGPxYB55S0",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "8Z3hckUhAmA",
+      "title": "Can You Handle Our Resonance? #響咲リオナ #Reverberate",
+      "channel_handle": "moona_hoshinova",
+      "channel_name": "Moona Hoshinova hololive",
+      "published_at": "20261129",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/8Z3hckUhAmA",
       "status": "unreviewed",
       "note": null
     }
