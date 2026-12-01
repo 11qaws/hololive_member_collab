@@ -1,6 +1,6 @@
 {
   "target": "akirose",
-  "count": 1341,
+  "count": 1343,
   "appearances": [
     {
       "video_id": "h0jykfxgmj0",
@@ -14750,6 +14750,28 @@
       "published_at": "20261129",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/o-GOzlQmpxM",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "ssjtSJSSRds",
+      "title": "【 Japanese Ramen Simulator 】らぁめんがんぎまり!地獄編、開店!!!【角巻わため/ホロライブ4期生】",
+      "channel_handle": "tsunomakiwatame",
+      "channel_name": "Watame Ch. 角巻わため",
+      "published_at": "20261130",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/ssjtSJSSRds",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "slbvbIMFfd0",
+      "title": "【 Japanese Ramen Simulator 】ガンギマリ姉妹のラーメン屋に新人入ります!!!押忍!【不知火フレア/ホロライブ】",
+      "channel_handle": "shiranuiflare",
+      "channel_name": "Flare Ch. 不知火フレア",
+      "published_at": "20261201",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/slbvbIMFfd0",
       "status": "unreviewed",
       "note": null
     }

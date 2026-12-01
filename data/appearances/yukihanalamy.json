@@ -1,6 +1,6 @@
 {
   "target": "yukihanalamy",
-  "count": 1418,
+  "count": 1419,
   "appearances": [
     {
       "video_id": "aVnsgjemlxz",
@@ -15597,6 +15597,17 @@
       "published_at": "20261129",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/EYDSiEYb-9Q",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "QRKq_qQZz90",
+      "title": "【#ホロdbd】みんなで遊ぶ!!!!!【ころね支店】",
+      "channel_handle": "inugamikorone",
+      "channel_name": "Korone Ch. 戌神ころね",
+      "published_at": "20261201",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/QRKq_qQZz90",
       "status": "unreviewed",
       "note": null
     }

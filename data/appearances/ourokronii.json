@@ -1,6 +1,6 @@
 {
   "target": "ourokronii",
-  "count": 1090,
+  "count": 1092,
   "appearances": [
     {
       "video_id": "u5ice9Ud8Rk",
@@ -11989,6 +11989,28 @@
       "published_at": "20261128",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/lmaBQ4s9loY",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "lCjMv4SKgnU",
+      "title": "【#Baelz1stConcert】Hakos Baelz 1st Concert \"REGALIA\" WATCHALONG!!",
+      "channel_handle": "irys",
+      "channel_name": "IRyS Ch. hololive",
+      "published_at": "20261130",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/lCjMv4SKgnU",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "i0Q_8wTaa90",
+      "title": "【PEAK】PIZZATIME IS PEAK",
+      "channel_handle": "holoen_raorapanthera",
+      "channel_name": "Raora Panthera Ch. hololive",
+      "published_at": "20261130",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/i0Q_8wTaa90",
       "status": "unreviewed",
       "note": null
     }

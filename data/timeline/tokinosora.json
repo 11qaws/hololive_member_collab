@@ -1,6 +1,6 @@
 {
   "target": "tokinosora",
-  "count": 3301,
+  "count": 3304,
   "entries": [
     {
       "video_id": "5yM0sRU5Oz-",
@@ -21,6 +21,42 @@
       "url": "https://youtu.be/QhiKqajK5OI",
       "entry_type": "collab",
       "thumbnail": "https://img.youtube.com/vi/QhiKqajK5OI/mqdefault.jpg",
+      "partner_handle": "hololive",
+      "partner_name": "hololive ホロライブ - VTuber Group",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "0YJgrg9Cgsc",
+      "title": "【振り返り配信】Grand Reception~感謝を込めた招待状~【ときのそら/ホロライブ】",
+      "published_at": "20261201",
+      "url": "https://youtu.be/0YJgrg9Cgsc",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/0YJgrg9Cgsc/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "A99vK86qejw",
+      "title": "# 5【ネタバレあり】ほの暮しの庭【ときのそら/ホロライブ】",
+      "published_at": "20261130",
+      "url": "https://youtu.be/A99vK86qejw",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/A99vK86qejw/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "XtoHLujLDTA",
+      "title": "面白くなくたって笑うんだよwww #hololive #ホロライブ #一発ギャグ #フラグ",
+      "published_at": "20261130",
+      "url": "https://youtu.be/XtoHLujLDTA",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/XtoHLujLDTA/mqdefault.jpg",
       "partner_handle": "hololive",
       "partner_name": "hololive ホロライブ - VTuber Group",
       "sub_entries": [],

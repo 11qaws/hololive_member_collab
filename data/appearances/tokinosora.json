@@ -1,6 +1,6 @@
 {
   "target": "tokinosora",
-  "count": 877,
+  "count": 878,
   "appearances": [
     {
       "video_id": "lKd07PQLCLM",
@@ -9646,6 +9646,17 @@
       "published_at": "20270313",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/QhiKqajK5OI",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "XtoHLujLDTA",
+      "title": "面白くなくたって笑うんだよwww #hololive #ホロライブ #一発ギャグ #フラグ",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261130",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/XtoHLujLDTA",
       "status": "unreviewed",
       "note": null
     }

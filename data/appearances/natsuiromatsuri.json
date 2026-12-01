@@ -1,6 +1,6 @@
 {
   "target": "natsuiromatsuri",
-  "count": 1570,
+  "count": 1571,
   "appearances": [
     {
       "video_id": "h7XYjbvnoHc",
@@ -17269,6 +17269,17 @@
       "published_at": "20261125",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/yBdS6AO98Fs",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "k9fiQdutYW8",
+      "title": "モテる人のコミュニケーション術 #hololive #ホロライブ #諸説",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261201",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/k9fiQdutYW8",
       "status": "unreviewed",
       "note": null
     }

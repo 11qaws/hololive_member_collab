@@ -1,6 +1,6 @@
 {
   "target": "takanelui",
-  "count": 1551,
+  "count": 1553,
   "appearances": [
     {
       "video_id": "zbaD2v5FtvQ",
@@ -17060,6 +17060,28 @@
       "published_at": "20261129",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/RTHN2eQiC60",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "Ha4ArnawPqw",
+      "title": "新世界 / 秘密結社holoX - cover",
+      "channel_handle": "ladarknesss",
+      "channel_name": "Laplus ch. ラプラス・ダークネス - holoX -",
+      "published_at": "20261201",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/Ha4ArnawPqw",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "dXiIcu8V9GQ",
+      "title": "【3D】holoXみんなで初めてのカラオケ配信!#SSholoX 【ラプラス・ダークネス/ホロライブ】",
+      "channel_handle": "ladarknesss",
+      "channel_name": "Laplus ch. ラプラス・ダークネス - holoX -",
+      "published_at": "20261126",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/dXiIcu8V9GQ",
       "status": "unreviewed",
       "note": null
     }

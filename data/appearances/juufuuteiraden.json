@@ -1,6 +1,6 @@
 {
   "target": "juufuuteiraden",
-  "count": 961,
+  "count": 962,
   "appearances": [
     {
       "video_id": "azxyUy7t_gw",
@@ -10570,6 +10570,17 @@
       "published_at": "20261129",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/2WTp92X4U-Y",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "FHGrMIorT1A",
+      "title": "ReGLOSSの新曲Gratituneが本日リリース🎉 4人のダンスをお届け✨ #ReGLOSS #Gratitune #VTuber #Shorts",
+      "channel_handle": "hololivedev_is",
+      "channel_name": "hololive ReGLOSS",
+      "published_at": "20261130",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/FHGrMIorT1A",
       "status": "unreviewed",
       "note": null
     }

@@ -1,6 +1,6 @@
 {
   "target": "ninomaeinanis",
-  "count": 1185,
+  "count": 1187,
   "appearances": [
     {
       "video_id": "b0h8kilUBQk",
@@ -13034,6 +13034,28 @@
       "published_at": "20261127",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/Q6mCZw30Pds",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "XSus1owhvgk",
+      "title": "【Elden Ring: Nightreign】weathering the storm with friends!! #calliolive",
+      "channel_handle": "moricalliope",
+      "channel_name": "Mori Calliope Ch. hololive",
+      "published_at": "20261130",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/XSus1owhvgk",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "lCjMv4SKgnU",
+      "title": "【#Baelz1stConcert】Hakos Baelz 1st Concert \"REGALIA\" WATCHALONG!!",
+      "channel_handle": "irys",
+      "channel_name": "IRyS Ch. hololive",
+      "published_at": "20261130",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/lCjMv4SKgnU",
       "status": "unreviewed",
       "note": null
     }

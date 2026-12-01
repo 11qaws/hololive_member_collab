@@ -1,6 +1,6 @@
 {
   "target": "rindo_chihaya",
-  "count": 1495,
+  "count": 1496,
   "appearances": [
     {
       "video_id": "Mj0dkQj0AHU",
@@ -16444,6 +16444,17 @@
       "published_at": "20261128",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/vPkjayFxukU",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "QRKq_qQZz90",
+      "title": "【#ホロdbd】みんなで遊ぶ!!!!!【ころね支店】",
+      "channel_handle": "inugamikorone",
+      "channel_name": "Korone Ch. 戌神ころね",
+      "published_at": "20261201",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/QRKq_qQZz90",
       "status": "unreviewed",
       "note": null
     }

@@ -1,6 +1,6 @@
 {
   "target": "kazamairoha",
-  "count": 1106,
+  "count": 1109,
   "appearances": [
     {
       "video_id": "h0jykfxgmj0",
@@ -12165,6 +12165,39 @@
       "published_at": "20260921",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/4F0uBccaTcc",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "Ha4ArnawPqw",
+      "title": "新世界 / 秘密結社holoX - cover",
+      "channel_handle": "ladarknesss",
+      "channel_name": "Laplus ch. ラプラス・ダークネス - holoX -",
+      "published_at": "20261201",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/Ha4ArnawPqw",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "dXiIcu8V9GQ",
+      "title": "【3D】holoXみんなで初めてのカラオケ配信!#SSholoX 【ラプラス・ダークネス/ホロライブ】",
+      "channel_handle": "ladarknesss",
+      "channel_name": "Laplus ch. ラプラス・ダークネス - holoX -",
+      "published_at": "20261126",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/dXiIcu8V9GQ",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "9ukmchPlCS8",
+      "title": "いろはちゃんにぶりっ子ダンスを教えてみた! #shorts #SSholoX #hololive #博衣こより #風真いろは #dance #踊ってみた #ダンス #ホロライブ #RISING酸",
+      "channel_handle": "hakuikoyori",
+      "channel_name": "Koyori ch. 博衣こより - holoX -",
+      "published_at": "20261130",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/9ukmchPlCS8",
       "status": "unreviewed",
       "note": null
     }

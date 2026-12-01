@@ -1,6 +1,6 @@
 {
   "target": "todorokihajime",
-  "count": 2562,
+  "count": 2565,
   "entries": [
     {
       "video_id": "QhiKqajK5OI",
@@ -51,6 +51,18 @@
       "paired_self": null
     },
     {
+      "video_id": "jHWhAXMydxE",
+      "title": "枠立てなおし【 #ホロ年末CUP2026 】マリカ思い出すぞおお【轟はじめ】",
+      "published_at": "20261130",
+      "url": "https://youtu.be/jHWhAXMydxE",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/jHWhAXMydxE/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
       "video_id": "LelHEcRfR44",
       "title": "【 #ホロ年末CUP2026 】マリカ思い出すぞおお【轟はじめ】",
       "published_at": "20261130",
@@ -59,6 +71,30 @@
       "thumbnail": "https://img.youtube.com/vi/LelHEcRfR44/mqdefault.jpg",
       "partner_handle": "",
       "partner_name": "",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "0MKqdGgfRBM",
+      "title": "【同時視聴】ぶんしゅぴで\"REGALIA\" #Baelz1stConcert【水宮枢/ホロライブ】",
+      "published_at": "20261130",
+      "url": "https://youtu.be/0MKqdGgfRBM",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/0MKqdGgfRBM/mqdefault.jpg",
+      "partner_handle": "mizumiya_su",
+      "partner_name": "Su Ch. 水宮枢 - FLOW GLOW",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "FHGrMIorT1A",
+      "title": "ReGLOSSの新曲Gratituneが本日リリース🎉 4人のダンスをお届け✨ #ReGLOSS #Gratitune #VTuber #Shorts",
+      "published_at": "20261130",
+      "url": "https://youtu.be/FHGrMIorT1A",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/FHGrMIorT1A/mqdefault.jpg",
+      "partner_handle": "hololivedev_is",
+      "partner_name": "hololive ReGLOSS",
       "sub_entries": [],
       "paired_self": null
     },

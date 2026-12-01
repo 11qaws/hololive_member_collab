@@ -1,6 +1,6 @@
 {
   "target": "moricalliope",
-  "count": 1546,
+  "count": 1548,
   "appearances": [
     {
       "video_id": "b0h8kilUBQk",
@@ -17005,6 +17005,28 @@
       "published_at": "20261129",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/cu49RD2Rx0A",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "lCjMv4SKgnU",
+      "title": "【#Baelz1stConcert】Hakos Baelz 1st Concert \"REGALIA\" WATCHALONG!!",
+      "channel_handle": "irys",
+      "channel_name": "IRyS Ch. hololive",
+      "published_at": "20261130",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/lCjMv4SKgnU",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "Dp2HMK5eHgo",
+      "title": "Yes… marshmallow  body///////",
+      "channel_handle": "koganei_niko",
+      "channel_name": "Niko Ch. 虎金妃笑虎 - FLOW GLOW",
+      "published_at": "20261130",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/Dp2HMK5eHgo",
       "status": "unreviewed",
       "note": null
     }

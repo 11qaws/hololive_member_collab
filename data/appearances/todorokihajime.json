@@ -1,6 +1,6 @@
 {
   "target": "todorokihajime",
-  "count": 1333,
+  "count": 1335,
   "appearances": [
     {
       "video_id": "gxCeSioT-W8",
@@ -14662,6 +14662,28 @@
       "published_at": "20261129",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/2WTp92X4U-Y",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "0MKqdGgfRBM",
+      "title": "【同時視聴】ぶんしゅぴで\"REGALIA\" #Baelz1stConcert【水宮枢/ホロライブ】",
+      "channel_handle": "mizumiya_su",
+      "channel_name": "Su Ch. 水宮枢 - FLOW GLOW",
+      "published_at": "20261130",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/0MKqdGgfRBM",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "FHGrMIorT1A",
+      "title": "ReGLOSSの新曲Gratituneが本日リリース🎉 4人のダンスをお届け✨ #ReGLOSS #Gratitune #VTuber #Shorts",
+      "channel_handle": "hololivedev_is",
+      "channel_name": "hololive ReGLOSS",
+      "published_at": "20261130",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/FHGrMIorT1A",
       "status": "unreviewed",
       "note": null
     }

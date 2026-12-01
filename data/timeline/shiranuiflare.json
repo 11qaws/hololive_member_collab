@@ -1,6 +1,6 @@
 {
   "target": "shiranuiflare",
-  "count": 4000,
+  "count": 4003,
   "entries": [
     {
       "video_id": "5yM0sRU5Oz-",
@@ -23,6 +23,42 @@
       "thumbnail": "https://img.youtube.com/vi/QhiKqajK5OI/mqdefault.jpg",
       "partner_handle": "hololive",
       "partner_name": "hololive ホロライブ - VTuber Group",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "slbvbIMFfd0",
+      "title": "【 Japanese Ramen Simulator 】ガンギマリ姉妹のラーメン屋に新人入ります!!!押忍!【不知火フレア/ホロライブ】",
+      "published_at": "20261201",
+      "url": "https://youtu.be/slbvbIMFfd0",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/slbvbIMFfd0/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "qEApjIBRSr0",
+      "title": "【Japanese Ramen Simulator 】らぁ麺がんぎまり!地獄級を超えられるのか!? ホロライブ/アキロゼ】",
+      "published_at": "20261201",
+      "url": "https://youtu.be/qEApjIBRSr0",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/qEApjIBRSr0/mqdefault.jpg",
+      "partner_handle": "akirose",
+      "partner_name": "アキロゼCh。Vtuber/ホロライブ所属",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "ssjtSJSSRds",
+      "title": "【 Japanese Ramen Simulator 】らぁめんがんぎまり!地獄編、開店!!!【角巻わため/ホロライブ4期生】",
+      "published_at": "20261130",
+      "url": "https://youtu.be/ssjtSJSSRds",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/ssjtSJSSRds/mqdefault.jpg",
+      "partner_handle": "tsunomakiwatame",
+      "partner_name": "Watame Ch. 角巻わため",
       "sub_entries": [],
       "paired_self": null
     },

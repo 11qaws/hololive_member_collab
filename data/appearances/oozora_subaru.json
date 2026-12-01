@@ -1,6 +1,6 @@
 {
   "target": "oozora_subaru",
-  "count": 2165,
+  "count": 2166,
   "appearances": [
     {
       "video_id": "_pr72KtKeXw",
@@ -23814,6 +23814,17 @@
       "published_at": "20261127",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/Q6mCZw30Pds",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "eAyAbFoKKeU",
+      "title": "猫の雑談 ~12月~",
+      "channel_handle": "nekomataokayu",
+      "channel_name": "Okayu Ch. 猫又おかゆ",
+      "published_at": "20261130",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/eAyAbFoKKeU",
       "status": "unreviewed",
       "note": null
     }

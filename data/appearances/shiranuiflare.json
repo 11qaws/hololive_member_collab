@@ -1,6 +1,6 @@
 {
   "target": "shiranuiflare",
-  "count": 1635,
+  "count": 1637,
   "appearances": [
     {
       "video_id": "BADL5x3Ftzc",
@@ -17984,6 +17984,28 @@
       "published_at": "20261126",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/bj5mJL7r-jw",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "ssjtSJSSRds",
+      "title": "【 Japanese Ramen Simulator 】らぁめんがんぎまり!地獄編、開店!!!【角巻わため/ホロライブ4期生】",
+      "channel_handle": "tsunomakiwatame",
+      "channel_name": "Watame Ch. 角巻わため",
+      "published_at": "20261130",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/ssjtSJSSRds",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "qEApjIBRSr0",
+      "title": "【Japanese Ramen Simulator 】らぁ麺がんぎまり!地獄級を超えられるのか!? ホロライブ/アキロゼ】",
+      "channel_handle": "akirose",
+      "channel_name": "アキロゼCh。Vtuber/ホロライブ所属",
+      "published_at": "20261201",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/qEApjIBRSr0",
       "status": "unreviewed",
       "note": null
     }

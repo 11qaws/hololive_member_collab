@@ -1,6 +1,6 @@
 {
   "target": "fuwawa_abyssgard",
-  "count": 1267,
+  "count": 1268,
   "appearances": [
     {
       "video_id": "BADL5x3Ftzc",
@@ -13936,6 +13936,17 @@
       "published_at": "20261127",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/Q6mCZw30Pds",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "lCjMv4SKgnU",
+      "title": "【#Baelz1stConcert】Hakos Baelz 1st Concert \"REGALIA\" WATCHALONG!!",
+      "channel_handle": "irys",
+      "channel_name": "IRyS Ch. hololive",
+      "published_at": "20261130",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/lCjMv4SKgnU",
       "status": "unreviewed",
       "note": null
     }

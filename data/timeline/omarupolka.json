@@ -1,6 +1,6 @@
 {
   "target": "omarupolka",
-  "count": 4655,
+  "count": 4657,
   "entries": [
     {
       "video_id": "QhiKqajK5OI",
@@ -23,6 +23,30 @@
       "thumbnail": "https://img.youtube.com/vi/nHXh0p-xEQd/mqdefault.jpg",
       "partner_handle": "hololive",
       "partner_name": "hololive ホロライブ - VTuber Group",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "U7WZj9_rbN8",
+      "title": "【3号、卵買ってきて!】AIくん、お使いをしてほしんだけど・・・・・・・【尾丸ポルカ/ホロライブ】",
+      "published_at": "20261201",
+      "url": "https://youtu.be/U7WZj9_rbN8",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/U7WZj9_rbN8/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "3qOG4Sc6cm8",
+      "title": "【雑談】体調不良からただいま~!今月が終わっちゃうよおおおお!【尾丸ポルカ/ホロライブ】",
+      "published_at": "20261130",
+      "url": "https://youtu.be/3qOG4Sc6cm8",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/3qOG4Sc6cm8/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
       "sub_entries": [],
       "paired_self": null
     },

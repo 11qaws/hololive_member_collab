@@ -1,6 +1,6 @@
 {
   "target": "azki",
-  "count": 1149,
+  "count": 1150,
   "appearances": [
     {
       "video_id": "BADL5x3Ftzc",
@@ -12638,6 +12638,17 @@
       "published_at": "20261129",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/EYDSiEYb-9Q",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "i4VdhnekJGM",
+      "title": "KOI~ KOI~ KOREKOSO KOI~❤︎ // Oshitara Hikenai Koideshita by KoZMy #推したら引けない恋でした #博衣こより",
+      "channel_handle": "kureijiollie",
+      "channel_name": "Kureiji Ollie Ch. hololive",
+      "published_at": "20261201",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/i4VdhnekJGM",
       "status": "unreviewed",
       "note": null
     }

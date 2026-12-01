@@ -1,6 +1,6 @@
 {
   "target": "koganei_niko",
-  "count": 1833,
+  "count": 1835,
   "entries": [
     {
       "video_id": "S0sVsWiJTcs",
@@ -35,6 +35,30 @@
       "thumbnail": "https://img.youtube.com/vi/1izBd_B1_Ld/mqdefault.jpg",
       "partner_handle": "hololive",
       "partner_name": "hololive ホロライブ - VTuber Group",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "k9fiQdutYW8",
+      "title": "モテる人のコミュニケーション術 #hololive #ホロライブ #諸説",
+      "published_at": "20261201",
+      "url": "https://youtu.be/k9fiQdutYW8",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/k9fiQdutYW8/mqdefault.jpg",
+      "partner_handle": "hololive",
+      "partner_name": "hololive ホロライブ - VTuber Group",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "Dp2HMK5eHgo",
+      "title": "Yes… marshmallow  body///////",
+      "published_at": "20261130",
+      "url": "https://youtu.be/Dp2HMK5eHgo",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/Dp2HMK5eHgo/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
       "sub_entries": [],
       "paired_self": null
     },

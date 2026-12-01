@@ -1,6 +1,6 @@
 {
   "target": "holoen_gigimurin",
-  "count": 971,
+  "count": 972,
   "appearances": [
     {
       "video_id": "b0h8kilUBQk",
@@ -10680,6 +10680,17 @@
       "published_at": "20261117",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/wOompxCQgCQ",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "GqZ_hS2HyNw",
+      "title": "the betrayal of gigi murin #holodori #hololive #vtuber #anime #animation",
+      "channel_handle": "moricalliope",
+      "channel_name": "Mori Calliope Ch. hololive",
+      "published_at": "20261130",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/GqZ_hS2HyNw",
       "status": "unreviewed",
       "note": null
     }
