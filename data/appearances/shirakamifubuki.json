@@ -1,6 +1,6 @@
 {
   "target": "shirakamifubuki",
-  "count": 3587,
+  "count": 3588,
   "appearances": [
     {
       "video_id": "wICLEm3Og28",
@@ -39456,6 +39456,17 @@
       "published_at": "20261128",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/xWhRN8TMgx8",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "aGawvrTmWmU",
+      "title": "二度とやらん #ホロぐら #hololive #ホロライブ",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261202",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/aGawvrTmWmU",
       "status": "unreviewed",
       "note": null
     }

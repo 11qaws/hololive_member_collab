@@ -1,6 +1,6 @@
 {
   "target": "oozora_subaru",
-  "count": 2166,
+  "count": 2167,
   "appearances": [
     {
       "video_id": "_pr72KtKeXw",
@@ -23825,6 +23825,17 @@
       "published_at": "20261130",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/eAyAbFoKKeU",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "Mpa8iCQxE2o",
+      "title": "【告知あり】深夜逆凸!まだ起きてますか!寝る前におやすみ聞かせてください!!!!【ホロライブ/癒月ちょこ】",
+      "channel_handle": "yuzuki_choco",
+      "channel_name": "Choco Ch. 癒月ちょこ",
+      "published_at": "20261202",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/Mpa8iCQxE2o",
       "status": "unreviewed",
       "note": null
     }

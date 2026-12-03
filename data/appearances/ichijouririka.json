@@ -1,6 +1,6 @@
 {
   "target": "ichijouririka",
-  "count": 1531,
+  "count": 1534,
   "appearances": [
     {
       "video_id": "RGlLewvi5i4",
@@ -16840,6 +16840,39 @@
       "published_at": "20261130",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/FHGrMIorT1A",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "pg1r_50xWDs",
+      "title": "【言い訳キング】この中に言い訳がうまい人はいるのか!?【ホロライブ/夏色まつり】",
+      "channel_handle": "natsuiromatsuri",
+      "channel_name": "Matsuri Channel 夏色まつり",
+      "published_at": "20261202",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/pg1r_50xWDs",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "0Q7KYPiZy8w",
+      "title": "She eats RAW spaghetti??!?",
+      "channel_handle": "holoen_raorapanthera",
+      "channel_name": "Raora Panthera Ch. hololive",
+      "published_at": "20261201",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/0Q7KYPiZy8w",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "c_eEe4tdMnA",
+      "title": "ReGLOSS Station 1.0",
+      "channel_handle": "hololivedev_is",
+      "channel_name": "hololive ReGLOSS",
+      "published_at": "20261121",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/c_eEe4tdMnA",
       "status": "unreviewed",
       "note": null
     }

@@ -1,6 +1,6 @@
 {
   "target": "ichijouririka",
-  "count": 2958,
+  "count": 2962,
   "entries": [
     {
       "video_id": "nHXh0p-xEQd",
@@ -39,14 +39,50 @@
       "paired_self": null
     },
     {
+      "video_id": "Z4zpo7QLIdQ",
+      "title": "【完全初見】やばいよ!!そろそろ宝石コンプしちゃうよ!?!✨ With ゼルダの伝説 時のオカリナ part9【一条莉々華/hololive ReGLOSS】",
+      "published_at": "20261202",
+      "url": "https://youtu.be/Z4zpo7QLIdQ",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/Z4zpo7QLIdQ/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
       "video_id": "k-YDNfLXAoU",
       "title": "(この妖精 うるさいなぁ⋯)【#一条莉々華の限界飯】",
-      "published_at": "20261201",
+      "published_at": "20261202",
       "url": "https://youtu.be/k-YDNfLXAoU",
       "entry_type": "stream",
       "thumbnail": "https://img.youtube.com/vi/k-YDNfLXAoU/mqdefault.jpg",
       "partner_handle": "",
       "partner_name": "",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "pg1r_50xWDs",
+      "title": "【言い訳キング】この中に言い訳がうまい人はいるのか!?【ホロライブ/夏色まつり】",
+      "published_at": "20261202",
+      "url": "https://youtu.be/pg1r_50xWDs",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/pg1r_50xWDs/mqdefault.jpg",
+      "partner_handle": "natsuiromatsuri",
+      "partner_name": "Matsuri Channel 夏色まつり",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "0Q7KYPiZy8w",
+      "title": "She eats RAW spaghetti??!?",
+      "published_at": "20261201",
+      "url": "https://youtu.be/0Q7KYPiZy8w",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/0Q7KYPiZy8w/mqdefault.jpg",
+      "partner_handle": "holoen_raorapanthera",
+      "partner_name": "Raora Panthera Ch. hololive",
       "sub_entries": [],
       "paired_self": null
     },
@@ -179,6 +215,18 @@
       "thumbnail": "https://img.youtube.com/vi/OHQMiWqTiJg/mqdefault.jpg",
       "partner_handle": "hololive",
       "partner_name": "hololive ホロライブ - VTuber Group",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "c_eEe4tdMnA",
+      "title": "ReGLOSS Station 1.0",
+      "published_at": "20261121",
+      "url": "https://youtu.be/c_eEe4tdMnA",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/c_eEe4tdMnA/mqdefault.jpg",
+      "partner_handle": "hololivedev_is",
+      "partner_name": "hololive ReGLOSS",
       "sub_entries": [],
       "paired_self": null
     },

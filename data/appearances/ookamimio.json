@@ -1,6 +1,6 @@
 {
   "target": "ookamimio",
-  "count": 2019,
+  "count": 2023,
   "appearances": [
     {
       "video_id": "iMqmBxo-Esw",
@@ -22208,6 +22208,50 @@
       "published_at": "20191129",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/QS9M_pIPiNk",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "V33Bz-28p3I",
+      "title": "【 #ホロ7DTD 】襲撃!?初めての7 Days to Die!#3 【#綺々羅々ヴィヴィ #hololive  #FLOWGLOW】",
+      "channel_handle": "kikirara_vivi",
+      "channel_name": "Vivi Ch. 綺々羅々ヴィヴィ - FLOW GLOW",
+      "published_at": "20261202",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/V33Bz-28p3I",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "O2SzO2rOigU",
+      "title": "【#ホロ7DTD】はじめての7 Days to Die!生き残りたい――DAY3【ホロライブ / AZKi】",
+      "channel_handle": "azki",
+      "channel_name": "AZKi Channel",
+      "published_at": "20261202",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/O2SzO2rOigU",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "DzKdbPRX3uQ",
+      "title": "【 #ホロ7DTD/DAY3  】みんなでゾンビに立ち向かえ!!🧟🔥【 猫又おかゆ視点/ホロライブ 】",
+      "channel_handle": "nekomataokayu",
+      "channel_name": "Okayu Ch. 猫又おかゆ",
+      "published_at": "20261201",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/DzKdbPRX3uQ",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "FSORw-1uHLc",
+      "title": "【#ホロ7DTD】みんなで7 Days to Dieやる🧟DAY3 ぺこ!【ホロライブ/兎田ぺこら】",
+      "channel_handle": "usadapekora",
+      "channel_name": "Pekora Ch. 兎田ぺこら",
+      "published_at": "20261202",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/FSORw-1uHLc",
       "status": "unreviewed",
       "note": null
     }

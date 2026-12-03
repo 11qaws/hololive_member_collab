@@ -1,6 +1,6 @@
 {
   "target": "usadapekora",
-  "count": 1705,
+  "count": 1709,
   "appearances": [
     {
       "video_id": "BADL5x3Ftzc",
@@ -18754,6 +18754,50 @@
       "published_at": "20261129",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/obTwgWXANYY",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "y09F57NdKNo",
+      "title": "【 #ホロ7DTD 】初めての襲撃!一体どうなる・・?【大神ミオ視点】",
+      "channel_handle": "ookamimio",
+      "channel_name": "Mio Channel 大神ミオ",
+      "published_at": "20261202",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/y09F57NdKNo",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "V33Bz-28p3I",
+      "title": "【 #ホロ7DTD 】襲撃!?初めての7 Days to Die!#3 【#綺々羅々ヴィヴィ #hololive  #FLOWGLOW】",
+      "channel_handle": "kikirara_vivi",
+      "channel_name": "Vivi Ch. 綺々羅々ヴィヴィ - FLOW GLOW",
+      "published_at": "20261202",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/V33Bz-28p3I",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "O2SzO2rOigU",
+      "title": "【#ホロ7DTD】はじめての7 Days to Die!生き残りたい――DAY3【ホロライブ / AZKi】",
+      "channel_handle": "azki",
+      "channel_name": "AZKi Channel",
+      "published_at": "20261202",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/O2SzO2rOigU",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "DzKdbPRX3uQ",
+      "title": "【 #ホロ7DTD/DAY3  】みんなでゾンビに立ち向かえ!!🧟🔥【 猫又おかゆ視点/ホロライブ 】",
+      "channel_handle": "nekomataokayu",
+      "channel_name": "Okayu Ch. 猫又おかゆ",
+      "published_at": "20261201",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/DzKdbPRX3uQ",
       "status": "unreviewed",
       "note": null
     }

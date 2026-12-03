@@ -1,6 +1,6 @@
 {
   "target": "moricalliope",
-  "count": 1548,
+  "count": 1549,
   "appearances": [
     {
       "video_id": "b0h8kilUBQk",
@@ -17027,6 +17027,17 @@
       "published_at": "20261130",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/Dp2HMK5eHgo",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "y-Qb9yl8ZR0",
+      "title": "【ELDEN RING: NIGHTREIGN】HOW DO I PLAY AGAIN with @MoriCalliope & @HyakutoKyoko !!",
+      "channel_handle": "ninomaeinanis",
+      "channel_name": "Ninomae Ina'nis Ch. hololive",
+      "published_at": "20261201",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/y-Qb9yl8ZR0",
       "status": "unreviewed",
       "note": null
     }

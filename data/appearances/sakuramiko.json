@@ -1,6 +1,6 @@
 {
   "target": "sakuramiko",
-  "count": 2457,
+  "count": 2459,
   "appearances": [
     {
       "video_id": "gxCeSioT-W8",
@@ -27026,6 +27026,28 @@
       "published_at": "20261125",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/jOD7xEtXBfE",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "Q-n7gSyz1Q0",
+      "title": "【マリオカート8DX】ヨッシーバイクを練習する その2  #ホロ年末CUP2026【ホロライブ/白上フブキ】",
+      "channel_handle": "shirakamifubuki",
+      "channel_name": "フブキCh。白上フブキ",
+      "published_at": "20261202",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/Q-n7gSyz1Q0",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "pg1r_50xWDs",
+      "title": "【言い訳キング】この中に言い訳がうまい人はいるのか!?【ホロライブ/夏色まつり】",
+      "channel_handle": "natsuiromatsuri",
+      "channel_name": "Matsuri Channel 夏色まつり",
+      "published_at": "20261202",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/pg1r_50xWDs",
       "status": "unreviewed",
       "note": null
     }

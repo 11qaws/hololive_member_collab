@@ -1,6 +1,6 @@
 {
   "target": "omarupolka",
-  "count": 2027,
+  "count": 2028,
   "appearances": [
     {
       "video_id": "aVnsgjemlxz",
@@ -22296,6 +22296,17 @@
       "published_at": "20261125",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/jOD7xEtXBfE",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "aGawvrTmWmU",
+      "title": "二度とやらん #ホロぐら #hololive #ホロライブ",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261202",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/aGawvrTmWmU",
       "status": "unreviewed",
       "note": null
     }

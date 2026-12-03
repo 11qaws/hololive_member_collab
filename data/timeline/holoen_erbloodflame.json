@@ -1,6 +1,6 @@
 {
   "target": "holoen_erbloodflame",
-  "count": 1153,
+  "count": 1154,
   "entries": [
     {
       "video_id": "5yM0sRU5Oz-",
@@ -11,6 +11,18 @@
       "thumbnail": "https://img.youtube.com/vi/5yM0sRU5Oz-/mqdefault.jpg",
       "partner_handle": "hololive",
       "partner_name": "hololive ホロライブ - VTuber Group",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "O8l3XpkkY7Y",
+      "title": "(Don't) Sing For The Moment 🎼💄👁‍🗨 #funny #challenge #hololive",
+      "published_at": "20261202",
+      "url": "https://youtu.be/O8l3XpkkY7Y",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/O8l3XpkkY7Y/mqdefault.jpg",
+      "partner_handle": "hololiveenglish",
+      "partner_name": "hololive English",
       "sub_entries": [],
       "paired_self": null
     },

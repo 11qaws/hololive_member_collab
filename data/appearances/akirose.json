@@ -1,6 +1,6 @@
 {
   "target": "akirose",
-  "count": 1343,
+  "count": 1344,
   "appearances": [
     {
       "video_id": "h0jykfxgmj0",
@@ -14772,6 +14772,17 @@
       "published_at": "20261201",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/slbvbIMFfd0",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "Mpa8iCQxE2o",
+      "title": "【告知あり】深夜逆凸!まだ起きてますか!寝る前におやすみ聞かせてください!!!!【ホロライブ/癒月ちょこ】",
+      "channel_handle": "yuzuki_choco",
+      "channel_name": "Choco Ch. 癒月ちょこ",
+      "published_at": "20261202",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/Mpa8iCQxE2o",
       "status": "unreviewed",
       "note": null
     }

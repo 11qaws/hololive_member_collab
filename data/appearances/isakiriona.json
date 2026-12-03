@@ -1,6 +1,6 @@
 {
   "target": "isakiriona",
-  "count": 1326,
+  "count": 1330,
   "appearances": [
     {
       "video_id": "KP63-KJkjvg",
@@ -14585,6 +14585,50 @@
       "published_at": "20261130",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/yCQuStOBqyg",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "Mpa8iCQxE2o",
+      "title": "【告知あり】深夜逆凸!まだ起きてますか!寝る前におやすみ聞かせてください!!!!【ホロライブ/癒月ちょこ】",
+      "channel_handle": "yuzuki_choco",
+      "channel_name": "Choco Ch. 癒月ちょこ",
+      "published_at": "20261202",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/Mpa8iCQxE2o",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "Q-n7gSyz1Q0",
+      "title": "【マリオカート8DX】ヨッシーバイクを練習する その2  #ホロ年末CUP2026【ホロライブ/白上フブキ】",
+      "channel_handle": "shirakamifubuki",
+      "channel_name": "フブキCh。白上フブキ",
+      "published_at": "20261202",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/Q-n7gSyz1Q0",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "C9oTXLx4cIU",
+      "title": "REVERBERATE with Riona chan~!!!!!(*^▽^*)",
+      "channel_handle": "vestia_zeta",
+      "channel_name": "Vestia Zeta Ch. hololive",
+      "published_at": "20261201",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/C9oTXLx4cIU",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "JwWCj47ueW4",
+      "title": "【#Reverberate】リオナちゃんの新曲✨一緒にキメてみた🫶😎 #響咲リオナ #白銀ノエル",
+      "channel_handle": "shiroganenoel",
+      "channel_name": "Noel Ch. 白銀ノエル",
+      "published_at": "20261201",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/JwWCj47ueW4",
       "status": "unreviewed",
       "note": null
     }

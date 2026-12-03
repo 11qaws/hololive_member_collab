@@ -1,6 +1,6 @@
 {
   "target": "houshoumarine",
-  "count": 3726,
+  "count": 3728,
   "entries": [
     {
       "video_id": "oq62Hmf6VCU",
@@ -35,6 +35,30 @@
       "thumbnail": "https://img.youtube.com/vi/1izBd_B1_Ld/mqdefault.jpg",
       "partner_handle": "hololive",
       "partner_name": "hololive ホロライブ - VTuber Group",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "4qE0pDw7UUA",
+      "title": "深夜のドカ食いラーメンクマリン🍜🐻#funnyvideo #shorts",
+      "published_at": "20261202",
+      "url": "https://youtu.be/4qE0pDw7UUA",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/4qE0pDw7UUA/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "Q-n7gSyz1Q0",
+      "title": "【マリオカート8DX】ヨッシーバイクを練習する その2  #ホロ年末CUP2026【ホロライブ/白上フブキ】",
+      "published_at": "20261202",
+      "url": "https://youtu.be/Q-n7gSyz1Q0",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/Q-n7gSyz1Q0/mqdefault.jpg",
+      "partner_handle": "shirakamifubuki",
+      "partner_name": "フブキCh。白上フブキ",
       "sub_entries": [],
       "paired_self": null
     },

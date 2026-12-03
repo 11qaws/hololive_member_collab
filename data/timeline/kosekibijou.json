@@ -1,6 +1,6 @@
 {
   "target": "kosekibijou",
-  "count": 2653,
+  "count": 2655,
   "entries": [
     {
       "video_id": "nHXh0p-xEQd",
@@ -27,12 +27,48 @@
       "paired_self": null
     },
     {
+      "video_id": "CG1hr5RcPUo",
+      "title": "【Grand Theft Auto VI】Carry on my wayward son",
+      "published_at": "20261202",
+      "url": "https://youtu.be/CG1hr5RcPUo",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/CG1hr5RcPUo/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "FEbHRth3-1k",
+      "title": "【UNARCHIVED KARAOKE】a bit of singing before i sleep",
+      "published_at": "20261202",
+      "url": "https://youtu.be/FEbHRth3-1k",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/FEbHRth3-1k/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
       "video_id": "8qyGhSoVYHQ",
       "title": "【Grand Theft Auto VI】Now with apples and jams",
       "published_at": "20261130",
       "url": "https://youtu.be/8qyGhSoVYHQ",
       "entry_type": "stream",
       "thumbnail": "https://img.youtube.com/vi/8qyGhSoVYHQ/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "InECKvtnrnE",
+      "title": "【PEAK】WE'RE GOING UP UP UP IT'S OUR MOMENT",
+      "published_at": "20261130",
+      "url": "https://youtu.be/InECKvtnrnE",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/InECKvtnrnE/mqdefault.jpg",
       "partner_handle": "",
       "partner_name": "",
       "sub_entries": [],
@@ -59,18 +95,6 @@
       "thumbnail": "https://img.youtube.com/vi/XtoHLujLDTA/mqdefault.jpg",
       "partner_handle": "hololive",
       "partner_name": "hololive ホロライブ - VTuber Group",
-      "sub_entries": [],
-      "paired_self": null
-    },
-    {
-      "video_id": "InECKvtnrnE",
-      "title": "【PEAK】WE'RE GOING UP UP UP IT'S OUR MOMENT",
-      "published_at": "20261129",
-      "url": "https://youtu.be/InECKvtnrnE",
-      "entry_type": "stream",
-      "thumbnail": "https://img.youtube.com/vi/InECKvtnrnE/mqdefault.jpg",
-      "partner_handle": "",
-      "partner_name": "",
       "sub_entries": [],
       "paired_self": null
     },

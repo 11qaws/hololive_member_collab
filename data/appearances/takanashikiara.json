@@ -1,6 +1,6 @@
 {
   "target": "takanashikiara",
-  "count": 1149,
+  "count": 1150,
   "appearances": [
     {
       "video_id": "sT4tuLP6UJQ",
@@ -12638,6 +12638,17 @@
       "published_at": "20261125",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/jbOEPEbWltY",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "O8l3XpkkY7Y",
+      "title": "(Don't) Sing For The Moment 🎼💄👁‍🗨 #funny #challenge #hololive",
+      "channel_handle": "hololiveenglish",
+      "channel_name": "hololive English",
+      "published_at": "20261202",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/O8l3XpkkY7Y",
       "status": "unreviewed",
       "note": null
     }

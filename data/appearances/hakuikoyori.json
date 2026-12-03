@@ -1,6 +1,6 @@
 {
   "target": "hakuikoyori",
-  "count": 1485,
+  "count": 1486,
   "appearances": [
     {
       "video_id": "NBOtojTB5bI",
@@ -16334,6 +16334,17 @@
       "published_at": "20261201",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/i4VdhnekJGM",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "hUwP_wsGD9c",
+      "title": "踊ってみた「推したら引けない恋でした」ポルカロイドも一緒💓 #尾丸ポルカ #博衣こより #hololive #shorts #dance",
+      "channel_handle": "omarupolka",
+      "channel_name": "Polka Ch. 尾丸ポルカ",
+      "published_at": "20261202",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/hUwP_wsGD9c",
       "status": "unreviewed",
       "note": null
     }

@@ -1,6 +1,6 @@
 {
   "target": "azki",
-  "count": 1150,
+  "count": 1155,
   "appearances": [
     {
       "video_id": "BADL5x3Ftzc",
@@ -12649,6 +12649,61 @@
       "published_at": "20261201",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/i4VdhnekJGM",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "b1d-exVRwNk",
+      "title": "【#クリスマスむかえ隊】3人でモーニング配信!クリスマスまであと22日…🎄✨【戌神ころね/雪花ラミィ/AZKi】",
+      "channel_handle": "inugamikorone",
+      "channel_name": "Korone Ch. 戌神ころね",
+      "published_at": "20261202",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/b1d-exVRwNk",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "y09F57NdKNo",
+      "title": "【 #ホロ7DTD 】初めての襲撃!一体どうなる・・?【大神ミオ視点】",
+      "channel_handle": "ookamimio",
+      "channel_name": "Mio Channel 大神ミオ",
+      "published_at": "20261202",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/y09F57NdKNo",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "V33Bz-28p3I",
+      "title": "【 #ホロ7DTD 】襲撃!?初めての7 Days to Die!#3 【#綺々羅々ヴィヴィ #hololive  #FLOWGLOW】",
+      "channel_handle": "kikirara_vivi",
+      "channel_name": "Vivi Ch. 綺々羅々ヴィヴィ - FLOW GLOW",
+      "published_at": "20261202",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/V33Bz-28p3I",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "DzKdbPRX3uQ",
+      "title": "【 #ホロ7DTD/DAY3  】みんなでゾンビに立ち向かえ!!🧟🔥【 猫又おかゆ視点/ホロライブ 】",
+      "channel_handle": "nekomataokayu",
+      "channel_name": "Okayu Ch. 猫又おかゆ",
+      "published_at": "20261201",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/DzKdbPRX3uQ",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "FSORw-1uHLc",
+      "title": "【#ホロ7DTD】みんなで7 Days to Dieやる🧟DAY3 ぺこ!【ホロライブ/兎田ぺこら】",
+      "channel_handle": "usadapekora",
+      "channel_name": "Pekora Ch. 兎田ぺこら",
+      "published_at": "20261202",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/FSORw-1uHLc",
       "status": "unreviewed",
       "note": null
     }

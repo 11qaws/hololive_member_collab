@@ -1,6 +1,6 @@
 {
   "target": "koganei_niko",
-  "count": 935,
+  "count": 936,
   "appearances": [
     {
       "video_id": "BADL5x3Ftzc",
@@ -10284,6 +10284,17 @@
       "published_at": "20261201",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/k9fiQdutYW8",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "Daf-qlAcyhU",
+      "title": "夢幻 coverd by 虎金妃笑虎&鷹嶺ルイ【3D LIVE/ホロライブ】",
+      "channel_handle": "takanelui",
+      "channel_name": "Lui ch. 鷹嶺ルイ - holoX -",
+      "published_at": "20261202",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/Daf-qlAcyhU",
       "status": "unreviewed",
       "note": null
     }
