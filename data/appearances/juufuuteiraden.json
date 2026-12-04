@@ -1,6 +1,6 @@
 {
   "target": "juufuuteiraden",
-  "count": 964,
+  "count": 965,
   "appearances": [
     {
       "video_id": "azxyUy7t_gw",
@@ -10603,6 +10603,17 @@
       "published_at": "20261202",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/xWrGypWoCys",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "d0w4P8tfC1U",
+      "title": "Magic of Love/白上フブキ.儒烏風亭らでん.綺々羅々ヴィヴィ(cover)",
+      "channel_handle": "shirakamifubuki",
+      "channel_name": "フブキCh。白上フブキ",
+      "published_at": "20261204",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/d0w4P8tfC1U",
       "status": "unreviewed",
       "note": null
     }

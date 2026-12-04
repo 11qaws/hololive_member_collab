@@ -1,6 +1,6 @@
 {
   "target": "vestia_zeta",
-  "count": 2296,
+  "count": 2298,
   "entries": [
     {
       "video_id": "oq62Hmf6VCU",
@@ -23,6 +23,18 @@
       "thumbnail": "https://img.youtube.com/vi/QhiKqajK5OI/mqdefault.jpg",
       "partner_handle": "hololive",
       "partner_name": "hololive ホロライブ - VTuber Group",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "0Wm7EFJ6lIY",
+      "title": "【GTA VI】$100 and a dream",
+      "published_at": "20261204",
+      "url": "https://youtu.be/0Wm7EFJ6lIY",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/0Wm7EFJ6lIY/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
       "sub_entries": [],
       "paired_self": null
     },
@@ -63,24 +75,24 @@
       "paired_self": null
     },
     {
-      "video_id": "8uvPT79_KPQ",
-      "title": "【Free Talk】I'M BACK FROM MY BREAK!",
+      "video_id": "fE-zDTm6-OI",
+      "title": "【GTA VI】we drive and crime",
       "published_at": "20261202",
-      "url": "https://youtu.be/8uvPT79_KPQ",
+      "url": "https://youtu.be/fE-zDTm6-OI",
       "entry_type": "stream",
-      "thumbnail": "https://img.youtube.com/vi/8uvPT79_KPQ/mqdefault.jpg",
+      "thumbnail": "https://img.youtube.com/vi/fE-zDTm6-OI/mqdefault.jpg",
       "partner_handle": "",
       "partner_name": "",
       "sub_entries": [],
       "paired_self": null
     },
     {
-      "video_id": "fE-zDTm6-OI",
-      "title": "【GTA VI】we drive and crime",
-      "published_at": "20261201",
-      "url": "https://youtu.be/fE-zDTm6-OI",
+      "video_id": "8uvPT79_KPQ",
+      "title": "【Free Talk】I'M BACK FROM MY BREAK!",
+      "published_at": "20261202",
+      "url": "https://youtu.be/8uvPT79_KPQ",
       "entry_type": "stream",
-      "thumbnail": "https://img.youtube.com/vi/fE-zDTm6-OI/mqdefault.jpg",
+      "thumbnail": "https://img.youtube.com/vi/8uvPT79_KPQ/mqdefault.jpg",
       "partner_handle": "",
       "partner_name": "",
       "sub_entries": [],
@@ -107,6 +119,18 @@
       "thumbnail": "https://img.youtube.com/vi/vGyY1qFPzpE/mqdefault.jpg",
       "partner_handle": "",
       "partner_name": "",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "M9yhoQhblEQ",
+      "title": "【OLLIEPALOOZA - L2D Concert】 CELEBRATING MY 6th ANNIVERSARY!! 💕 #OLLIEPALOOZA26 【Kureiji Ollie】",
+      "published_at": "20261125",
+      "url": "https://youtu.be/M9yhoQhblEQ",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/M9yhoQhblEQ/mqdefault.jpg",
+      "partner_handle": "kureijiollie",
+      "partner_name": "Kureiji Ollie Ch. hololive",
       "sub_entries": [],
       "paired_self": null
     },

@@ -1,6 +1,6 @@
 {
   "target": "azki",
-  "count": 2888,
+  "count": 2891,
   "entries": [
     {
       "video_id": "5yM0sRU5Oz-",
@@ -35,6 +35,42 @@
       "thumbnail": "https://img.youtube.com/vi/UdLwgvlJqL5/mqdefault.jpg",
       "partner_handle": "hololive",
       "partner_name": "hololive ホロライブ - VTuber Group",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "YHKfl_YooaA",
+      "title": "【 #ホロ7DTD 】初めての7 Days to Die!#4 【#綺々羅々ヴィヴィ #hololive  #FLOWGLOW】",
+      "published_at": "20261204",
+      "url": "https://youtu.be/YHKfl_YooaA",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/YHKfl_YooaA/mqdefault.jpg",
+      "partner_handle": "kikirara_vivi",
+      "partner_name": "Vivi Ch. 綺々羅々ヴィヴィ - FLOW GLOW",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "vRlCroYO1go",
+      "title": "【#ホロ7DTD】みんなで7 Days to Dieやる🧟DAY4 ぺこ!【ホロライブ/兎田ぺこら】",
+      "published_at": "20261204",
+      "url": "https://youtu.be/vRlCroYO1go",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/vRlCroYO1go/mqdefault.jpg",
+      "partner_handle": "usadapekora",
+      "partner_name": "Pekora Ch. 兎田ぺこら",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "nq5mZF4smYQ",
+      "title": "【 #ホロ7DTD 】次は焼け野原だ~~!!!次の襲撃に向けて!【大神ミオ視点】",
+      "published_at": "20261204",
+      "url": "https://youtu.be/nq5mZF4smYQ",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/nq5mZF4smYQ/mqdefault.jpg",
+      "partner_handle": "ookamimio",
+      "partner_name": "Mio Channel 大神ミオ",
       "sub_entries": [],
       "paired_self": null
     },

@@ -1,6 +1,6 @@
 {
   "target": "sakuramiko",
-  "count": 2460,
+  "count": 2462,
   "appearances": [
     {
       "video_id": "gxCeSioT-W8",
@@ -27059,6 +27059,28 @@
       "published_at": "20261203",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/tdIdGm-aj-Q",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "dOGY7npFGGg",
+      "title": "【 MIMESIS 】 AI❔️余裕っしょ。【常闇トワ/ホロライブ】",
+      "channel_handle": "tokoyamitowa",
+      "channel_name": "Towa Ch. 常闇トワ",
+      "published_at": "20261204",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/dOGY7npFGGg",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "6z60cU6586s",
+      "title": "【ミメシス】AIにこのハチャメチャぶりがコピーできんのかって【一条莉々華/hololive ReGLOSS】",
+      "channel_handle": "ichijouririka",
+      "channel_name": "Ririka Ch. 一条莉々華 ‐ ReGLOSS",
+      "published_at": "20261204",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/6z60cU6586s",
       "status": "unreviewed",
       "note": null
     }

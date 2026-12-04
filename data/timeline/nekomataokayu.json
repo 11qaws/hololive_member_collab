@@ -1,6 +1,6 @@
 {
   "target": "nekomataokayu",
-  "count": 4167,
+  "count": 4169,
   "entries": [
     {
       "video_id": "oq62Hmf6VCU",
@@ -35,6 +35,30 @@
       "thumbnail": "https://img.youtube.com/vi/YHKfl_YooaA/mqdefault.jpg",
       "partner_handle": "kikirara_vivi",
       "partner_name": "Vivi Ch. 綺々羅々ヴィヴィ - FLOW GLOW",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "vRlCroYO1go",
+      "title": "【#ホロ7DTD】みんなで7 Days to Dieやる🧟DAY4 ぺこ!【ホロライブ/兎田ぺこら】",
+      "published_at": "20261204",
+      "url": "https://youtu.be/vRlCroYO1go",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/vRlCroYO1go/mqdefault.jpg",
+      "partner_handle": "usadapekora",
+      "partner_name": "Pekora Ch. 兎田ぺこら",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "nq5mZF4smYQ",
+      "title": "【 #ホロ7DTD 】次は焼け野原だ~~!!!次の襲撃に向けて!【大神ミオ視点】",
+      "published_at": "20261204",
+      "url": "https://youtu.be/nq5mZF4smYQ",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/nq5mZF4smYQ/mqdefault.jpg",
+      "partner_handle": "ookamimio",
+      "partner_name": "Mio Channel 大神ミオ",
       "sub_entries": [],
       "paired_self": null
     },
@@ -111,6 +135,18 @@
       "paired_self": null
     },
     {
+      "video_id": "DzKdbPRX3uQ",
+      "title": "【 #ホロ7DTD/DAY3  】みんなでゾンビに立ち向かえ!!🧟🔥【 猫又おかゆ視点/ホロライブ 】",
+      "published_at": "20261202",
+      "url": "https://youtu.be/DzKdbPRX3uQ",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/DzKdbPRX3uQ/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
       "video_id": "y09F57NdKNo",
       "title": "【 #ホロ7DTD 】初めての襲撃!一体どうなる・・?【大神ミオ視点】",
       "published_at": "20261202",
@@ -155,18 +191,6 @@
       "thumbnail": "https://img.youtube.com/vi/FSORw-1uHLc/mqdefault.jpg",
       "partner_handle": "usadapekora",
       "partner_name": "Pekora Ch. 兎田ぺこら",
-      "sub_entries": [],
-      "paired_self": null
-    },
-    {
-      "video_id": "DzKdbPRX3uQ",
-      "title": "【 #ホロ7DTD/DAY3  】みんなでゾンビに立ち向かえ!!🧟🔥【 猫又おかゆ視点/ホロライブ 】",
-      "published_at": "20261201",
-      "url": "https://youtu.be/DzKdbPRX3uQ",
-      "entry_type": "stream",
-      "thumbnail": "https://img.youtube.com/vi/DzKdbPRX3uQ/mqdefault.jpg",
-      "partner_handle": "",
-      "partner_name": "",
       "sub_entries": [],
       "paired_self": null
     },

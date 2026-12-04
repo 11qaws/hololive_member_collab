@@ -1,6 +1,6 @@
 {
   "target": "shirakamifubuki",
-  "count": 3588,
+  "count": 3589,
   "appearances": [
     {
       "video_id": "wICLEm3Og28",
@@ -39467,6 +39467,17 @@
       "published_at": "20261202",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/aGawvrTmWmU",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "MyhbGsXZelk",
+      "title": "わためが巨大化したらどうなる?【ギリギリわるくないわため】 #ギリわる",
+      "channel_handle": "tsunomakiwatame",
+      "channel_name": "Watame Ch. 角巻わため",
+      "published_at": "20261204",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/MyhbGsXZelk",
       "status": "unreviewed",
       "note": null
     }

@@ -1,6 +1,6 @@
 {
   "target": "isakiriona",
-  "count": 1331,
+  "count": 1334,
   "appearances": [
     {
       "video_id": "KP63-KJkjvg",
@@ -14640,6 +14640,39 @@
       "published_at": "20261203",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/Dw-4YQx2P3M",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "M9yhoQhblEQ",
+      "title": "【OLLIEPALOOZA - L2D Concert】 CELEBRATING MY 6th ANNIVERSARY!! 💕 #OLLIEPALOOZA26 【Kureiji Ollie】",
+      "channel_handle": "kureijiollie",
+      "channel_name": "Kureiji Ollie Ch. hololive",
+      "published_at": "20261125",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/M9yhoQhblEQ",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "nNYACZoMkRs",
+      "title": "響咲リオナ / #Reverberate #姫森ルーナ #響咲リオナ #hololive #shorts #dance",
+      "channel_handle": "himemoriluna",
+      "channel_name": "Luna Ch. 姫森ルーナ",
+      "published_at": "20261204",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/nNYACZoMkRs",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "LxribdTm8Bs",
+      "title": "Reverberate MMDトワ様に踊ってもらった!🎤👑👾  #vtuber #dance #踊ってみた #shorts",
+      "channel_handle": "tokoyamitowa",
+      "channel_name": "Towa Ch. 常闇トワ",
+      "published_at": "20261204",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/LxribdTm8Bs",
       "status": "unreviewed",
       "note": null
     }

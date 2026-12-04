@@ -1,6 +1,6 @@
 {
   "target": "kikirara_vivi",
-  "count": 1428,
+  "count": 1431,
   "appearances": [
     {
       "video_id": "Mj0dkQj0AHU",
@@ -15707,6 +15707,39 @@
       "published_at": "20261203",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/Dw-4YQx2P3M",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "d0w4P8tfC1U",
+      "title": "Magic of Love/白上フブキ.儒烏風亭らでん.綺々羅々ヴィヴィ(cover)",
+      "channel_handle": "shirakamifubuki",
+      "channel_name": "フブキCh。白上フブキ",
+      "published_at": "20261204",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/d0w4P8tfC1U",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "vRlCroYO1go",
+      "title": "【#ホロ7DTD】みんなで7 Days to Dieやる🧟DAY4 ぺこ!【ホロライブ/兎田ぺこら】",
+      "channel_handle": "usadapekora",
+      "channel_name": "Pekora Ch. 兎田ぺこら",
+      "published_at": "20261204",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/vRlCroYO1go",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "nq5mZF4smYQ",
+      "title": "【 #ホロ7DTD 】次は焼け野原だ~~!!!次の襲撃に向けて!【大神ミオ視点】",
+      "channel_handle": "ookamimio",
+      "channel_name": "Mio Channel 大神ミオ",
+      "published_at": "20261204",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/nq5mZF4smYQ",
       "status": "unreviewed",
       "note": null
     }

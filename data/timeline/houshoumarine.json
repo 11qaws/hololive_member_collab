@@ -1,6 +1,6 @@
 {
   "target": "houshoumarine",
-  "count": 3728,
+  "count": 3730,
   "entries": [
     {
       "video_id": "oq62Hmf6VCU",
@@ -33,6 +33,30 @@
       "url": "https://youtu.be/1izBd_B1_Ld",
       "entry_type": "collab",
       "thumbnail": "https://img.youtube.com/vi/1izBd_B1_Ld/mqdefault.jpg",
+      "partner_handle": "hololive",
+      "partner_name": "hololive ホロライブ - VTuber Group",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "oLKspV77EtU",
+      "title": "【クマリンは何㎝??】How tall are you?🐻#shorts",
+      "published_at": "20261204",
+      "url": "https://youtu.be/oLKspV77EtU",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/oLKspV77EtU/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "i7hkgH73qLg",
+      "title": "Rift of the NecroDancer: hololive production Music Pack 2 Trailer",
+      "published_at": "20261203",
+      "url": "https://youtu.be/i7hkgH73qLg",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/i7hkgH73qLg/mqdefault.jpg",
       "partner_handle": "hololive",
       "partner_name": "hololive ホロライブ - VTuber Group",
       "sub_entries": [],

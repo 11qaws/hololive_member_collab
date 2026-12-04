@@ -1,6 +1,6 @@
 {
   "target": "ichijouririka",
-  "count": 1535,
+  "count": 1538,
   "appearances": [
     {
       "video_id": "RGlLewvi5i4",
@@ -16884,6 +16884,39 @@
       "published_at": "20261203",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/Dw-4YQx2P3M",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "OlofyizRCfo",
+      "title": "【MIMESIS】大型アプデ⁉ 偽物かAIかなんて先輩なので余裕だにぇ―――😎【ホロライブ/さくらみこ】",
+      "channel_handle": "sakuramiko",
+      "channel_name": "Miko Ch. さくらみこ",
+      "published_at": "20261204",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/OlofyizRCfo",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "dOGY7npFGGg",
+      "title": "【 MIMESIS 】 AI❔️余裕っしょ。【常闇トワ/ホロライブ】",
+      "channel_handle": "tokoyamitowa",
+      "channel_name": "Towa Ch. 常闇トワ",
+      "published_at": "20261204",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/dOGY7npFGGg",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "VcEaTjplkvw",
+      "title": "新曲Gratitune りりなででダンス✨ #ReGLOSS #Gratitune #音乃瀬奏 #一条莉々華 #VTuber #Shorts",
+      "channel_handle": "hololivedev_is",
+      "channel_name": "hololive ReGLOSS",
+      "published_at": "20261204",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/VcEaTjplkvw",
       "status": "unreviewed",
       "note": null
     }

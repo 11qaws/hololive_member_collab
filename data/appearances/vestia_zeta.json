@@ -1,6 +1,6 @@
 {
   "target": "vestia_zeta",
-  "count": 1133,
+  "count": 1134,
   "appearances": [
     {
       "video_id": "rY7cYZcQd8c",
@@ -12462,6 +12462,17 @@
       "published_at": "20261203",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/Dw-4YQx2P3M",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "M9yhoQhblEQ",
+      "title": "【OLLIEPALOOZA - L2D Concert】 CELEBRATING MY 6th ANNIVERSARY!! 💕 #OLLIEPALOOZA26 【Kureiji Ollie】",
+      "channel_handle": "kureijiollie",
+      "channel_name": "Kureiji Ollie Ch. hololive",
+      "published_at": "20261125",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/M9yhoQhblEQ",
       "status": "unreviewed",
       "note": null
     }

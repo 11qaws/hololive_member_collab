@@ -1,6 +1,6 @@
 {
   "target": "azki",
-  "count": 1158,
+  "count": 1161,
   "appearances": [
     {
       "video_id": "BADL5x3Ftzc",
@@ -12737,6 +12737,39 @@
       "published_at": "20261203",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/Dw-4YQx2P3M",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "YHKfl_YooaA",
+      "title": "【 #ホロ7DTD 】初めての7 Days to Die!#4 【#綺々羅々ヴィヴィ #hololive  #FLOWGLOW】",
+      "channel_handle": "kikirara_vivi",
+      "channel_name": "Vivi Ch. 綺々羅々ヴィヴィ - FLOW GLOW",
+      "published_at": "20261204",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/YHKfl_YooaA",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "vRlCroYO1go",
+      "title": "【#ホロ7DTD】みんなで7 Days to Dieやる🧟DAY4 ぺこ!【ホロライブ/兎田ぺこら】",
+      "channel_handle": "usadapekora",
+      "channel_name": "Pekora Ch. 兎田ぺこら",
+      "published_at": "20261204",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/vRlCroYO1go",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "nq5mZF4smYQ",
+      "title": "【 #ホロ7DTD 】次は焼け野原だ~~!!!次の襲撃に向けて!【大神ミオ視点】",
+      "channel_handle": "ookamimio",
+      "channel_name": "Mio Channel 大神ミオ",
+      "published_at": "20261204",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/nq5mZF4smYQ",
       "status": "unreviewed",
       "note": null
     }

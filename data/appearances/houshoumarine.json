@@ -1,6 +1,6 @@
 {
   "target": "houshoumarine",
-  "count": 1733,
+  "count": 1734,
   "appearances": [
     {
       "video_id": "o2FPFGroPQQ",
@@ -19062,6 +19062,17 @@
       "published_at": "20261202",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/Q-n7gSyz1Q0",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "i7hkgH73qLg",
+      "title": "Rift of the NecroDancer: hololive production Music Pack 2 Trailer",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261203",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/i7hkgH73qLg",
       "status": "unreviewed",
       "note": null
     }

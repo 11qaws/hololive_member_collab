@@ -1,6 +1,6 @@
 {
   "target": "omarupolka",
-  "count": 4664,
+  "count": 4666,
   "entries": [
     {
       "video_id": "QhiKqajK5OI",
@@ -23,6 +23,30 @@
       "thumbnail": "https://img.youtube.com/vi/nHXh0p-xEQd/mqdefault.jpg",
       "partner_handle": "hololive",
       "partner_name": "hololive ホロライブ - VTuber Group",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "zlnczffUJx0",
+      "title": "【気のせいすぎるRPG】気のせいかもだけど配信したいかも【尾丸ポルカ/ホロライブ】",
+      "published_at": "20261204",
+      "url": "https://youtu.be/zlnczffUJx0",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/zlnczffUJx0/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "gnCw7X25GSk",
+      "title": "Koboの『Switch It Up』ポルカロイドもDANCE✌️【尾丸ポルカ/ホロライブ】✨#KoboSwitch #kobokanaeru #shorts #dance #hololive",
+      "published_at": "20261204",
+      "url": "https://youtu.be/gnCw7X25GSk",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/gnCw7X25GSk/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
       "sub_entries": [],
       "paired_self": null
     },

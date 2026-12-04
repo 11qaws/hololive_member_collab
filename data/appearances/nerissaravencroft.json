@@ -1,6 +1,6 @@
 {
   "target": "nerissaravencroft",
-  "count": 1164,
+  "count": 1165,
   "appearances": [
     {
       "video_id": "TB1o1nprSGI",
@@ -12803,6 +12803,17 @@
       "published_at": "20261203",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/Dw-4YQx2P3M",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "M9yhoQhblEQ",
+      "title": "【OLLIEPALOOZA - L2D Concert】 CELEBRATING MY 6th ANNIVERSARY!! 💕 #OLLIEPALOOZA26 【Kureiji Ollie】",
+      "channel_handle": "kureijiollie",
+      "channel_name": "Kureiji Ollie Ch. hololive",
+      "published_at": "20261125",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/M9yhoQhblEQ",
       "status": "unreviewed",
       "note": null
     }

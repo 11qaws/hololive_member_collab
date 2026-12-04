@@ -1,6 +1,6 @@
 {
   "target": "rindo_chihaya",
-  "count": 2420,
+  "count": 2422,
   "entries": [
     {
       "video_id": "S0sVsWiJTcs",
@@ -35,6 +35,30 @@
       "thumbnail": "https://img.youtube.com/vi/1izBd_B1_Ld/mqdefault.jpg",
       "partner_handle": "hololive",
       "partner_name": "hololive ホロライブ - VTuber Group",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "qQX4UCm7acg",
+      "title": "【歌枠/KARAOKE】ゆるゆると歌うぜ~~~~~!!!!【#輪堂千速 / #hololive #FLOWGLOW 】",
+      "published_at": "20261204",
+      "url": "https://youtu.be/qQX4UCm7acg",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/qQX4UCm7acg/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "lpqa0So3jgE",
+      "title": "【#REBOO】ハナから夢中!?!嗅ぐ深呼吸を新体験する!!!【#輪堂千速 / #hololive #FLOWGLOW 】",
+      "published_at": "20261204",
+      "url": "https://youtu.be/lpqa0So3jgE",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/lpqa0So3jgE/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
       "sub_entries": [],
       "paired_self": null
     },
@@ -111,6 +135,18 @@
       "paired_self": null
     },
     {
+      "video_id": "WpuhUVKA7rQ",
+      "title": "【 #ホロ年末CUP2026 】本番で走るコース見に行こう!!!!!【#輪堂千速 / #hololive #FLOWGLOW 】",
+      "published_at": "20261202",
+      "url": "https://youtu.be/WpuhUVKA7rQ",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/WpuhUVKA7rQ/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
       "video_id": "25WGykJ5XDw",
       "title": "超重大告知アリ⁉️凸待ち10人来ないと告知できまテン⁉️💥",
       "published_at": "20261202",
@@ -119,18 +155,6 @@
       "thumbnail": "https://img.youtube.com/vi/25WGykJ5XDw/mqdefault.jpg",
       "partner_handle": "nekomataokayu",
       "partner_name": "Okayu Ch. 猫又おかゆ",
-      "sub_entries": [],
-      "paired_self": null
-    },
-    {
-      "video_id": "WpuhUVKA7rQ",
-      "title": "【 #ホロ年末CUP2026 】本番で走るコース見に行こう!!!!!【#輪堂千速 / #hololive #FLOWGLOW 】",
-      "published_at": "20261201",
-      "url": "https://youtu.be/WpuhUVKA7rQ",
-      "entry_type": "stream",
-      "thumbnail": "https://img.youtube.com/vi/WpuhUVKA7rQ/mqdefault.jpg",
-      "partner_handle": "",
-      "partner_name": "",
       "sub_entries": [],
       "paired_self": null
     },

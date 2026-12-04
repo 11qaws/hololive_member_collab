@@ -1,6 +1,6 @@
 {
   "target": "hakosbaelz",
-  "count": 1321,
+  "count": 1323,
   "appearances": [
     {
       "video_id": "b0h8kilUBQk",
@@ -14530,6 +14530,28 @@
       "published_at": "20261203",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/Dw-4YQx2P3M",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "M9yhoQhblEQ",
+      "title": "【OLLIEPALOOZA - L2D Concert】 CELEBRATING MY 6th ANNIVERSARY!! 💕 #OLLIEPALOOZA26 【Kureiji Ollie】",
+      "channel_handle": "kureijiollie",
+      "channel_name": "Kureiji Ollie Ch. hololive",
+      "published_at": "20261125",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/M9yhoQhblEQ",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "i7hkgH73qLg",
+      "title": "Rift of the NecroDancer: hololive production Music Pack 2 Trailer",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261203",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/i7hkgH73qLg",
       "status": "unreviewed",
       "note": null
     }

@@ -1,6 +1,6 @@
 {
   "target": "shiranuiflare",
-  "count": 4005,
+  "count": 4006,
   "entries": [
     {
       "video_id": "5yM0sRU5Oz-",
@@ -23,6 +23,18 @@
       "thumbnail": "https://img.youtube.com/vi/QhiKqajK5OI/mqdefault.jpg",
       "partner_handle": "hololive",
       "partner_name": "hololive ホロライブ - VTuber Group",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "9iyaKsOPQaM",
+      "title": "【Reshine】ご主人様!アンティークの修繕ですよ【不知火フレア/ホロライブ】",
+      "published_at": "20261204",
+      "url": "https://youtu.be/9iyaKsOPQaM",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/9iyaKsOPQaM/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
       "sub_entries": [],
       "paired_self": null
     },
