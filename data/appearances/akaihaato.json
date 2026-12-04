@@ -1,6 +1,6 @@
 {
   "target": "akaihaato",
-  "count": 745,
+  "count": 746,
   "appearances": [
     {
       "video_id": "dKhLn-042Yo",
@@ -8194,6 +8194,17 @@
       "published_at": "20270313",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/oq62Hmf6VCU",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "Dw-4YQx2P3M",
+      "title": "【新ボイス】銀華の余白を埋める、ふたりの体温。",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261203",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/Dw-4YQx2P3M",
       "status": "unreviewed",
       "note": null
     }

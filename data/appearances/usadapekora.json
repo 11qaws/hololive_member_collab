@@ -1,6 +1,6 @@
 {
   "target": "usadapekora",
-  "count": 1709,
+  "count": 1712,
   "appearances": [
     {
       "video_id": "BADL5x3Ftzc",
@@ -18798,6 +18798,39 @@
       "published_at": "20261201",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/DzKdbPRX3uQ",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "6wG63hEdSkM",
+      "title": "【 #ホロ7DTD/DAY4  】みんなでゾンビに立ち向かえ!!🧟🔥【 猫又おかゆ視点/ホロライブ 】",
+      "channel_handle": "nekomataokayu",
+      "channel_name": "Okayu Ch. 猫又おかゆ",
+      "published_at": "20261203",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/6wG63hEdSkM",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "YHKfl_YooaA",
+      "title": "【 #ホロ7DTD 】初めての7 Days to Die!#4 【#綺々羅々ヴィヴィ #hololive  #FLOWGLOW】",
+      "channel_handle": "kikirara_vivi",
+      "channel_name": "Vivi Ch. 綺々羅々ヴィヴィ - FLOW GLOW",
+      "published_at": "20261204",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/YHKfl_YooaA",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "zMNBnLJLw3w",
+      "title": "【#ホロ7DTD】はじめての7 Days to Die!生き残りたい――DAY4【ホロライブ / AZKi】",
+      "channel_handle": "azki",
+      "channel_name": "AZKi Channel",
+      "published_at": "20261203",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/zMNBnLJLw3w",
       "status": "unreviewed",
       "note": null
     }

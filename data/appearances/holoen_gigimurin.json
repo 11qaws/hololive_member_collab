@@ -1,6 +1,6 @@
 {
   "target": "holoen_gigimurin",
-  "count": 972,
+  "count": 973,
   "appearances": [
     {
       "video_id": "b0h8kilUBQk",
@@ -10691,6 +10691,17 @@
       "published_at": "20261130",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/GqZ_hS2HyNw",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "yoTaYGcKPcA",
+      "title": "At the Crossroads | Shattered Legends | Episode 4",
+      "channel_handle": "nerissaravencroft",
+      "channel_name": "Nerissa Ravencroft Ch. hololive",
+      "published_at": "20261124",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/yoTaYGcKPcA",
       "status": "unreviewed",
       "note": null
     }

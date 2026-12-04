@@ -1,6 +1,6 @@
 {
   "target": "holoen_raorapanthera",
-  "count": 1484,
+  "count": 1486,
   "entries": [
     {
       "video_id": "nHXh0p-xEQd",
@@ -9,6 +9,30 @@
       "url": "https://youtu.be/nHXh0p-xEQd",
       "entry_type": "collab",
       "thumbnail": "https://img.youtube.com/vi/nHXh0p-xEQd/mqdefault.jpg",
+      "partner_handle": "hololive",
+      "partner_name": "hololive ホロライブ - VTuber Group",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "4Ufv1Ra_Cl4",
+      "title": "【Grand Theft Auto VI】WE ARE BACK BABY!【Day 2】",
+      "published_at": "20261203",
+      "url": "https://youtu.be/4Ufv1Ra_Cl4",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/4Ufv1Ra_Cl4/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "Dw-4YQx2P3M",
+      "title": "【新ボイス】銀華の余白を埋める、ふたりの体温。",
+      "published_at": "20261203",
+      "url": "https://youtu.be/Dw-4YQx2P3M",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/Dw-4YQx2P3M/mqdefault.jpg",
       "partner_handle": "hololive",
       "partner_name": "hololive ホロライブ - VTuber Group",
       "sub_entries": [],
@@ -27,6 +51,18 @@
       "paired_self": null
     },
     {
+      "video_id": "i0Q_8wTaa90",
+      "title": "【PEAK】PIZZATIME IS PEAK",
+      "published_at": "20261201",
+      "url": "https://youtu.be/i0Q_8wTaa90",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/i0Q_8wTaa90/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
       "video_id": "yvOXOfiiDT4",
       "title": "【Deadly Trick】Friend Or Foe With @holoen_raorapanthera #PR",
       "published_at": "20261201",
@@ -35,18 +71,6 @@
       "thumbnail": "https://img.youtube.com/vi/yvOXOfiiDT4/mqdefault.jpg",
       "partner_handle": "ourokronii",
       "partner_name": "Ouro Kronii Ch. hololive",
-      "sub_entries": [],
-      "paired_self": null
-    },
-    {
-      "video_id": "i0Q_8wTaa90",
-      "title": "【PEAK】PIZZATIME IS PEAK",
-      "published_at": "20261130",
-      "url": "https://youtu.be/i0Q_8wTaa90",
-      "entry_type": "stream",
-      "thumbnail": "https://img.youtube.com/vi/i0Q_8wTaa90/mqdefault.jpg",
-      "partner_handle": "",
-      "partner_name": "",
       "sub_entries": [],
       "paired_self": null
     },

@@ -1,6 +1,6 @@
 {
   "target": "kureijiollie",
-  "count": 3516,
+  "count": 3518,
   "entries": [
     {
       "video_id": "oq62Hmf6VCU",
@@ -23,6 +23,30 @@
       "thumbnail": "https://img.youtube.com/vi/QhiKqajK5OI/mqdefault.jpg",
       "partner_handle": "hololive",
       "partner_name": "hololive ホロライブ - VTuber Group",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "Dw-4YQx2P3M",
+      "title": "【新ボイス】銀華の余白を埋める、ふたりの体温。",
+      "published_at": "20261203",
+      "url": "https://youtu.be/Dw-4YQx2P3M",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/Dw-4YQx2P3M/mqdefault.jpg",
+      "partner_handle": "hololive",
+      "partner_name": "hololive ホロライブ - VTuber Group",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "gX34ebOzWo0",
+      "title": "【OLLIEPALOOZA - AFTERTALK】 THIS DUDE @JustenCh  HELPED ME WITH THE WHOLE CONCERT 【Kureiji Ollie】",
+      "published_at": "20261202",
+      "url": "https://youtu.be/gX34ebOzWo0",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/gX34ebOzWo0/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
       "sub_entries": [],
       "paired_self": null
     },

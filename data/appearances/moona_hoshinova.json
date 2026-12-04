@@ -1,6 +1,6 @@
 {
   "target": "moona_hoshinova",
-  "count": 1271,
+  "count": 1272,
   "appearances": [
     {
       "video_id": "1YmpbSWWDaI",
@@ -13980,6 +13980,17 @@
       "published_at": "20261201",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/QPlDtBsVxQs",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "5jUeWKDbIms",
+      "title": "【Night Train to Nowhere】Moonaと一緒にCooooolにキメるぜ‼️#NightTrainWithMoona #shorts #VTuber",
+      "channel_handle": "omarupolka",
+      "channel_name": "Polka Ch. 尾丸ポルカ",
+      "published_at": "20261203",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/5jUeWKDbIms",
       "status": "unreviewed",
       "note": null
     }

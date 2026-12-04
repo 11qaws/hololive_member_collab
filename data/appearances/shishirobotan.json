@@ -1,6 +1,6 @@
 {
   "target": "shishirobotan",
-  "count": 1679,
+  "count": 1683,
   "appearances": [
     {
       "video_id": "aVnsgjemlxz",
@@ -18468,6 +18468,50 @@
       "published_at": "20260925",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/VMWwn9Ekf-c",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "QRKq_qQZz90",
+      "title": "【#ホロdbd】みんなで遊ぶ!!!!!【ころね支店】",
+      "channel_handle": "inugamikorone",
+      "channel_name": "Korone Ch. 戌神ころね",
+      "published_at": "20261201",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/QRKq_qQZz90",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "FBsCWAiaCIg",
+      "title": "【 #ホロDbD 】食べるか食べるか、食べられるか。【常闇トワ/ホロライブ】",
+      "channel_handle": "tokoyamitowa",
+      "channel_name": "Towa Ch. 常闇トワ",
+      "published_at": "20261203",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/FBsCWAiaCIg",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "PJQSAh2UY8c",
+      "title": "【#ホロdbd】でどば初子まいります!!!!!!!!!【#輪堂千速 / #hololive #FLOWGLOW 】",
+      "channel_handle": "rindo_chihaya",
+      "channel_name": "Chihaya Ch. 輪堂 千速 - FLOW GLOW",
+      "published_at": "20261203",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/PJQSAh2UY8c",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "PzL6tWcDfRo",
+      "title": "【DeadbyDaylight】ホロメンとわちゃわちゃDBD📣 【ホロライブ/癒月ちょこ/戌神ころね/常闇トワ/獅白ぼたん/輪堂千速】",
+      "channel_handle": "yuzuki_choco",
+      "channel_name": "Choco Ch. 癒月ちょこ",
+      "published_at": "20261203",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/PzL6tWcDfRo",
       "status": "unreviewed",
       "note": null
     }

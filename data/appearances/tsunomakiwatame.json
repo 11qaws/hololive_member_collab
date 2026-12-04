@@ -1,6 +1,6 @@
 {
   "target": "tsunomakiwatame",
-  "count": 1902,
+  "count": 1903,
   "appearances": [
     {
       "video_id": "C58svASFnvI",
@@ -20921,6 +20921,17 @@
       "published_at": "20261202",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/Mpa8iCQxE2o",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "Dw-4YQx2P3M",
+      "title": "【新ボイス】銀華の余白を埋める、ふたりの体温。",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261203",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/Dw-4YQx2P3M",
       "status": "unreviewed",
       "note": null
     }

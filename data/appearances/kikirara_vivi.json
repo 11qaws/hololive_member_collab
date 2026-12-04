@@ -1,6 +1,6 @@
 {
   "target": "kikirara_vivi",
-  "count": 1425,
+  "count": 1428,
   "appearances": [
     {
       "video_id": "Mj0dkQj0AHU",
@@ -15674,6 +15674,39 @@
       "published_at": "20261202",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/FSORw-1uHLc",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "6wG63hEdSkM",
+      "title": "【 #ホロ7DTD/DAY4  】みんなでゾンビに立ち向かえ!!🧟🔥【 猫又おかゆ視点/ホロライブ 】",
+      "channel_handle": "nekomataokayu",
+      "channel_name": "Okayu Ch. 猫又おかゆ",
+      "published_at": "20261203",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/6wG63hEdSkM",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "zMNBnLJLw3w",
+      "title": "【#ホロ7DTD】はじめての7 Days to Die!生き残りたい――DAY4【ホロライブ / AZKi】",
+      "channel_handle": "azki",
+      "channel_name": "AZKi Channel",
+      "published_at": "20261203",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/zMNBnLJLw3w",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "Dw-4YQx2P3M",
+      "title": "【新ボイス】銀華の余白を埋める、ふたりの体温。",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261203",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/Dw-4YQx2P3M",
       "status": "unreviewed",
       "note": null
     }

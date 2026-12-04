@@ -1,6 +1,6 @@
 {
   "target": "isakiriona",
-  "count": 2361,
+  "count": 2363,
   "entries": [
     {
       "video_id": "S0sVsWiJTcs",
@@ -47,6 +47,30 @@
       "thumbnail": "https://img.youtube.com/vi/GZQn5p_QiU1/mqdefault.jpg",
       "partner_handle": "rindo_chihaya",
       "partner_name": "Chihaya Ch. 輪堂 千速 - FLOW GLOW",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "6E0ibV_8cKY",
+      "title": "ちょっとロボットぽさを意識して踊ってみたよ✨ #hololive #vtuber #shorts #dance",
+      "published_at": "20261203",
+      "url": "https://youtu.be/6E0ibV_8cKY",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/6E0ibV_8cKY/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "Dw-4YQx2P3M",
+      "title": "【新ボイス】銀華の余白を埋める、ふたりの体温。",
+      "published_at": "20261203",
+      "url": "https://youtu.be/Dw-4YQx2P3M",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/Dw-4YQx2P3M/mqdefault.jpg",
+      "partner_handle": "hololive",
+      "partner_name": "hololive ホロライブ - VTuber Group",
       "sub_entries": [],
       "paired_self": null
     },

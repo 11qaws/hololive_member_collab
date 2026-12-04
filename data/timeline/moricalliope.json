@@ -1,6 +1,6 @@
 {
   "target": "moricalliope",
-  "count": 3919,
+  "count": 3920,
   "entries": [
     {
       "video_id": "5yM0sRU5Oz-",
@@ -51,21 +51,9 @@
       "paired_self": null
     },
     {
-      "video_id": "y-Qb9yl8ZR0",
-      "title": "【ELDEN RING: NIGHTREIGN】HOW DO I PLAY AGAIN with @MoriCalliope & @HyakutoKyoko !!",
-      "published_at": "20261201",
-      "url": "https://youtu.be/y-Qb9yl8ZR0",
-      "entry_type": "collab",
-      "thumbnail": "https://img.youtube.com/vi/y-Qb9yl8ZR0/mqdefault.jpg",
-      "partner_handle": "ninomaeinanis",
-      "partner_name": "Ninomae Ina'nis Ch. hololive",
-      "sub_entries": [],
-      "paired_self": null
-    },
-    {
       "video_id": "XSus1owhvgk",
       "title": "【Elden Ring: Nightreign】weathering the storm with friends!! #calliolive",
-      "published_at": "20261130",
+      "published_at": "20261202",
       "url": "https://youtu.be/XSus1owhvgk",
       "entry_type": "stream",
       "thumbnail": "https://img.youtube.com/vi/XSus1owhvgk/mqdefault.jpg",
@@ -77,12 +65,24 @@
     {
       "video_id": "hnUFdZK8Lyw",
       "title": "【ZELDA: MAJORA'S MASK】I'm John Majora. (part 10) #calliolive",
-      "published_at": "20261130",
+      "published_at": "20261201",
       "url": "https://youtu.be/hnUFdZK8Lyw",
       "entry_type": "stream",
       "thumbnail": "https://img.youtube.com/vi/hnUFdZK8Lyw/mqdefault.jpg",
       "partner_handle": "",
       "partner_name": "",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "y-Qb9yl8ZR0",
+      "title": "【ELDEN RING: NIGHTREIGN】HOW DO I PLAY AGAIN with @MoriCalliope & @HyakutoKyoko !!",
+      "published_at": "20261201",
+      "url": "https://youtu.be/y-Qb9yl8ZR0",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/y-Qb9yl8ZR0/mqdefault.jpg",
+      "partner_handle": "ninomaeinanis",
+      "partner_name": "Ninomae Ina'nis Ch. hololive",
       "sub_entries": [],
       "paired_self": null
     },
@@ -275,6 +275,18 @@
       "thumbnail": "https://img.youtube.com/vi/L_nzsDkkhKg/mqdefault.jpg",
       "partner_handle": "",
       "partner_name": "",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "yoTaYGcKPcA",
+      "title": "At the Crossroads | Shattered Legends | Episode 4",
+      "published_at": "20261124",
+      "url": "https://youtu.be/yoTaYGcKPcA",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/yoTaYGcKPcA/mqdefault.jpg",
+      "partner_handle": "nerissaravencroft",
+      "partner_name": "Nerissa Ravencroft Ch. hololive",
       "sub_entries": [],
       "paired_self": null
     },

@@ -1,6 +1,6 @@
 {
   "target": "kosekibijou",
-  "count": 1585,
+  "count": 1586,
   "appearances": [
     {
       "video_id": "b0h8kilUBQk",
@@ -17434,6 +17434,17 @@
       "published_at": "20261130",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/XtoHLujLDTA",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "Dw-4YQx2P3M",
+      "title": "【新ボイス】銀華の余白を埋める、ふたりの体温。",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261203",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/Dw-4YQx2P3M",
       "status": "unreviewed",
       "note": null
     }

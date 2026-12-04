@@ -1,6 +1,6 @@
 {
   "target": "holoen_erbloodflame",
-  "count": 1154,
+  "count": 1156,
   "entries": [
     {
       "video_id": "5yM0sRU5Oz-",
@@ -9,6 +9,30 @@
       "url": "https://youtu.be/5yM0sRU5Oz-",
       "entry_type": "collab",
       "thumbnail": "https://img.youtube.com/vi/5yM0sRU5Oz-/mqdefault.jpg",
+      "partner_handle": "hololive",
+      "partner_name": "hololive ホロライブ - VTuber Group",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "1RZ9bb6zDvA",
+      "title": "Time to SWITCH it UP ! Let's Dance !",
+      "published_at": "20261203",
+      "url": "https://youtu.be/1RZ9bb6zDvA",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/1RZ9bb6zDvA/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "Dw-4YQx2P3M",
+      "title": "【新ボイス】銀華の余白を埋める、ふたりの体温。",
+      "published_at": "20261203",
+      "url": "https://youtu.be/Dw-4YQx2P3M",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/Dw-4YQx2P3M/mqdefault.jpg",
       "partner_handle": "hololive",
       "partner_name": "hololive ホロライブ - VTuber Group",
       "sub_entries": [],
@@ -1552,7 +1576,7 @@
     },
     {
       "video_id": "PNvwh2lj_5w",
-      "title": "【MECCHA CHAMELEON】Chill Arts WITH HOLOLIVE EN ? ~! 💄",
+      "title": "🔴LIVE |【MECCHA CHAMELEON】Chill Arts WITH HOLOLIVE EN ? ~!  | 💄POV",
       "published_at": "20260630",
       "url": "https://youtu.be/PNvwh2lj_5w",
       "entry_type": "stream",

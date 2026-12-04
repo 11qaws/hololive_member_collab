@@ -1,6 +1,6 @@
 {
   "target": "nakiri_ayame",
-  "count": 952,
+  "count": 953,
   "appearances": [
     {
       "video_id": "Z1_nnb7LxYs",
@@ -10471,6 +10471,17 @@
       "published_at": "20261127",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/BQHj3YuBJLo",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "Dw-4YQx2P3M",
+      "title": "【新ボイス】銀華の余白を埋める、ふたりの体温。",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261203",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/Dw-4YQx2P3M",
       "status": "unreviewed",
       "note": null
     }

@@ -1,6 +1,6 @@
 {
   "target": "hakosbaelz",
-  "count": 2888,
+  "count": 2889,
   "entries": [
     {
       "video_id": "5yM0sRU5Oz-",
@@ -47,6 +47,30 @@
       "thumbnail": "https://img.youtube.com/vi/GZQn5p_QiU1/mqdefault.jpg",
       "partner_handle": "rindo_chihaya",
       "partner_name": "Chihaya Ch. 輪堂 千速 - FLOW GLOW",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "Dw-4YQx2P3M",
+      "title": "【新ボイス】銀華の余白を埋める、ふたりの体温。",
+      "published_at": "20261203",
+      "url": "https://youtu.be/Dw-4YQx2P3M",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/Dw-4YQx2P3M/mqdefault.jpg",
+      "partner_handle": "hololive",
+      "partner_name": "hololive ホロライブ - VTuber Group",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "rLLo8WirwhM",
+      "title": "【Free Preview】 Hakos Baelz 1st Concert \"REGALIA\"【#Baelz1stConcert】",
+      "published_at": "20261201",
+      "url": "https://youtu.be/rLLo8WirwhM",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/rLLo8WirwhM/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
       "sub_entries": [],
       "paired_self": null
     },
@@ -635,18 +659,6 @@
       "thumbnail": "https://img.youtube.com/vi/4NKAqzsMSWk/mqdefault.jpg",
       "partner_handle": "moricalliope",
       "partner_name": "Mori Calliope Ch. hololive",
-      "sub_entries": [],
-      "paired_self": null
-    },
-    {
-      "video_id": "rLLo8WirwhM",
-      "title": "【Free Preview】 Hakos Baelz 1st Concert \"REGALIA\"【#Baelz1stConcert】",
-      "published_at": "20261111",
-      "url": "https://youtu.be/rLLo8WirwhM",
-      "entry_type": "stream",
-      "thumbnail": "https://img.youtube.com/vi/rLLo8WirwhM/mqdefault.jpg",
-      "partner_handle": "",
-      "partner_name": "",
       "sub_entries": [],
       "paired_self": null
     },

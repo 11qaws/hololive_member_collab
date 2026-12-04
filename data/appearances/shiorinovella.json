@@ -1,6 +1,6 @@
 {
   "target": "shiorinovella",
-  "count": 1011,
+  "count": 1013,
   "appearances": [
     {
       "video_id": "b0h8kilUBQk",
@@ -11120,6 +11120,28 @@
       "published_at": "20261202",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/O8l3XpkkY7Y",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "yoTaYGcKPcA",
+      "title": "At the Crossroads | Shattered Legends | Episode 4",
+      "channel_handle": "nerissaravencroft",
+      "channel_name": "Nerissa Ravencroft Ch. hololive",
+      "published_at": "20261124",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/yoTaYGcKPcA",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "Dw-4YQx2P3M",
+      "title": "【新ボイス】銀華の余白を埋める、ふたりの体温。",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261203",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/Dw-4YQx2P3M",
       "status": "unreviewed",
       "note": null
     }

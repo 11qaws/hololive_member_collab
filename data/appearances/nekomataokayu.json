@@ -1,6 +1,6 @@
 {
   "target": "nekomataokayu",
-  "count": 1800,
+  "count": 1804,
   "appearances": [
     {
       "video_id": "BADL5x3Ftzc",
@@ -19799,6 +19799,50 @@
       "published_at": "20261202",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/FSORw-1uHLc",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "YHKfl_YooaA",
+      "title": "【 #ホロ7DTD 】初めての7 Days to Die!#4 【#綺々羅々ヴィヴィ #hololive  #FLOWGLOW】",
+      "channel_handle": "kikirara_vivi",
+      "channel_name": "Vivi Ch. 綺々羅々ヴィヴィ - FLOW GLOW",
+      "published_at": "20261204",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/YHKfl_YooaA",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "zMNBnLJLw3w",
+      "title": "【#ホロ7DTD】はじめての7 Days to Die!生き残りたい――DAY4【ホロライブ / AZKi】",
+      "channel_handle": "azki",
+      "channel_name": "AZKi Channel",
+      "published_at": "20261203",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/zMNBnLJLw3w",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "tdIdGm-aj-Q",
+      "title": "AIに敗北した瞬間5選【妹に運転を教える】#hololive #ホロライブ #切り抜き",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261203",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/tdIdGm-aj-Q",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "Dw-4YQx2P3M",
+      "title": "【新ボイス】銀華の余白を埋める、ふたりの体温。",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261203",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/Dw-4YQx2P3M",
       "status": "unreviewed",
       "note": null
     }

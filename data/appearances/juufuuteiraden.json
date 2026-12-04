@@ -1,6 +1,6 @@
 {
   "target": "juufuuteiraden",
-  "count": 963,
+  "count": 964,
   "appearances": [
     {
       "video_id": "azxyUy7t_gw",
@@ -10592,6 +10592,17 @@
       "published_at": "20261121",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/c_eEe4tdMnA",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "xWrGypWoCys",
+      "title": "新曲Gratitune らではじでダンス✨ #ReGLOSS #Gratitune #儒烏風亭らでん #轟はじめ #VTuber #Shorts",
+      "channel_handle": "hololivedev_is",
+      "channel_name": "hololive ReGLOSS",
+      "published_at": "20261202",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/xWrGypWoCys",
       "status": "unreviewed",
       "note": null
     }

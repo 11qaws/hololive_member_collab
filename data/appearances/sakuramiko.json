@@ -1,6 +1,6 @@
 {
   "target": "sakuramiko",
-  "count": 2459,
+  "count": 2460,
   "appearances": [
     {
       "video_id": "gxCeSioT-W8",
@@ -27048,6 +27048,17 @@
       "published_at": "20261202",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/pg1r_50xWDs",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "tdIdGm-aj-Q",
+      "title": "AIに敗北した瞬間5選【妹に運転を教える】#hololive #ホロライブ #切り抜き",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261203",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/tdIdGm-aj-Q",
       "status": "unreviewed",
       "note": null
     }

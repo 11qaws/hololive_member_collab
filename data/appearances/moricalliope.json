@@ -1,6 +1,6 @@
 {
   "target": "moricalliope",
-  "count": 1549,
+  "count": 1550,
   "appearances": [
     {
       "video_id": "b0h8kilUBQk",
@@ -17038,6 +17038,17 @@
       "published_at": "20261201",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/y-Qb9yl8ZR0",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "yoTaYGcKPcA",
+      "title": "At the Crossroads | Shattered Legends | Episode 4",
+      "channel_handle": "nerissaravencroft",
+      "channel_name": "Nerissa Ravencroft Ch. hololive",
+      "published_at": "20261124",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/yoTaYGcKPcA",
       "status": "unreviewed",
       "note": null
     }

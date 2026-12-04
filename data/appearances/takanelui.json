@@ -1,6 +1,6 @@
 {
   "target": "takanelui",
-  "count": 1553,
+  "count": 1556,
   "appearances": [
     {
       "video_id": "zbaD2v5FtvQ",
@@ -17082,6 +17082,39 @@
       "published_at": "20261126",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/dXiIcu8V9GQ",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "pw0-9dHeOao",
+      "title": "【右左どっち?】事務所の同期にさえ浸透していないVtuberの挨拶があるってマ?【ラプラス・ダークネス/ホロライブ】 #shorts #holox #vtuber",
+      "channel_handle": "ladarknesss",
+      "channel_name": "Laplus ch. ラプラス・ダークネス - holoX -",
+      "published_at": "20261203",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/pw0-9dHeOao",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "25WGykJ5XDw",
+      "title": "超重大告知アリ⁉️凸待ち10人来ないと告知できまテン⁉️💥",
+      "channel_handle": "nekomataokayu",
+      "channel_name": "Okayu Ch. 猫又おかゆ",
+      "published_at": "20261202",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/25WGykJ5XDw",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "tdIdGm-aj-Q",
+      "title": "AIに敗北した瞬間5選【妹に運転を教える】#hololive #ホロライブ #切り抜き",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261203",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/tdIdGm-aj-Q",
       "status": "unreviewed",
       "note": null
     }
