@@ -1,6 +1,6 @@
 {
   "target": "sakuramiko",
-  "count": 2462,
+  "count": 2463,
   "appearances": [
     {
       "video_id": "gxCeSioT-W8",
@@ -27081,6 +27081,17 @@
       "published_at": "20261204",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/6z60cU6586s",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "-LYUraxuzJc",
+      "title": "なんでわからないの!!! #shorts #ホロライブ切り抜き #hololive #さくらみこ #星街すいせい #鷹嶺ルイ",
+      "channel_handle": "takanelui",
+      "channel_name": "Lui ch. 鷹嶺ルイ - holoX -",
+      "published_at": "20261204",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/-LYUraxuzJc",
       "status": "unreviewed",
       "note": null
     }

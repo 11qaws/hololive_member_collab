@@ -1,6 +1,6 @@
 {
   "target": "hakuikoyori",
-  "count": 1490,
+  "count": 1491,
   "appearances": [
     {
       "video_id": "NBOtojTB5bI",
@@ -16389,6 +16389,17 @@
       "published_at": "20261125",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/M9yhoQhblEQ",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "ZaQPD9hdQfE",
+      "title": "【右左どっち?】今こそ試される(?)時が来た#shorts #SSholoX",
+      "channel_handle": "kazamairoha",
+      "channel_name": "Iroha ch. 風真いろは - holoX -",
+      "published_at": "20261204",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/ZaQPD9hdQfE",
       "status": "unreviewed",
       "note": null
     }

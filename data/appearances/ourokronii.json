@@ -1,6 +1,6 @@
 {
   "target": "ourokronii",
-  "count": 1094,
+  "count": 1096,
   "appearances": [
     {
       "video_id": "u5ice9Ud8Rk",
@@ -12033,6 +12033,28 @@
       "published_at": "20261203",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/Dw-4YQx2P3M",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "Rvt3SvzLr8g",
+      "title": "Where do I apply?!🤯 #prank #funny #hololive",
+      "channel_handle": "hololiveenglish",
+      "channel_name": "hololive English",
+      "published_at": "20261205",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/Rvt3SvzLr8g",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "pMYECm3NbLw",
+      "title": "DO NOT TELL ME TO CALM DOWN💢",
+      "channel_handle": "holoen_raorapanthera",
+      "channel_name": "Raora Panthera Ch. hololive",
+      "published_at": "20261204",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/pMYECm3NbLw",
       "status": "unreviewed",
       "note": null
     }
