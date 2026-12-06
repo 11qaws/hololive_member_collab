@@ -1,6 +1,6 @@
 {
   "target": "kosekibijou",
-  "count": 2659,
+  "count": 2662,
   "entries": [
     {
       "video_id": "nHXh0p-xEQd",
@@ -11,6 +11,18 @@
       "thumbnail": "https://img.youtube.com/vi/nHXh0p-xEQd/mqdefault.jpg",
       "partner_handle": "hololive",
       "partner_name": "hololive ホロライブ - VTuber Group",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "4k8sz2kr1ok",
+      "title": "holo New Years Festival",
+      "published_at": "20270107",
+      "url": "https://youtu.be/4k8sz2kr1ok",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/4k8sz2kr1ok/mqdefault.jpg",
+      "partner_handle": "ichijouririka",
+      "partner_name": "Ririka Ch. 一条莉々華 ‐ ReGLOSS",
       "sub_entries": [],
       "paired_self": null
     },
@@ -27,6 +39,18 @@
       "paired_self": null
     },
     {
+      "video_id": "xI2uSxjQMTo",
+      "title": "【Grand Theft Auto VI】(small) rock in a (big) city (we know)",
+      "published_at": "20261205",
+      "url": "https://youtu.be/xI2uSxjQMTo",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/xI2uSxjQMTo/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
       "video_id": "2XnGjQfMzP0",
       "title": "【FORTNITE】GOLDEN BIBOO THE FINALE",
       "published_at": "20261205",
@@ -35,6 +59,18 @@
       "thumbnail": "https://img.youtube.com/vi/2XnGjQfMzP0/mqdefault.jpg",
       "partner_handle": "",
       "partner_name": "",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "Me4iBZVrvqE",
+      "title": "【DUNGEON DIVE!】I Made An Adventure For My Friends!! + BIG ANNOUNCEMENT!! #calliolive",
+      "published_at": "20261205",
+      "url": "https://youtu.be/Me4iBZVrvqE",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/Me4iBZVrvqE/mqdefault.jpg",
+      "partner_handle": "moricalliope",
+      "partner_name": "Mori Calliope Ch. hololive",
       "sub_entries": [],
       "paired_self": null
     },
@@ -53,7 +89,7 @@
     {
       "video_id": "J7fAK-OhmP8",
       "title": "【Waltz and Jam】 Navigating the afterlife!  #sponsored",
-      "published_at": "20261203",
+      "published_at": "20261204",
       "url": "https://youtu.be/J7fAK-OhmP8",
       "entry_type": "stream",
       "thumbnail": "https://img.youtube.com/vi/J7fAK-OhmP8/mqdefault.jpg",

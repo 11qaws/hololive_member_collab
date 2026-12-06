@@ -1,6 +1,6 @@
 {
   "target": "himemoriluna",
-  "count": 1082,
+  "count": 1083,
   "appearances": [
     {
       "video_id": "BADL5x3Ftzc",
@@ -11901,6 +11901,17 @@
       "published_at": "20200430",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/YhFY-ilIF9E",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "7Vsnz-ya0S0",
+      "title": "姫と踊れる日が来るなんて…!姫ナイス2ステップです! #hololive #vtuber #dance #shorts",
+      "channel_handle": "isakiriona",
+      "channel_name": "Riona Ch. 響咲リオナ - FLOW GLOW",
+      "published_at": "20261205",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/7Vsnz-ya0S0",
       "status": "unreviewed",
       "note": null
     }

@@ -1,6 +1,6 @@
 {
   "target": "ichijouririka",
-  "count": 1538,
+  "count": 1539,
   "appearances": [
     {
       "video_id": "RGlLewvi5i4",
@@ -16917,6 +16917,17 @@
       "published_at": "20261204",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/VcEaTjplkvw",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "tHgRlHFD5eo",
+      "title": "【 歌枠】NO39 12月はどうですか?今日はいつもより長めに同時視聴もしながらうたってこ~~! 【ホロライブ/ ロボ子さん #ろぼめろでぃ】",
+      "channel_handle": "robocosan",
+      "channel_name": "Roboco Ch. - ロボ子",
+      "published_at": "20261205",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/tHgRlHFD5eo",
       "status": "unreviewed",
       "note": null
     }

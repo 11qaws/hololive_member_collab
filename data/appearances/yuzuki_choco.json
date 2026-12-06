@@ -1,6 +1,6 @@
 {
   "target": "yuzuki_choco",
-  "count": 1085,
+  "count": 1086,
   "appearances": [
     {
       "video_id": "QpYSkEMJeTM",
@@ -11934,6 +11934,17 @@
       "published_at": "20261204",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/p5QP6zxhkB4",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "jiTXHuiGDCk",
+      "title": "【 ASA│Center 】12時間で文明開化RTA🦕アキちょこARK挑戦企画!後編【ホロライブ/アキロゼ】",
+      "channel_handle": "akirose",
+      "channel_name": "アキロゼCh。Vtuber/ホロライブ所属",
+      "published_at": "20261205",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/jiTXHuiGDCk",
       "status": "unreviewed",
       "note": null
     }

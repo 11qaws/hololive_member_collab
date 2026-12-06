@@ -1,6 +1,6 @@
 {
   "target": "irys",
-  "count": 1182,
+  "count": 1183,
   "appearances": [
     {
       "video_id": "TB1o1nprSGI",
@@ -13001,6 +13001,17 @@
       "published_at": "20261205",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/Rvt3SvzLr8g",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "Me4iBZVrvqE",
+      "title": "【DUNGEON DIVE!】I Made An Adventure For My Friends!! + BIG ANNOUNCEMENT!! #calliolive",
+      "channel_handle": "moricalliope",
+      "channel_name": "Mori Calliope Ch. hololive",
+      "published_at": "20261205",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/Me4iBZVrvqE",
       "status": "unreviewed",
       "note": null
     }

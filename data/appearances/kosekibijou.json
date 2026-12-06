@@ -1,6 +1,6 @@
 {
   "target": "kosekibijou",
-  "count": 1586,
+  "count": 1588,
   "appearances": [
     {
       "video_id": "b0h8kilUBQk",
@@ -17445,6 +17445,28 @@
       "published_at": "20261203",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/Dw-4YQx2P3M",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "4k8sz2kr1ok",
+      "title": "holo New Years Festival",
+      "channel_handle": "ichijouririka",
+      "channel_name": "Ririka Ch. 一条莉々華 ‐ ReGLOSS",
+      "published_at": "20270107",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/4k8sz2kr1ok",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "Me4iBZVrvqE",
+      "title": "【DUNGEON DIVE!】I Made An Adventure For My Friends!! + BIG ANNOUNCEMENT!! #calliolive",
+      "channel_handle": "moricalliope",
+      "channel_name": "Mori Calliope Ch. hololive",
+      "published_at": "20261205",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/Me4iBZVrvqE",
       "status": "unreviewed",
       "note": null
     }

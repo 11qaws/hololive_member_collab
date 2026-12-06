@@ -1,6 +1,6 @@
 {
   "target": "moona_hoshinova",
-  "count": 1273,
+  "count": 1274,
   "appearances": [
     {
       "video_id": "1YmpbSWWDaI",
@@ -14002,6 +14002,17 @@
       "published_at": "20261125",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/M9yhoQhblEQ",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "4k8sz2kr1ok",
+      "title": "holo New Years Festival",
+      "channel_handle": "ichijouririka",
+      "channel_name": "Ririka Ch. 一条莉々華 ‐ ReGLOSS",
+      "published_at": "20270107",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/4k8sz2kr1ok",
       "status": "unreviewed",
       "note": null
     }

@@ -1,6 +1,6 @@
 {
   "target": "robocosan",
-  "count": 1376,
+  "count": 1379,
   "appearances": [
     {
       "video_id": "HFxJG_uIOd8",
@@ -15135,6 +15135,39 @@
       "published_at": "20261204",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/kob_sVbV23o",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "4k8sz2kr1ok",
+      "title": "holo New Years Festival",
+      "channel_handle": "ichijouririka",
+      "channel_name": "Ririka Ch. 一条莉々華 ‐ ReGLOSS",
+      "published_at": "20270107",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/4k8sz2kr1ok",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "NVurTrUrd2w",
+      "title": "【 #ホロ幸運研究所 】マイクラ企画告知配信➕プレ招待【水宮枢/ホロライブ】",
+      "channel_handle": "mizumiya_su",
+      "channel_name": "Su Ch. 水宮枢 - FLOW GLOW",
+      "published_at": "20261204",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/NVurTrUrd2w",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "7Q9vWAsnD28",
+      "title": "【重大告知あり】悩み事のある迷える子羊ホロメンはいませんか?凸待ち【#常闇トワ #一条莉々華】",
+      "channel_handle": "ichijouririka",
+      "channel_name": "Ririka Ch. 一条莉々華 ‐ ReGLOSS",
+      "published_at": "20261204",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/7Q9vWAsnD28",
       "status": "unreviewed",
       "note": null
     }

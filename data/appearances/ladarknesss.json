@@ -1,6 +1,6 @@
 {
   "target": "ladarknesss",
-  "count": 1111,
+  "count": 1112,
   "appearances": [
     {
       "video_id": "MGYmEH4oVgc",
@@ -12220,6 +12220,17 @@
       "published_at": "20261204",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/ZaQPD9hdQfE",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "4k8sz2kr1ok",
+      "title": "holo New Years Festival",
+      "channel_handle": "ichijouririka",
+      "channel_name": "Ririka Ch. 一条莉々華 ‐ ReGLOSS",
+      "published_at": "20270107",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/4k8sz2kr1ok",
       "status": "unreviewed",
       "note": null
     }

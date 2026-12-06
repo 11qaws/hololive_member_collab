@@ -1,6 +1,6 @@
 {
   "target": "akirose",
-  "count": 1345,
+  "count": 1346,
   "appearances": [
     {
       "video_id": "h0jykfxgmj0",
@@ -14794,6 +14794,17 @@
       "published_at": "20261204",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/wnS8i_jYkao",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "BbaGuJ1ySjs",
+      "title": "【ARK】タイムリミットは12時間!アキちょこ文明開化ARK後編【ホロライブ/癒月ちょこ/アキロゼ】",
+      "channel_handle": "yuzuki_choco",
+      "channel_name": "Choco Ch. 癒月ちょこ",
+      "published_at": "20261205",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/BbaGuJ1ySjs",
       "status": "unreviewed",
       "note": null
     }
