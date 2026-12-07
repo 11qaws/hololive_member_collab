@@ -1,6 +1,6 @@
 {
   "target": "kosekibijou",
-  "count": 1588,
+  "count": 1589,
   "appearances": [
     {
       "video_id": "b0h8kilUBQk",
@@ -17467,6 +17467,17 @@
       "published_at": "20261205",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/Me4iBZVrvqE",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "9KJ3TQ4CJgQ",
+      "title": "【Culdcept BEGINS】 May the Rolls Be In My Favor...! Playing With Biboo!! #sponsored",
+      "channel_handle": "ninomaeinanis",
+      "channel_name": "Ninomae Ina'nis Ch. hololive",
+      "published_at": "20261206",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/9KJ3TQ4CJgQ",
       "status": "unreviewed",
       "note": null
     }

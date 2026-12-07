@@ -1,6 +1,6 @@
 {
   "target": "inugamikorone",
-  "count": 1172,
+  "count": 1173,
   "appearances": [
     {
       "video_id": "iMqmBxo-Esw",
@@ -12891,6 +12891,17 @@
       "published_at": "20261202",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/25WGykJ5XDw",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "59EByrvhE_w",
+      "title": "【3D LIVE】WOLF DREAM ✨ 重大告知&ゲストあり✨【 #大神ミオ周年記念ライブ2026 】",
+      "channel_handle": "ookamimio",
+      "channel_name": "Mio Channel 大神ミオ",
+      "published_at": "20261203",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/59EByrvhE_w",
       "status": "unreviewed",
       "note": null
     }

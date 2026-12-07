@@ -1,6 +1,6 @@
 {
   "target": "tsunomakiwatame",
-  "count": 1905,
+  "count": 1907,
   "appearances": [
     {
       "video_id": "C58svASFnvI",
@@ -20954,6 +20954,28 @@
       "published_at": "20261204",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/NVurTrUrd2w",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "DclgojiFTkn",
+      "title": "holo Luck Laboratory - Day 2",
+      "channel_handle": "mizumiya_su",
+      "channel_name": "Su Ch. 水宮枢 - FLOW GLOW",
+      "published_at": "20270116",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/DclgojiFTkn",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "59EByrvhE_w",
+      "title": "【3D LIVE】WOLF DREAM ✨ 重大告知&ゲストあり✨【 #大神ミオ周年記念ライブ2026 】",
+      "channel_handle": "ookamimio",
+      "channel_name": "Mio Channel 大神ミオ",
+      "published_at": "20261203",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/59EByrvhE_w",
       "status": "unreviewed",
       "note": null
     }

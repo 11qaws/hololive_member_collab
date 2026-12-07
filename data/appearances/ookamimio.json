@@ -1,6 +1,6 @@
 {
   "target": "ookamimio",
-  "count": 2031,
+  "count": 2033,
   "appearances": [
     {
       "video_id": "iMqmBxo-Esw",
@@ -22340,6 +22340,28 @@
       "published_at": "20261205",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/5N_UFA8K8bM",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "RNSmQHNUbaQ",
+      "title": "★★★ マリカ一緒に練習するホロメン大大大題募集中 ★★★【 #ホロ年末CUP2026 】",
+      "channel_handle": "nekomataokayu",
+      "channel_name": "Okayu Ch. 猫又おかゆ",
+      "published_at": "20261205",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/RNSmQHNUbaQ",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "OzpwCns-Lrw",
+      "title": "【アニメ】存在しない祭りを作ろう!",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261206",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/OzpwCns-Lrw",
       "status": "unreviewed",
       "note": null
     }

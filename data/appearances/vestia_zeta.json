@@ -1,6 +1,6 @@
 {
   "target": "vestia_zeta",
-  "count": 1135,
+  "count": 1136,
   "appearances": [
     {
       "video_id": "rY7cYZcQd8c",
@@ -12484,6 +12484,17 @@
       "published_at": "20270107",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/4k8sz2kr1ok",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "mQ1607LpS8o",
+      "title": "【We were here tomorrow】can we work out as a team mate?【hololive | moona zeta】",
+      "channel_handle": "moona_hoshinova",
+      "channel_name": "Moona Hoshinova hololive",
+      "published_at": "20261207",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/mQ1607LpS8o",
       "status": "unreviewed",
       "note": null
     }

@@ -1,6 +1,6 @@
 {
   "target": "mizumiya_su",
-  "count": 1367,
+  "count": 1373,
   "appearances": [
     {
       "video_id": "cHJXLXU79Nc",
@@ -15036,6 +15036,72 @@
       "published_at": "20261205",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/5N_UFA8K8bM",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "LGA7ciJ1qBU",
+      "title": "【#ホロ幸運研究所】これなんぞ!!枢の企画にプレ招待!?【尾丸ポルカ/ホロライブ】",
+      "channel_handle": "omarupolka",
+      "channel_name": "Polka Ch. 尾丸ポルカ",
+      "published_at": "20261206",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/LGA7ciJ1qBU",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "chlHgC0-EEU",
+      "title": "【 #ホロ幸運研究所 】ハッピーになれると噂の世界に招待された!!!うおおおお!!【音乃瀬奏】#ReGLOSS",
+      "channel_handle": "otonosekanade",
+      "channel_name": "Kanade Ch. 音乃瀬奏 ‐ ReGLOSS",
+      "published_at": "20261206",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/chlHgC0-EEU",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "Dl2lEXv1Lb8",
+      "title": "【Minecraft】ビーター、いい呼び名だなそれ【兎田ぺこら/ホロライブ】#ホロ幸運研究所",
+      "channel_handle": "usadapekora",
+      "channel_name": "Pekora Ch. 兎田ぺこら",
+      "published_at": "20261206",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/Dl2lEXv1Lb8",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "69q-eT4VJIM",
+      "title": "【#ホロ幸運研究所】ラッキッキーの豪運ヴィヴィ参戦!!【#綺々羅々ヴィヴィ #hololive  #FLOWGLOW】",
+      "channel_handle": "kikirara_vivi",
+      "channel_name": "Vivi Ch. 綺々羅々ヴィヴィ - FLOW GLOW",
+      "published_at": "20261206",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/69q-eT4VJIM",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "Wd-lmGegz2w",
+      "title": "【#ホロ幸運研究所】運をください。【ホロライブ/夏色まつり】",
+      "channel_handle": "natsuiromatsuri",
+      "channel_name": "Matsuri Channel 夏色まつり",
+      "published_at": "20261206",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/Wd-lmGegz2w",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "Ih8XmSjpYXU",
+      "title": "【#ホロ幸運研究所】holo Luck Laboratory! Maybe the Luck Was the Friends We Met Along the Way...",
+      "channel_handle": "ninomaeinanis",
+      "channel_name": "Ninomae Ina'nis Ch. hololive",
+      "published_at": "20261206",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/Ih8XmSjpYXU",
       "status": "unreviewed",
       "note": null
     }

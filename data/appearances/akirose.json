@@ -1,6 +1,6 @@
 {
   "target": "akirose",
-  "count": 1346,
+  "count": 1347,
   "appearances": [
     {
       "video_id": "h0jykfxgmj0",
@@ -14805,6 +14805,17 @@
       "published_at": "20261205",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/BbaGuJ1ySjs",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "OzpwCns-Lrw",
+      "title": "【アニメ】存在しない祭りを作ろう!",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261206",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/OzpwCns-Lrw",
       "status": "unreviewed",
       "note": null
     }

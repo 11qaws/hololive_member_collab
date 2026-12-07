@@ -1,6 +1,6 @@
 {
   "target": "himemoriluna",
-  "count": 3553,
+  "count": 3554,
   "entries": [
     {
       "video_id": "QhiKqajK5OI",
@@ -23,6 +23,18 @@
       "thumbnail": "https://img.youtube.com/vi/nHXh0p-xEQd/mqdefault.jpg",
       "partner_handle": "hololive",
       "partner_name": "hololive ホロライブ - VTuber Group",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "HkJBJuzHrmI",
+      "title": "holo Luck Laboratory - Day 1",
+      "published_at": "20261219",
+      "url": "https://youtu.be/HkJBJuzHrmI",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/HkJBJuzHrmI/mqdefault.jpg",
+      "partner_handle": "mizumiya_su",
+      "partner_name": "Su Ch. 水宮枢 - FLOW GLOW",
       "sub_entries": [],
       "paired_self": null
     },
@@ -87,24 +99,24 @@
       "paired_self": null
     },
     {
-      "video_id": "nNYACZoMkRs",
-      "title": "響咲リオナ / Reverberate #Reverberate #姫森ルーナ #響咲リオナ #hololive #shorts #dance",
+      "video_id": "qM-GbXAmE84",
+      "title": "ホロライブ勤続7年…ってコト?!なのら(・o・🍬)【姫森ルーナ/ホロライブ】",
       "published_at": "20261204",
-      "url": "https://youtu.be/nNYACZoMkRs",
+      "url": "https://youtu.be/qM-GbXAmE84",
       "entry_type": "stream",
-      "thumbnail": "https://img.youtube.com/vi/nNYACZoMkRs/mqdefault.jpg",
+      "thumbnail": "https://img.youtube.com/vi/qM-GbXAmE84/mqdefault.jpg",
       "partner_handle": "",
       "partner_name": "",
       "sub_entries": [],
       "paired_self": null
     },
     {
-      "video_id": "qM-GbXAmE84",
-      "title": "ホロライブ勤続7年…ってコト?!なのら(・o・🍬)【姫森ルーナ/ホロライブ】",
-      "published_at": "20261203",
-      "url": "https://youtu.be/qM-GbXAmE84",
+      "video_id": "nNYACZoMkRs",
+      "title": "響咲リオナ / Reverberate #Reverberate #姫森ルーナ #響咲リオナ #hololive #shorts #dance",
+      "published_at": "20261204",
+      "url": "https://youtu.be/nNYACZoMkRs",
       "entry_type": "stream",
-      "thumbnail": "https://img.youtube.com/vi/qM-GbXAmE84/mqdefault.jpg",
+      "thumbnail": "https://img.youtube.com/vi/nNYACZoMkRs/mqdefault.jpg",
       "partner_handle": "",
       "partner_name": "",
       "sub_entries": [],

@@ -1,6 +1,6 @@
 {
   "target": "moona_hoshinova",
-  "count": 1274,
+  "count": 1276,
   "appearances": [
     {
       "video_id": "1YmpbSWWDaI",
@@ -14013,6 +14013,28 @@
       "published_at": "20270107",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/4k8sz2kr1ok",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "DclgojiFTkn",
+      "title": "holo Luck Laboratory - Day 2",
+      "channel_handle": "mizumiya_su",
+      "channel_name": "Su Ch. 水宮枢 - FLOW GLOW",
+      "published_at": "20270116",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/DclgojiFTkn",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "bbJm6P8ghHc",
+      "title": "【We Were Here Tomorrow】i lied. it's today.",
+      "channel_handle": "vestia_zeta",
+      "channel_name": "Vestia Zeta Ch. hololive",
+      "published_at": "20261207",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/bbJm6P8ghHc",
       "status": "unreviewed",
       "note": null
     }

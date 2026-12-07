@@ -1,6 +1,6 @@
 {
   "target": "ninomaeinanis",
-  "count": 1189,
+  "count": 1192,
   "appearances": [
     {
       "video_id": "b0h8kilUBQk",
@@ -13078,6 +13078,39 @@
       "published_at": "20261204",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/NVurTrUrd2w",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "HkJBJuzHrmI",
+      "title": "holo Luck Laboratory - Day 1",
+      "channel_handle": "mizumiya_su",
+      "channel_name": "Su Ch. 水宮枢 - FLOW GLOW",
+      "published_at": "20261219",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/HkJBJuzHrmI",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "H7iohCybD38",
+      "title": "【CuldceptBEGINS】Big brain wooden shovel #sponsored",
+      "channel_handle": "kosekibijou",
+      "channel_name": "Koseki Bijou Ch. hololive",
+      "published_at": "20261206",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/H7iohCybD38",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "OYVDBQsod8Q",
+      "title": "BLU-RAY PRE-ORDERS ARE OPEN!! ✨ | Drawn to Dawn",
+      "channel_handle": "takanashikiara",
+      "channel_name": "Takanashi Kiara Ch. hololive",
+      "published_at": "20261206",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/OYVDBQsod8Q",
       "status": "unreviewed",
       "note": null
     }

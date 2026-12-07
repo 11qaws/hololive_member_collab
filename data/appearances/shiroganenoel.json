@@ -1,6 +1,6 @@
 {
   "target": "shiroganenoel",
-  "count": 1852,
+  "count": 1855,
   "appearances": [
     {
       "video_id": "BADL5x3Ftzc",
@@ -20371,6 +20371,39 @@
       "published_at": "20270107",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/4k8sz2kr1ok",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "DclgojiFTkn",
+      "title": "holo Luck Laboratory - Day 2",
+      "channel_handle": "mizumiya_su",
+      "channel_name": "Su Ch. 水宮枢 - FLOW GLOW",
+      "published_at": "20270116",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/DclgojiFTkn",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "OzpwCns-Lrw",
+      "title": "【アニメ】存在しない祭りを作ろう!",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261206",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/OzpwCns-Lrw",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "TYPz1haPgYU",
+      "title": "今日はノエル先輩と一緒に2ステップ🎶 #hololive #vtuber #dance #Reverberate2ステップチャレンジ",
+      "channel_handle": "isakiriona",
+      "channel_name": "Riona Ch. 響咲リオナ - FLOW GLOW",
+      "published_at": "20261206",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/TYPz1haPgYU",
       "status": "unreviewed",
       "note": null
     }

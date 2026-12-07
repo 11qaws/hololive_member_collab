@@ -1,6 +1,6 @@
 {
   "target": "natsuiromatsuri",
-  "count": 1574,
+  "count": 1576,
   "appearances": [
     {
       "video_id": "h7XYjbvnoHc",
@@ -17313,6 +17313,28 @@
       "published_at": "20261204",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/NVurTrUrd2w",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "HkJBJuzHrmI",
+      "title": "holo Luck Laboratory - Day 1",
+      "channel_handle": "mizumiya_su",
+      "channel_name": "Su Ch. 水宮枢 - FLOW GLOW",
+      "published_at": "20261219",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/HkJBJuzHrmI",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "OzpwCns-Lrw",
+      "title": "【アニメ】存在しない祭りを作ろう!",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261206",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/OzpwCns-Lrw",
       "status": "unreviewed",
       "note": null
     }

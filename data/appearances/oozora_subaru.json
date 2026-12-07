@@ -1,6 +1,6 @@
 {
   "target": "oozora_subaru",
-  "count": 2172,
+  "count": 2174,
   "appearances": [
     {
       "video_id": "_pr72KtKeXw",
@@ -23891,6 +23891,28 @@
       "published_at": "20261205",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/5N_UFA8K8bM",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "HkJBJuzHrmI",
+      "title": "holo Luck Laboratory - Day 1",
+      "channel_handle": "mizumiya_su",
+      "channel_name": "Su Ch. 水宮枢 - FLOW GLOW",
+      "published_at": "20261219",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/HkJBJuzHrmI",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "RNSmQHNUbaQ",
+      "title": "★★★ マリカ一緒に練習するホロメン大大大題募集中 ★★★【 #ホロ年末CUP2026 】",
+      "channel_handle": "nekomataokayu",
+      "channel_name": "Okayu Ch. 猫又おかゆ",
+      "published_at": "20261205",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/RNSmQHNUbaQ",
       "status": "unreviewed",
       "note": null
     }

@@ -1,6 +1,6 @@
 {
   "target": "kureijiollie",
-  "count": 1525,
+  "count": 1527,
   "appearances": [
     {
       "video_id": "VJXXXW8aKX4",
@@ -16774,6 +16774,28 @@
       "published_at": "20270107",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/4k8sz2kr1ok",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "DclgojiFTkn",
+      "title": "holo Luck Laboratory - Day 2",
+      "channel_handle": "mizumiya_su",
+      "channel_name": "Su Ch. 水宮枢 - FLOW GLOW",
+      "published_at": "20270116",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/DclgojiFTkn",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "DZu00x_8vF8",
+      "title": "【#myholoROKU RELAY OPENING】WHO SAID THIS IN HOLORO? Quiz!【hololive holoro | Anya Melfissa】",
+      "channel_handle": "aniamelfissa",
+      "channel_name": "Anya Melfissa Ch. hololive",
+      "published_at": "20261207",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/DZu00x_8vF8",
       "status": "unreviewed",
       "note": null
     }

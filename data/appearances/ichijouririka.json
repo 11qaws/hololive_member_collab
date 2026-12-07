@@ -1,6 +1,6 @@
 {
   "target": "ichijouririka",
-  "count": 1539,
+  "count": 1540,
   "appearances": [
     {
       "video_id": "RGlLewvi5i4",
@@ -16928,6 +16928,17 @@
       "published_at": "20261205",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/tHgRlHFD5eo",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "HkJBJuzHrmI",
+      "title": "holo Luck Laboratory - Day 1",
+      "channel_handle": "mizumiya_su",
+      "channel_name": "Su Ch. 水宮枢 - FLOW GLOW",
+      "published_at": "20261219",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/HkJBJuzHrmI",
       "status": "unreviewed",
       "note": null
     }

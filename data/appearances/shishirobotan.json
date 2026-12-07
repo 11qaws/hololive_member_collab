@@ -1,6 +1,6 @@
 {
   "target": "shishirobotan",
-  "count": 1683,
+  "count": 1684,
   "appearances": [
     {
       "video_id": "aVnsgjemlxz",
@@ -18512,6 +18512,17 @@
       "published_at": "20261203",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/PzL6tWcDfRo",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "HkJBJuzHrmI",
+      "title": "holo Luck Laboratory - Day 1",
+      "channel_handle": "mizumiya_su",
+      "channel_name": "Su Ch. 水宮枢 - FLOW GLOW",
+      "published_at": "20261219",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/HkJBJuzHrmI",
       "status": "unreviewed",
       "note": null
     }

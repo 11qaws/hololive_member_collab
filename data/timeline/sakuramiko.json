@@ -1,6 +1,6 @@
 {
   "target": "sakuramiko",
-  "count": 5776,
+  "count": 5778,
   "entries": [
     {
       "video_id": "QhiKqajK5OI",
@@ -51,6 +51,18 @@
       "paired_self": null
     },
     {
+      "video_id": "HkJBJuzHrmI",
+      "title": "holo Luck Laboratory - Day 1",
+      "published_at": "20261219",
+      "url": "https://youtu.be/HkJBJuzHrmI",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/HkJBJuzHrmI/mqdefault.jpg",
+      "partner_handle": "mizumiya_su",
+      "partner_name": "Su Ch. 水宮枢 - FLOW GLOW",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
       "video_id": "GZQn5p_QiU1",
       "title": "holo Year-End Cup 2026 - Mario Kart 8 DX ",
       "published_at": "20261218",
@@ -71,6 +83,18 @@
       "thumbnail": "https://img.youtube.com/vi/13_DO8TnM_8/mqdefault.jpg",
       "partner_handle": "",
       "partner_name": "",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "OzpwCns-Lrw",
+      "title": "【アニメ】存在しない祭りを作ろう!",
+      "published_at": "20261206",
+      "url": "https://youtu.be/OzpwCns-Lrw",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/OzpwCns-Lrw/mqdefault.jpg",
+      "partner_handle": "hololive",
+      "partner_name": "hololive ホロライブ - VTuber Group",
       "sub_entries": [],
       "paired_self": null
     },

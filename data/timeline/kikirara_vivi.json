@@ -1,6 +1,6 @@
 {
   "target": "kikirara_vivi",
-  "count": 2849,
+  "count": 2852,
   "entries": [
     {
       "video_id": "S0sVsWiJTcs",
@@ -23,6 +23,18 @@
       "thumbnail": "https://img.youtube.com/vi/5yM0sRU5Oz-/mqdefault.jpg",
       "partner_handle": "hololive",
       "partner_name": "hololive ホロライブ - VTuber Group",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "DclgojiFTkn",
+      "title": "holo Luck Laboratory - Day 2",
+      "published_at": "20270116",
+      "url": "https://youtu.be/DclgojiFTkn",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/DclgojiFTkn/mqdefault.jpg",
+      "partner_handle": "mizumiya_su",
+      "partner_name": "Su Ch. 水宮枢 - FLOW GLOW",
       "sub_entries": [],
       "paired_self": null
     },
@@ -59,6 +71,30 @@
       "thumbnail": "https://img.youtube.com/vi/GZQn5p_QiU1/mqdefault.jpg",
       "partner_handle": "rindo_chihaya",
       "partner_name": "Chihaya Ch. 輪堂 千速 - FLOW GLOW",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "3MeuQTxmx_I",
+      "title": "【ハイシン -Haishin-】配信者が題材のトラウマ級ホラーゲーム!?【#綺々羅々ヴィヴィ #hololive  #FLOWGLOW】",
+      "published_at": "20261207",
+      "url": "https://youtu.be/3MeuQTxmx_I",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/3MeuQTxmx_I/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "Tw_nLJQ222g",
+      "title": "アルゴリズムの犬じゃん🐶#vtuber #hololive #dance #shorts",
+      "published_at": "20261207",
+      "url": "https://youtu.be/Tw_nLJQ222g",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/Tw_nLJQ222g/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
       "sub_entries": [],
       "paired_self": null
     },
@@ -112,11 +148,23 @@
     },
     {
       "video_id": "er33g5Dd3mk",
-      "title": "なんの曲のダンスでしょう?💃スーパーヴィヴィちゃんタイム#vtuber #ホロライブ #dance #shorts",
+      "title": "なんの曲のダンスでしょう?💃スーパーヴィヴィちゃんパート#vtuber #ホロライブ #dance #shorts",
       "published_at": "20261205",
       "url": "https://youtu.be/er33g5Dd3mk",
       "entry_type": "stream",
       "thumbnail": "https://img.youtube.com/vi/er33g5Dd3mk/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "oou7vZOqsrY",
+      "title": "【 縦型歌枠 】777,777人目指せ!!【 #綺々羅々ヴィヴィ #hololive  #FLOWGLOW】",
+      "published_at": "20261205",
+      "url": "https://youtu.be/oou7vZOqsrY",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/oou7vZOqsrY/mqdefault.jpg",
       "partner_handle": "",
       "partner_name": "",
       "sub_entries": [],
@@ -6107,18 +6155,6 @@
       "thumbnail": "https://img.youtube.com/vi/ZtrfOJE62Do/mqdefault.jpg",
       "partner_handle": "dev_is_flowglow",
       "partner_name": "hololive DEV_IS FLOW GLOW",
-      "sub_entries": [],
-      "paired_self": null
-    },
-    {
-      "video_id": "oou7vZOqsrY",
-      "title": "【 縦型歌枠 】777,777人目指せ!!【 #綺々羅々ヴィヴィ #hololive  #FLOWGLOW】",
-      "published_at": "20260811",
-      "url": "https://youtu.be/oou7vZOqsrY",
-      "entry_type": "stream",
-      "thumbnail": "https://img.youtube.com/vi/oou7vZOqsrY/mqdefault.jpg",
-      "partner_handle": "",
-      "partner_name": "",
       "sub_entries": [],
       "paired_self": null
     },
