@@ -1,6 +1,6 @@
 {
   "target": "holoen_raorapanthera",
-  "count": 855,
+  "count": 856,
   "appearances": [
     {
       "video_id": "47DiEPu8w3w",
@@ -9404,6 +9404,17 @@
       "published_at": "20270107",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/4k8sz2kr1ok",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "0KQyY_gCGlD",
+      "title": "SMITTEN - game idk lah  ¯\\_ (ᵕ—ᴗ—)_/¯",
+      "channel_handle": "kaelakovalskia",
+      "channel_name": "Kaela Kovalskia Ch. hololive",
+      "published_at": "20261208",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/0KQyY_gCGlD",
       "status": "unreviewed",
       "note": null
     }

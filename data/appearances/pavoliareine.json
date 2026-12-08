@@ -1,6 +1,6 @@
 {
   "target": "pavoliareine",
-  "count": 1050,
+  "count": 1052,
   "appearances": [
     {
       "video_id": "XqtmxbIUVAs",
@@ -11549,6 +11549,28 @@
       "published_at": "20261207",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/DZu00x_8vF8",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "UGOQsFWSHxC",
+      "title": "Reine - Chill collab game (?)",
+      "channel_handle": "kaelakovalskia",
+      "channel_name": "Kaela Kovalskia Ch. hololive",
+      "published_at": "20261211",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/UGOQsFWSHxC",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "5hZC6q88hUo",
+      "title": "【DRAWING - #myholoROKU】 ME AND REINE ARE DRAWING TOGETHER!! THIS TAKES ME BACK~ 【Kureiji Ollie】",
+      "channel_handle": "kureijiollie",
+      "channel_name": "Kureiji Ollie Ch. hololive",
+      "published_at": "20261202",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/5hZC6q88hUo",
       "status": "unreviewed",
       "note": null
     }

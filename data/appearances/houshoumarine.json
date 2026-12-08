@@ -1,6 +1,6 @@
 {
   "target": "houshoumarine",
-  "count": 1734,
+  "count": 1735,
   "appearances": [
     {
       "video_id": "o2FPFGroPQQ",
@@ -19073,6 +19073,17 @@
       "published_at": "20261203",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/i7hkgH73qLg",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "JuC5KFK6n54",
+      "title": "【何曲知ってる?】ホロライブ発 バズったダンス曲 #hololive #ホロライブ",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261208",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/JuC5KFK6n54",
       "status": "unreviewed",
       "note": null
     }

@@ -1,6 +1,6 @@
 {
   "target": "sakuramiko",
-  "count": 2466,
+  "count": 2467,
   "appearances": [
     {
       "video_id": "gxCeSioT-W8",
@@ -27125,6 +27125,17 @@
       "published_at": "20261206",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/OzpwCns-Lrw",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "Bd_UAni1yww",
+      "title": "【 古今東西ダービー 】自分の名付けた馬が走る!?最強の名を名付けろ!!!【ホロライブ】",
+      "channel_handle": "takanelui",
+      "channel_name": "Lui ch. 鷹嶺ルイ - holoX -",
+      "published_at": "20261208",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/Bd_UAni1yww",
       "status": "unreviewed",
       "note": null
     }

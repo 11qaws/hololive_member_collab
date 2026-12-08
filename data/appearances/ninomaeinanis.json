@@ -1,6 +1,6 @@
 {
   "target": "ninomaeinanis",
-  "count": 1192,
+  "count": 1193,
   "appearances": [
     {
       "video_id": "b0h8kilUBQk",
@@ -13111,6 +13111,17 @@
       "published_at": "20261206",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/OYVDBQsod8Q",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "r-DJ0u8xrEM",
+      "title": "VIZ Holiday Mystery Manga & Anime Unboxing! with Ina and Shiori! #sponsored",
+      "channel_handle": "moricalliope",
+      "channel_name": "Mori Calliope Ch. hololive",
+      "published_at": "20261208",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/r-DJ0u8xrEM",
       "status": "unreviewed",
       "note": null
     }

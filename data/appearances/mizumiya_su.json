@@ -1,6 +1,6 @@
 {
   "target": "mizumiya_su",
-  "count": 1373,
+  "count": 1374,
   "appearances": [
     {
       "video_id": "cHJXLXU79Nc",
@@ -15102,6 +15102,17 @@
       "published_at": "20261206",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/Ih8XmSjpYXU",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "iMRY-IvCLhQ",
+      "title": "【#FGタイパの達人】効率重視で大騒ぎ!?2つのタスクを同時進行!⏰🧹",
+      "channel_handle": "dev_is_flowglow",
+      "channel_name": "hololive FLOW GLOW",
+      "published_at": "20261207",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/iMRY-IvCLhQ",
       "status": "unreviewed",
       "note": null
     }

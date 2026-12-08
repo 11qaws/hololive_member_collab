@@ -1,6 +1,6 @@
 {
   "target": "vestia_zeta",
-  "count": 1136,
+  "count": 1137,
   "appearances": [
     {
       "video_id": "rY7cYZcQd8c",
@@ -12495,6 +12495,17 @@
       "published_at": "20261207",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/mQ1607LpS8o",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "1fVNQ675vO8",
+      "title": "digidawdigidigidaw #shorts #hololive #kobokanaeru #vestiazeta",
+      "channel_handle": "kobokanaeru",
+      "channel_name": "Kobo Kanaeru Ch. hololive",
+      "published_at": "20261207",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/1fVNQ675vO8",
       "status": "unreviewed",
       "note": null
     }

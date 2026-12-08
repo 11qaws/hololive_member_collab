@@ -1,6 +1,6 @@
 {
   "target": "isakiriona",
-  "count": 1337,
+  "count": 1339,
   "appearances": [
     {
       "video_id": "KP63-KJkjvg",
@@ -14706,6 +14706,28 @@
       "published_at": "20261205",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/RNSmQHNUbaQ",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "iMRY-IvCLhQ",
+      "title": "【#FGタイパの達人】効率重視で大騒ぎ!?2つのタスクを同時進行!⏰🧹",
+      "channel_handle": "dev_is_flowglow",
+      "channel_name": "hololive FLOW GLOW",
+      "published_at": "20261207",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/iMRY-IvCLhQ",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "s1a_6DdBk4w",
+      "title": "リオナの『Reverberate』ポルカロイドも一緒に✨️ステップ‼️ #響咲リオナ #Reverberate #shorts #vtuber",
+      "channel_handle": "omarupolka",
+      "channel_name": "Polka Ch. 尾丸ポルカ",
+      "published_at": "20261207",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/s1a_6DdBk4w",
       "status": "unreviewed",
       "note": null
     }

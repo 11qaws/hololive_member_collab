@@ -1,6 +1,6 @@
 {
   "target": "otonosekanade",
-  "count": 1325,
+  "count": 1327,
   "appearances": [
     {
       "video_id": "Z2gNB4B4kLY",
@@ -14574,6 +14574,28 @@
       "published_at": "20270116",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/DclgojiFTkn",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "3vHByoJQxxo",
+      "title": "【👓】やっちゃった……! /Messed up…! #hololive #ホロライブ #コント #不注意",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261207",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/3vHByoJQxxo",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "nVioEGDBSqs",
+      "title": "新曲Gratitune 円になってダンス✨ #ReGLOSS #Gratitune #VTuber #Shorts",
+      "channel_handle": "hololivedev_is",
+      "channel_name": "hololive ReGLOSS",
+      "published_at": "20261207",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/nVioEGDBSqs",
       "status": "unreviewed",
       "note": null
     }

@@ -1,6 +1,6 @@
 {
   "target": "houshoumarine",
-  "count": 3731,
+  "count": 3733,
   "entries": [
     {
       "video_id": "oq62Hmf6VCU",
@@ -33,6 +33,30 @@
       "url": "https://youtu.be/1izBd_B1_Ld",
       "entry_type": "collab",
       "thumbnail": "https://img.youtube.com/vi/1izBd_B1_Ld/mqdefault.jpg",
+      "partner_handle": "hololive",
+      "partner_name": "hololive ホロライブ - VTuber Group",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "6zW7BAfxt_8",
+      "title": "【30代】肩こりがひどすぎる件について#shorts",
+      "published_at": "20261208",
+      "url": "https://youtu.be/6zW7BAfxt_8",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/6zW7BAfxt_8/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "JuC5KFK6n54",
+      "title": "【何曲知ってる?】ホロライブ発 バズったダンス曲 #hololive #ホロライブ",
+      "published_at": "20261208",
+      "url": "https://youtu.be/JuC5KFK6n54",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/JuC5KFK6n54/mqdefault.jpg",
       "partner_handle": "hololive",
       "partner_name": "hololive ホロライブ - VTuber Group",
       "sub_entries": [],
