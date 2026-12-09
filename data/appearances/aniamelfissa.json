@@ -1,6 +1,6 @@
 {
   "target": "aniamelfissa",
-  "count": 1568,
+  "count": 1570,
   "appearances": [
     {
       "video_id": "BADL5x3Ftzc",
@@ -17247,6 +17247,28 @@
       "published_at": "20261207",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/GXkLeM-Wz4M",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "svH8tZwMzK4",
+      "title": "【熱弁】メガネで世界を救う……【#メガネクイーン選手権】",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261208",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/svH8tZwMzK4",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "r1Yd6jhBT9I",
+      "title": "【#myholoROKU】 6 YEARS WITH HOLORO!! 【Kureiji Ollie】",
+      "channel_handle": "kureijiollie",
+      "channel_name": "Kureiji Ollie Ch. hololive",
+      "published_at": "20261205",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/r1Yd6jhBT9I",
       "status": "unreviewed",
       "note": null
     }

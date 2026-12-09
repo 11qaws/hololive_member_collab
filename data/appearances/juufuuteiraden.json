@@ -1,6 +1,6 @@
 {
   "target": "juufuuteiraden",
-  "count": 968,
+  "count": 969,
   "appearances": [
     {
       "video_id": "azxyUy7t_gw",
@@ -10647,6 +10647,17 @@
       "published_at": "20261207",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/nVioEGDBSqs",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "dtOTXqm4U3w",
+      "title": "ReGLOSS AR LIVE 「X-ReCHORD」は見てくれましたか〜?新曲 #Gratitune とともにぜひお楽しみください✨ #ReGLOSS #ReGLOSS_ARLIVE #VTuber",
+      "channel_handle": "hololivedev_is",
+      "channel_name": "hololive ReGLOSS",
+      "published_at": "20261209",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/dtOTXqm4U3w",
       "status": "unreviewed",
       "note": null
     }

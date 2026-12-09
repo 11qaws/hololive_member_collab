@@ -1,6 +1,6 @@
 {
   "target": "robocosan",
-  "count": 1381,
+  "count": 1382,
   "appearances": [
     {
       "video_id": "HFxJG_uIOd8",
@@ -15190,6 +15190,17 @@
       "published_at": "20261206",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/OzpwCns-Lrw",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "pyL3QSDqtA8",
+      "title": "【 #ホロおバカ人狼 】FEIGN!すうはバカじゃないんだ‼️【水宮枢/ホロライブ】",
+      "channel_handle": "mizumiya_su",
+      "channel_name": "Su Ch. 水宮枢 - FLOW GLOW",
+      "published_at": "20261208",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/pyL3QSDqtA8",
       "status": "unreviewed",
       "note": null
     }

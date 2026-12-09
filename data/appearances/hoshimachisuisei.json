@@ -1,6 +1,6 @@
 {
   "target": "hoshimachisuisei",
-  "count": 1511,
+  "count": 1512,
   "appearances": [
     {
       "video_id": "2qwcnPaszhA",
@@ -16620,6 +16620,17 @@
       "published_at": "20261208",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/JuC5KFK6n54",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "mkzdRokbdAg",
+      "title": "【マイクラ】一体何が始まるんです?【尾丸ポルカ/ホロライブ】",
+      "channel_handle": "omarupolka",
+      "channel_name": "Polka Ch. 尾丸ポルカ",
+      "published_at": "20210516",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/mkzdRokbdAg",
       "status": "unreviewed",
       "note": null
     }

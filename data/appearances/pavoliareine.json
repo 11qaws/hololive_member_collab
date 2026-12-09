@@ -1,6 +1,6 @@
 {
   "target": "pavoliareine",
-  "count": 1052,
+  "count": 1053,
   "appearances": [
     {
       "video_id": "XqtmxbIUVAs",
@@ -11571,6 +11571,17 @@
       "published_at": "20261202",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/5hZC6q88hUo",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "r1Yd6jhBT9I",
+      "title": "【#myholoROKU】 6 YEARS WITH HOLORO!! 【Kureiji Ollie】",
+      "channel_handle": "kureijiollie",
+      "channel_name": "Kureiji Ollie Ch. hololive",
+      "published_at": "20261205",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/r1Yd6jhBT9I",
       "status": "unreviewed",
       "note": null
     }

@@ -1,6 +1,6 @@
 {
   "target": "isakiriona",
-  "count": 1339,
+  "count": 1343,
   "appearances": [
     {
       "video_id": "KP63-KJkjvg",
@@ -14728,6 +14728,50 @@
       "published_at": "20261207",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/s1a_6DdBk4w",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "lSH2V7NvhIE",
+      "title": "【メンバーシップ限定#FG3Dライブ 推しカメラ】stay by my side  【#綺々羅々ヴィヴィ/#FLOWGLOW】",
+      "channel_handle": "kikirara_vivi",
+      "channel_name": "Vivi Ch. 綺々羅々ヴィヴィ - FLOW GLOW",
+      "published_at": "20251205",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/lSH2V7NvhIE",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "cAmyvrjDriU",
+      "title": "【メンバーシップ限定#FG3Dライブ 推しカメラ】LOAD 【#綺々羅々ヴィヴィ/#FLOWGLOW】",
+      "channel_handle": "kikirara_vivi",
+      "channel_name": "Vivi Ch. 綺々羅々ヴィヴィ - FLOW GLOW",
+      "published_at": "20251205",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/cAmyvrjDriU",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "lx5oDWzik4I",
+      "title": "【メンバーシップ限定#FG3Dライブ 推しカメラ】MAKE IT, BREAK IT【#綺々羅々ヴィヴィ/#FLOWGLOW】",
+      "channel_handle": "kikirara_vivi",
+      "channel_name": "Vivi Ch. 綺々羅々ヴィヴィ - FLOW GLOW",
+      "published_at": "20251204",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/lx5oDWzik4I",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "WcTXJWL5OQI",
+      "title": "【メンバーシップ限定#FG3Dライブ 推しカメラ】good enough【#綺々羅々ヴィヴィ/#FLOWGLOW】",
+      "channel_handle": "kikirara_vivi",
+      "channel_name": "Vivi Ch. 綺々羅々ヴィヴィ - FLOW GLOW",
+      "published_at": "20251204",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/WcTXJWL5OQI",
       "status": "unreviewed",
       "note": null
     }

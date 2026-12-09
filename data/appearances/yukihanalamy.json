@@ -1,6 +1,6 @@
 {
   "target": "yukihanalamy",
-  "count": 1424,
+  "count": 1425,
   "appearances": [
     {
       "video_id": "aVnsgjemlxz",
@@ -15663,6 +15663,17 @@
       "published_at": "20270107",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/4k8sz2kr1ok",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "iNVBAabvQ20",
+      "title": "そんなのありかよwww #hololive #ホロライブ #ホロぐら #玉入れ",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261209",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/iNVBAabvQ20",
       "status": "unreviewed",
       "note": null
     }

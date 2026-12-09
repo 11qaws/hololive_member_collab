@@ -1,6 +1,6 @@
 {
   "target": "hoshimachisuisei",
-  "count": 3134,
+  "count": 3136,
   "entries": [
     {
       "video_id": "5yM0sRU5Oz-",
@@ -35,6 +35,18 @@
       "thumbnail": "https://img.youtube.com/vi/GZQn5p_QiU1/mqdefault.jpg",
       "partner_handle": "rindo_chihaya",
       "partner_name": "Chihaya Ch. 輪堂 千速 - FLOW GLOW",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "vPuFd6XJcM4",
+      "title": "だって僕は / 星街すいせい(official)",
+      "published_at": "20261209",
+      "url": "https://youtu.be/vPuFd6XJcM4",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/vPuFd6XJcM4/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
       "sub_entries": [],
       "paired_self": null
     },
@@ -27863,6 +27875,18 @@
       "thumbnail": "https://img.youtube.com/vi/_tBPkFRDlY4/mqdefault.jpg",
       "partner_handle": "shiranuiflare",
       "partner_name": "Flare Ch. 不知火フレア",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "mkzdRokbdAg",
+      "title": "【マイクラ】一体何が始まるんです?【尾丸ポルカ/ホロライブ】",
+      "published_at": "20210516",
+      "url": "https://youtu.be/mkzdRokbdAg",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/mkzdRokbdAg/mqdefault.jpg",
+      "partner_handle": "omarupolka",
+      "partner_name": "Polka Ch. 尾丸ポルカ",
       "sub_entries": [],
       "paired_self": null
     },

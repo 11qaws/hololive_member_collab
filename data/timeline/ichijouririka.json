@@ -1,6 +1,6 @@
 {
   "target": "ichijouririka",
-  "count": 2975,
+  "count": 2977,
   "entries": [
     {
       "video_id": "nHXh0p-xEQd",
@@ -51,6 +51,18 @@
       "paired_self": null
     },
     {
+      "video_id": "dtOTXqm4U3w",
+      "title": "ReGLOSS AR LIVE 「X-ReCHORD」は見てくれましたか〜?新曲 #Gratitune とともにぜひお楽しみください✨ #ReGLOSS #ReGLOSS_ARLIVE #VTuber",
+      "published_at": "20261209",
+      "url": "https://youtu.be/dtOTXqm4U3w",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/dtOTXqm4U3w/mqdefault.jpg",
+      "partner_handle": "hololivedev_is",
+      "partner_name": "hololive ReGLOSS",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
       "video_id": "b_Wzv3WGixI",
       "title": "リズムに合わせてタップして🎶 #shorts",
       "published_at": "20261207",
@@ -83,6 +95,18 @@
       "thumbnail": "https://img.youtube.com/vi/nVioEGDBSqs/mqdefault.jpg",
       "partner_handle": "hololivedev_is",
       "partner_name": "hololive ReGLOSS",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "EpY0fXIpUEg",
+      "title": "【#生スバル】初心者麻雀会に向けて…!!!!りりかコーチに麻雀教えてもらうしゅばああああああああああああああああああ!!：Hololive Mahjong【ホロライブ/大空スバル】",
+      "published_at": "20261207",
+      "url": "https://youtu.be/EpY0fXIpUEg",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/EpY0fXIpUEg/mqdefault.jpg",
+      "partner_handle": "oozora_subaru",
+      "partner_name": "Subaru Ch. 大空スバル",
       "sub_entries": [],
       "paired_self": null
     },

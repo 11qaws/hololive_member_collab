@@ -1,6 +1,6 @@
 {
   "target": "otonosekanade",
-  "count": 1327,
+  "count": 1330,
   "appearances": [
     {
       "video_id": "Z2gNB4B4kLY",
@@ -14596,6 +14596,39 @@
       "published_at": "20261207",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/nVioEGDBSqs",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "pyL3QSDqtA8",
+      "title": "【 #ホロおバカ人狼 】FEIGN!すうはバカじゃないんだ‼️【水宮枢/ホロライブ】",
+      "channel_handle": "mizumiya_su",
+      "channel_name": "Su Ch. 水宮枢 - FLOW GLOW",
+      "published_at": "20261208",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/pyL3QSDqtA8",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "s3XccPEUS6U",
+      "title": "【 #ホロおバカ人狼 】FEIGN!おバカだ~~~れだ~~?? 【ホロライブ/ ロボ子さん 】",
+      "channel_handle": "robocosan",
+      "channel_name": "Roboco Ch. - ロボ子",
+      "published_at": "20261209",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/s3XccPEUS6U",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "dtOTXqm4U3w",
+      "title": "ReGLOSS AR LIVE 「X-ReCHORD」は見てくれましたか〜?新曲 #Gratitune とともにぜひお楽しみください✨ #ReGLOSS #ReGLOSS_ARLIVE #VTuber",
+      "channel_handle": "hololivedev_is",
+      "channel_name": "hololive ReGLOSS",
+      "published_at": "20261209",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/dtOTXqm4U3w",
       "status": "unreviewed",
       "note": null
     }

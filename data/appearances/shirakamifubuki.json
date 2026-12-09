@@ -1,6 +1,6 @@
 {
   "target": "shirakamifubuki",
-  "count": 3598,
+  "count": 3600,
   "appearances": [
     {
       "video_id": "wICLEm3Og28",
@@ -39577,6 +39577,28 @@
       "published_at": "20261208",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/BHSv_C1SgAw",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "pyL3QSDqtA8",
+      "title": "【 #ホロおバカ人狼 】FEIGN!すうはバカじゃないんだ‼️【水宮枢/ホロライブ】",
+      "channel_handle": "mizumiya_su",
+      "channel_name": "Su Ch. 水宮枢 - FLOW GLOW",
+      "published_at": "20261208",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/pyL3QSDqtA8",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "s3XccPEUS6U",
+      "title": "【 #ホロおバカ人狼 】FEIGN!おバカだ~~~れだ~~?? 【ホロライブ/ ロボ子さん 】",
+      "channel_handle": "robocosan",
+      "channel_name": "Roboco Ch. - ロボ子",
+      "published_at": "20261209",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/s3XccPEUS6U",
       "status": "unreviewed",
       "note": null
     }

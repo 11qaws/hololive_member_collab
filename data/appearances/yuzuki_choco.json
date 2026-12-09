@@ -1,6 +1,6 @@
 {
   "target": "yuzuki_choco",
-  "count": 1086,
+  "count": 1088,
   "appearances": [
     {
       "video_id": "QpYSkEMJeTM",
@@ -11945,6 +11945,28 @@
       "published_at": "20261205",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/jiTXHuiGDCk",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "tFYr2X_p23w",
+      "title": "【#アキちょこナイパレ|第64回】友達の間違いはその場で指摘VS後からこっそり伝える|シスターローズの懺悔室🌹~深夜のひとくちラジオ~",
+      "channel_handle": "akirose",
+      "channel_name": "アキロゼCh。Vtuber/ホロライブ所属",
+      "published_at": "20261207",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/tFYr2X_p23w",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "svH8tZwMzK4",
+      "title": "【熱弁】メガネで世界を救う……【#メガネクイーン選手権】",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261208",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/svH8tZwMzK4",
       "status": "unreviewed",
       "note": null
     }

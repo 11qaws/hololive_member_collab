@@ -1,6 +1,6 @@
 {
   "target": "shiranuiflare",
-  "count": 1639,
+  "count": 1641,
   "appearances": [
     {
       "video_id": "BADL5x3Ftzc",
@@ -18028,6 +18028,28 @@
       "published_at": "20270107",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/4k8sz2kr1ok",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "Cq10mbb7w54",
+      "title": "【Minecraft】不知火建設インターンの星街です。招集されました。【ホロライブ / 星街すいせい】",
+      "channel_handle": "hoshimachisuisei",
+      "channel_name": "Suisei Channel",
+      "published_at": "20210516",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/Cq10mbb7w54",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "mkzdRokbdAg",
+      "title": "【マイクラ】一体何が始まるんです?【尾丸ポルカ/ホロライブ】",
+      "channel_handle": "omarupolka",
+      "channel_name": "Polka Ch. 尾丸ポルカ",
+      "published_at": "20210516",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/mkzdRokbdAg",
       "status": "unreviewed",
       "note": null
     }

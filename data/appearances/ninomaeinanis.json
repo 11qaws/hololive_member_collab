@@ -1,6 +1,6 @@
 {
   "target": "ninomaeinanis",
-  "count": 1193,
+  "count": 1194,
   "appearances": [
     {
       "video_id": "b0h8kilUBQk",
@@ -13122,6 +13122,17 @@
       "published_at": "20261208",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/r-DJ0u8xrEM",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "xKkr6iNm8Uo",
+      "title": "【GIRLS' FRONTLINE 2: EXILIUM 2nd Anniversary (BIRTHDAY GALA)】Happy birthday to WOMEN! #pr",
+      "channel_handle": "kosekibijou",
+      "channel_name": "Koseki Bijou Ch. hololive",
+      "published_at": "20261209",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/xKkr6iNm8Uo",
       "status": "unreviewed",
       "note": null
     }

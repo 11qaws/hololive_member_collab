@@ -1,6 +1,6 @@
 {
   "target": "omarupolka",
-  "count": 2032,
+  "count": 2035,
   "appearances": [
     {
       "video_id": "aVnsgjemlxz",
@@ -22351,6 +22351,39 @@
       "published_at": "20270116",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/DclgojiFTkn",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "iNVBAabvQ20",
+      "title": "そんなのありかよwww #hololive #ホロライブ #ホロぐら #玉入れ",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261209",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/iNVBAabvQ20",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "YjTdgiXfvHA",
+      "title": "今日はポルポルと2ステップチャレンジ🎶 #hololive #vtuber #shorts #dance",
+      "channel_handle": "isakiriona",
+      "channel_name": "Riona Ch. 響咲リオナ - FLOW GLOW",
+      "published_at": "20261208",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/YjTdgiXfvHA",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "Cq10mbb7w54",
+      "title": "【Minecraft】不知火建設インターンの星街です。招集されました。【ホロライブ / 星街すいせい】",
+      "channel_handle": "hoshimachisuisei",
+      "channel_name": "Suisei Channel",
+      "published_at": "20210516",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/Cq10mbb7w54",
       "status": "unreviewed",
       "note": null
     }

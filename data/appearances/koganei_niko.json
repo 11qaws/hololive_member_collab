@@ -1,6 +1,6 @@
 {
   "target": "koganei_niko",
-  "count": 938,
+  "count": 943,
   "appearances": [
     {
       "video_id": "BADL5x3Ftzc",
@@ -10317,6 +10317,61 @@
       "published_at": "20261207",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/iMRY-IvCLhQ",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "svH8tZwMzK4",
+      "title": "【熱弁】メガネで世界を救う……【#メガネクイーン選手権】",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261208",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/svH8tZwMzK4",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "lSH2V7NvhIE",
+      "title": "【メンバーシップ限定#FG3Dライブ 推しカメラ】stay by my side  【#綺々羅々ヴィヴィ/#FLOWGLOW】",
+      "channel_handle": "kikirara_vivi",
+      "channel_name": "Vivi Ch. 綺々羅々ヴィヴィ - FLOW GLOW",
+      "published_at": "20251205",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/lSH2V7NvhIE",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "cAmyvrjDriU",
+      "title": "【メンバーシップ限定#FG3Dライブ 推しカメラ】LOAD 【#綺々羅々ヴィヴィ/#FLOWGLOW】",
+      "channel_handle": "kikirara_vivi",
+      "channel_name": "Vivi Ch. 綺々羅々ヴィヴィ - FLOW GLOW",
+      "published_at": "20251205",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/cAmyvrjDriU",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "lx5oDWzik4I",
+      "title": "【メンバーシップ限定#FG3Dライブ 推しカメラ】MAKE IT, BREAK IT【#綺々羅々ヴィヴィ/#FLOWGLOW】",
+      "channel_handle": "kikirara_vivi",
+      "channel_name": "Vivi Ch. 綺々羅々ヴィヴィ - FLOW GLOW",
+      "published_at": "20251204",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/lx5oDWzik4I",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "WcTXJWL5OQI",
+      "title": "【メンバーシップ限定#FG3Dライブ 推しカメラ】good enough【#綺々羅々ヴィヴィ/#FLOWGLOW】",
+      "channel_handle": "kikirara_vivi",
+      "channel_name": "Vivi Ch. 綺々羅々ヴィヴィ - FLOW GLOW",
+      "published_at": "20251204",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/WcTXJWL5OQI",
       "status": "unreviewed",
       "note": null
     }

@@ -1,6 +1,6 @@
 {
   "target": "kureijiollie",
-  "count": 1528,
+  "count": 1530,
   "appearances": [
     {
       "video_id": "VJXXXW8aKX4",
@@ -16807,6 +16807,28 @@
       "published_at": "20261207",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/QVpcTvlTfU0",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "svH8tZwMzK4",
+      "title": "【熱弁】メガネで世界を救う……【#メガネクイーン選手権】",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261208",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/svH8tZwMzK4",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "Pp8ShxgyhGE",
+      "title": "Let's Talk hololive fes./EXPO! ~History & Beyond~",
+      "channel_handle": "hololiveenglish",
+      "channel_name": "hololive English",
+      "published_at": "20261208",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/Pp8ShxgyhGE",
       "status": "unreviewed",
       "note": null
     }
