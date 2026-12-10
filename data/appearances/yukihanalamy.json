@@ -1,6 +1,6 @@
 {
   "target": "yukihanalamy",
-  "count": 1425,
+  "count": 1426,
   "appearances": [
     {
       "video_id": "aVnsgjemlxz",
@@ -15674,6 +15674,17 @@
       "published_at": "20261209",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/iNVBAabvQ20",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "aa8btOV3VGM",
+      "title": "【りりらでん日本酒の会特別版】3Dでリアル凸待ち!選りすぐり日本酒揃ってます。告知あり!【儒烏風亭らでん/一条莉々華】",
+      "channel_handle": "juufuuteiraden",
+      "channel_name": "Raden Ch. 儒烏風亭らでん ‐ ReGLOSS",
+      "published_at": "20261209",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/aa8btOV3VGM",
       "status": "unreviewed",
       "note": null
     }

@@ -1,6 +1,6 @@
 {
   "target": "aniamelfissa",
-  "count": 1570,
+  "count": 1571,
   "appearances": [
     {
       "video_id": "BADL5x3Ftzc",
@@ -17269,6 +17269,17 @@
       "published_at": "20261205",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/r1Yd6jhBT9I",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "GTr0Ww4u5rU",
+      "title": "【DXプラン限定】公式番組 アフタートーク! #39 【#メガネクイーン選手権】",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261208",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/GTr0Ww4u5rU",
       "status": "unreviewed",
       "note": null
     }

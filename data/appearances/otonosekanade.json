@@ -1,6 +1,6 @@
 {
   "target": "otonosekanade",
-  "count": 1330,
+  "count": 1333,
   "appearances": [
     {
       "video_id": "Z2gNB4B4kLY",
@@ -14629,6 +14629,39 @@
       "published_at": "20261209",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/dtOTXqm4U3w",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "T7u0R-Js_qc",
+      "title": "【#ホロおバカ人狼】ころね支店【Feign】",
+      "channel_handle": "inugamikorone",
+      "channel_name": "Korone Ch. 戌神ころね",
+      "published_at": "20261209",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/T7u0R-Js_qc",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "DQgmB756aM0",
+      "title": "【  #ホロおバカ人狼 】FEIGN! よくかんないけど!キツネは無害なのです!【ホロライブ/白上フブキ】",
+      "channel_handle": "shirakamifubuki",
+      "channel_name": "フブキCh。白上フブキ",
+      "published_at": "20261210",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/DQgmB756aM0",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "4p8oeS5WfyI",
+      "title": "【 #ホロおバカ人狼 】おばかなのは だあれ❔🍙【 猫又おかゆ視点/ホロライブ 】",
+      "channel_handle": "nekomataokayu",
+      "channel_name": "Okayu Ch. 猫又おかゆ",
+      "published_at": "20261209",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/4p8oeS5WfyI",
       "status": "unreviewed",
       "note": null
     }

@@ -1,6 +1,6 @@
 {
   "target": "ourokronii",
-  "count": 1099,
+  "count": 1100,
   "appearances": [
     {
       "video_id": "u5ice9Ud8Rk",
@@ -12088,6 +12088,17 @@
       "published_at": "20261208",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/Pp8ShxgyhGE",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "qDAO4c-UJKA",
+      "title": "【GIRLS' FRONTLINE 2: EXILIUM】 Let's Celebrate the 2nd Anniversary (BIRTHDAY GALA) Together!!!! #pr",
+      "channel_handle": "ninomaeinanis",
+      "channel_name": "Ninomae Ina'nis Ch. hololive",
+      "published_at": "20261209",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/qDAO4c-UJKA",
       "status": "unreviewed",
       "note": null
     }

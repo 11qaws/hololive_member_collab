@@ -1,6 +1,6 @@
 {
   "target": "ourokronii",
-  "count": 1956,
+  "count": 1959,
   "entries": [
     {
       "video_id": "oq62Hmf6VCU",
@@ -27,6 +27,30 @@
       "paired_self": null
     },
     {
+      "video_id": "EMyHiH_PuAI",
+      "title": "【Drawquarium】Making My OC Fish",
+      "published_at": "20261210",
+      "url": "https://youtu.be/EMyHiH_PuAI",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/EMyHiH_PuAI/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "T50ChEzFJDM",
+      "title": "[Girls' Frontline 2: Exilium] 2nd Anniversary Birthday Gala Huzzah 🎉 #sponsored",
+      "published_at": "20261209",
+      "url": "https://youtu.be/T50ChEzFJDM",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/T50ChEzFJDM/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
       "video_id": "xKkr6iNm8Uo",
       "title": "【GIRLS' FRONTLINE 2: EXILIUM 2nd Anniversary (BIRTHDAY GALA)】Happy birthday to WOMEN! #pr",
       "published_at": "20261209",
@@ -35,6 +59,18 @@
       "thumbnail": "https://img.youtube.com/vi/xKkr6iNm8Uo/mqdefault.jpg",
       "partner_handle": "kosekibijou",
       "partner_name": "Koseki Bijou Ch. hololive",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "qDAO4c-UJKA",
+      "title": "【GIRLS' FRONTLINE 2: EXILIUM】 Let's Celebrate the 2nd Anniversary (BIRTHDAY GALA) Together!!!! #pr",
+      "published_at": "20261209",
+      "url": "https://youtu.be/qDAO4c-UJKA",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/qDAO4c-UJKA/mqdefault.jpg",
+      "partner_handle": "ninomaeinanis",
+      "partner_name": "Ninomae Ina'nis Ch. hololive",
       "sub_entries": [],
       "paired_self": null
     },

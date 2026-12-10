@@ -1,6 +1,6 @@
 {
   "target": "mizumiya_su",
-  "count": 1379,
+  "count": 1383,
   "appearances": [
     {
       "video_id": "cHJXLXU79Nc",
@@ -15168,6 +15168,50 @@
       "published_at": "20251204",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/WcTXJWL5OQI",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "T7u0R-Js_qc",
+      "title": "【#ホロおバカ人狼】ころね支店【Feign】",
+      "channel_handle": "inugamikorone",
+      "channel_name": "Korone Ch. 戌神ころね",
+      "published_at": "20261209",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/T7u0R-Js_qc",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "2cVCkC-1YAg",
+      "title": "【 #ホロおバカ人狼 】バカって言ったやつがバカだから!!!【音乃瀬奏】#ReGLOSS",
+      "channel_handle": "otonosekanade",
+      "channel_name": "Kanade Ch. 音乃瀬奏 ‐ ReGLOSS",
+      "published_at": "20261210",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/2cVCkC-1YAg",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "DQgmB756aM0",
+      "title": "【  #ホロおバカ人狼 】FEIGN! よくかんないけど!キツネは無害なのです!【ホロライブ/白上フブキ】",
+      "channel_handle": "shirakamifubuki",
+      "channel_name": "フブキCh。白上フブキ",
+      "published_at": "20261210",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/DQgmB756aM0",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "4p8oeS5WfyI",
+      "title": "【 #ホロおバカ人狼 】おばかなのは だあれ❔🍙【 猫又おかゆ視点/ホロライブ 】",
+      "channel_handle": "nekomataokayu",
+      "channel_name": "Okayu Ch. 猫又おかゆ",
+      "published_at": "20261209",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/4p8oeS5WfyI",
       "status": "unreviewed",
       "note": null
     }

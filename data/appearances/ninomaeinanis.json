@@ -1,6 +1,6 @@
 {
   "target": "ninomaeinanis",
-  "count": 1194,
+  "count": 1195,
   "appearances": [
     {
       "video_id": "b0h8kilUBQk",
@@ -13133,6 +13133,17 @@
       "published_at": "20261209",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/xKkr6iNm8Uo",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "T50ChEzFJDM",
+      "title": "[Girls' Frontline 2: Exilium] 2nd Anniversary Birthday Gala Huzzah 🎉 #sponsored",
+      "channel_handle": "ourokronii",
+      "channel_name": "Ouro Kronii Ch. hololive",
+      "published_at": "20261209",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/T50ChEzFJDM",
       "status": "unreviewed",
       "note": null
     }

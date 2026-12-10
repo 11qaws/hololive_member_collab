@@ -1,6 +1,6 @@
 {
   "target": "moricalliope",
-  "count": 1552,
+  "count": 1554,
   "appearances": [
     {
       "video_id": "b0h8kilUBQk",
@@ -17071,6 +17071,28 @@
       "published_at": "20270107",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/4k8sz2kr1ok",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "DS2aMZrkXbg",
+      "title": "The Spherical City | Shattered Legends | Episode 5",
+      "channel_handle": "nerissaravencroft",
+      "channel_name": "Nerissa Ravencroft Ch. hololive",
+      "published_at": "20261201",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/DS2aMZrkXbg",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "xsQiN4UjgEE",
+      "title": "【THE GAME AWARDS 2026】IT'S THAT TIME OF THE YEAR WITH @MoriCalliope 【OFFICIAL CO-STREAM】",
+      "channel_handle": "kosekibijou",
+      "channel_name": "Koseki Bijou Ch. hololive",
+      "published_at": "20261210",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/xsQiN4UjgEE",
       "status": "unreviewed",
       "note": null
     }

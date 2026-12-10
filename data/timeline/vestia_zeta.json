@@ -1,6 +1,6 @@
 {
   "target": "vestia_zeta",
-  "count": 2304,
+  "count": 2305,
   "entries": [
     {
       "video_id": "oq62Hmf6VCU",
@@ -39,12 +39,12 @@
       "paired_self": null
     },
     {
-      "video_id": "sFcPI1PVESw",
-      "title": "【Fortnite】NEW SKIN?!",
-      "published_at": "20261207",
-      "url": "https://youtu.be/sFcPI1PVESw",
+      "video_id": "kKhbDMc-oYQ",
+      "title": "【The Game Awards 2026】",
+      "published_at": "20261210",
+      "url": "https://youtu.be/kKhbDMc-oYQ",
       "entry_type": "stream",
-      "thumbnail": "https://img.youtube.com/vi/sFcPI1PVESw/mqdefault.jpg",
+      "thumbnail": "https://img.youtube.com/vi/kKhbDMc-oYQ/mqdefault.jpg",
       "partner_handle": "",
       "partner_name": "",
       "sub_entries": [],
@@ -53,10 +53,22 @@
     {
       "video_id": "dYbFJKjbl1E",
       "title": "【Culdcept BEGINS】May the boardgames BEGIN! ※Spoilers Warning",
-      "published_at": "20261207",
+      "published_at": "20261208",
       "url": "https://youtu.be/dYbFJKjbl1E",
       "entry_type": "stream",
       "thumbnail": "https://img.youtube.com/vi/dYbFJKjbl1E/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "sFcPI1PVESw",
+      "title": "【Fortnite】NEW SKIN?!",
+      "published_at": "20261207",
+      "url": "https://youtu.be/sFcPI1PVESw",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/sFcPI1PVESw/mqdefault.jpg",
       "partner_handle": "",
       "partner_name": "",
       "sub_entries": [],

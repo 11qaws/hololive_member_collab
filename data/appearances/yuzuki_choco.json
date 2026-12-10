@@ -1,6 +1,6 @@
 {
   "target": "yuzuki_choco",
-  "count": 1088,
+  "count": 1089,
   "appearances": [
     {
       "video_id": "QpYSkEMJeTM",
@@ -11967,6 +11967,17 @@
       "published_at": "20261208",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/svH8tZwMzK4",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "GTr0Ww4u5rU",
+      "title": "【DXプラン限定】公式番組 アフタートーク! #39 【#メガネクイーン選手権】",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261208",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/GTr0Ww4u5rU",
       "status": "unreviewed",
       "note": null
     }

@@ -1,6 +1,6 @@
 {
   "target": "hoshimachisuisei",
-  "count": 1512,
+  "count": 1514,
   "appearances": [
     {
       "video_id": "2qwcnPaszhA",
@@ -16631,6 +16631,28 @@
       "published_at": "20210516",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/mkzdRokbdAg",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "w9NibF88lIc",
+      "title": "【マリオ8DX】いっしょにマリカ練習しよぉぜぇえぇぇええ!@ホロメン!【 #ホロ年末CUP2026 】",
+      "channel_handle": "sakuramiko",
+      "channel_name": "Miko Ch. さくらみこ",
+      "published_at": "20261210",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/w9NibF88lIc",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "ZAmj47-yshA",
+      "title": "【 #ホロ年末CUP2026 】練習あるのみ【轟はじめ】",
+      "channel_handle": "todorokihajime",
+      "channel_name": "Hajime Ch. 轟はじめ ‐ ReGLOSS",
+      "published_at": "20261209",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/ZAmj47-yshA",
       "status": "unreviewed",
       "note": null
     }

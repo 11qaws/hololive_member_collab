@@ -1,6 +1,6 @@
 {
   "target": "tokoyamitowa",
-  "count": 1714,
+  "count": 1715,
   "appearances": [
     {
       "video_id": "zRfugM7ZT4M",
@@ -18853,6 +18853,17 @@
       "published_at": "20261205",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/tHgRlHFD5eo",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "tGiM-_xMq4g",
+      "title": "【 STREET FIGHTER 6 】トワ様に教わる!はじめてのスト6!!!!!!【常闇トワ/輪堂千速 / #hololive #FLOWGLOW 】",
+      "channel_handle": "rindo_chihaya",
+      "channel_name": "Chihaya Ch. 輪堂 千速 - FLOW GLOW",
+      "published_at": "20261209",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/tGiM-_xMq4g",
       "status": "unreviewed",
       "note": null
     }

@@ -1,6 +1,6 @@
 {
   "target": "hololive",
-  "count": 200,
+  "count": 201,
   "appearances": [
     {
       "video_id": "Ky9t_UymVxw",
@@ -2199,6 +2199,17 @@
       "published_at": "20261208",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/xh1zTRLZlXA",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "uFXbPSZmAJI",
+      "title": "【自作PC】すっごいPC作ったから見て / sugoi custom PC【獅白ぼたん/ホロライブ】",
+      "channel_handle": "shishirobotan",
+      "channel_name": "Botan Ch.獅白ぼたん",
+      "published_at": "20220626",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/uFXbPSZmAJI",
       "status": "unreviewed",
       "note": null
     }

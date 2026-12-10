@@ -1,6 +1,6 @@
 {
   "target": "nakiri_ayame",
-  "count": 960,
+  "count": 963,
   "appearances": [
     {
       "video_id": "Z1_nnb7LxYs",
@@ -10559,6 +10559,39 @@
       "published_at": "20261207",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/PaSVf8pMC6A",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "w9NibF88lIc",
+      "title": "【マリオ8DX】いっしょにマリカ練習しよぉぜぇえぇぇええ!@ホロメン!【 #ホロ年末CUP2026 】",
+      "channel_handle": "sakuramiko",
+      "channel_name": "Miko Ch. さくらみこ",
+      "published_at": "20261210",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/w9NibF88lIc",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "ZAmj47-yshA",
+      "title": "【 #ホロ年末CUP2026 】練習あるのみ【轟はじめ】",
+      "channel_handle": "todorokihajime",
+      "channel_name": "Hajime Ch. 轟はじめ ‐ ReGLOSS",
+      "published_at": "20261209",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/ZAmj47-yshA",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "XZL47FYwMfI",
+      "title": "【☆凸募集☆】大会に向けてマリカ練習‼‼‼【#miComet / #ほしまちすたじお】",
+      "channel_handle": "hoshimachisuisei",
+      "channel_name": "Suisei Channel",
+      "published_at": "20261210",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/XZL47FYwMfI",
       "status": "unreviewed",
       "note": null
     }

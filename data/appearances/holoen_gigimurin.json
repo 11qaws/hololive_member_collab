@@ -1,6 +1,6 @@
 {
   "target": "holoen_gigimurin",
-  "count": 976,
+  "count": 977,
   "appearances": [
     {
       "video_id": "b0h8kilUBQk",
@@ -10735,6 +10735,17 @@
       "published_at": "20261209",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/9PcdfVF85G0",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "DS2aMZrkXbg",
+      "title": "The Spherical City | Shattered Legends | Episode 5",
+      "channel_handle": "nerissaravencroft",
+      "channel_name": "Nerissa Ravencroft Ch. hololive",
+      "published_at": "20261201",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/DS2aMZrkXbg",
       "status": "unreviewed",
       "note": null
     }

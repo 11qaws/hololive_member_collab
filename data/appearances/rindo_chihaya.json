@@ -1,6 +1,6 @@
 {
   "target": "rindo_chihaya",
-  "count": 1515,
+  "count": 1519,
   "appearances": [
     {
       "video_id": "Mj0dkQj0AHU",
@@ -16664,6 +16664,50 @@
       "published_at": "20251204",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/WcTXJWL5OQI",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "_rXEhBlusOX",
+      "title": "Holo Avengers Marshmallow Stream",
+      "channel_handle": "shirakamifubuki",
+      "channel_name": "フブキCh。白上フブキ",
+      "published_at": "20261211",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/_rXEhBlusOX",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "-AYzLmJfJAE",
+      "title": "【 STREET FIGHTER 6 】千速の先生になれるのか…⁉️トワ…⁉️【常闇トワ/ホロライブ】",
+      "channel_handle": "tokoyamitowa",
+      "channel_name": "Towa Ch. 常闇トワ",
+      "published_at": "20261210",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/-AYzLmJfJAE",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "LC7IjDGf9ic",
+      "title": "Tadaima Okaeri Kaereru Basho",
+      "channel_handle": "usadapekora",
+      "channel_name": "Pekora Ch. 兎田ぺこら",
+      "published_at": "20261210",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/LC7IjDGf9ic",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "GTr0Ww4u5rU",
+      "title": "【DXプラン限定】公式番組 アフタートーク! #39 【#メガネクイーン選手権】",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261208",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/GTr0Ww4u5rU",
       "status": "unreviewed",
       "note": null
     }

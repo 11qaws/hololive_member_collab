@@ -1,6 +1,6 @@
 {
   "target": "takanelui",
-  "count": 1559,
+  "count": 1560,
   "appearances": [
     {
       "video_id": "zbaD2v5FtvQ",
@@ -17148,6 +17148,17 @@
       "published_at": "20261205",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/Jg4PWGhqIpo",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "PzkaBaEiSM0",
+      "title": "【#レイトン教授と蒸気の新世界】レイトン最新作!ルイちゃんと遊んでみる!ぺこ!【ホロライブ/兎田ぺこら・鷹嶺ルイ】",
+      "channel_handle": "usadapekora",
+      "channel_name": "Pekora Ch. 兎田ぺこら",
+      "published_at": "20261210",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/PzkaBaEiSM0",
       "status": "unreviewed",
       "note": null
     }
