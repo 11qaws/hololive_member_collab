@@ -1,6 +1,6 @@
 {
   "target": "tokoyamitowa",
-  "count": 1715,
+  "count": 1716,
   "appearances": [
     {
       "video_id": "zRfugM7ZT4M",
@@ -18864,6 +18864,17 @@
       "published_at": "20261209",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/tGiM-_xMq4g",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "GQNtzOwTjNY",
+      "title": "【 #ホロ新春ゲーム祭2027 】チーム&ゲーム発表だ!!【常闇トワ 一条莉々華 / ホロライブ】",
+      "channel_handle": "ichijouririka",
+      "channel_name": "Ririka Ch. 一条莉々華 ‐ ReGLOSS",
+      "published_at": "20261210",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/GQNtzOwTjNY",
       "status": "unreviewed",
       "note": null
     }

@@ -1,6 +1,6 @@
 {
   "target": "holoen_erbloodflame",
-  "count": 625,
+  "count": 626,
   "appearances": [
     {
       "video_id": "TYkOI8OwCPY",
@@ -6874,6 +6874,17 @@
       "published_at": "20261209",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/9PcdfVF85G0",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "1zLT508uo_I",
+      "title": "Learning Beastmaster Together with my Sprout #ad",
+      "channel_handle": "holoen_gigimurin",
+      "channel_name": "Gigi Murin Ch. hololive",
+      "published_at": "20261210",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/1zLT508uo_I",
       "status": "unreviewed",
       "note": null
     }

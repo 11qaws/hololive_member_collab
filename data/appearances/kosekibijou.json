@@ -1,6 +1,6 @@
 {
   "target": "kosekibijou",
-  "count": 1591,
+  "count": 1592,
   "appearances": [
     {
       "video_id": "b0h8kilUBQk",
@@ -17500,6 +17500,17 @@
       "published_at": "20261209",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/T50ChEzFJDM",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "mNiQIKXQAuw",
+      "title": "超速で頭がよくなる方法 | How to Get Smart Instantly #memes #smart",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261211",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/mNiQIKXQAuw",
       "status": "unreviewed",
       "note": null
     }

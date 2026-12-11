@@ -1,6 +1,6 @@
 {
   "target": "fuwawa_abyssgard",
-  "count": 1272,
+  "count": 1273,
   "appearances": [
     {
       "video_id": "BADL5x3Ftzc",
@@ -13991,6 +13991,17 @@
       "published_at": "20270116",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/DclgojiFTkn",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "6Xdk1mwBSEM",
+      "title": "lock in, fuwawa #anime #animation #hololive #vtuber",
+      "channel_handle": "moricalliope",
+      "channel_name": "Mori Calliope Ch. hololive",
+      "published_at": "20261211",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/6Xdk1mwBSEM",
       "status": "unreviewed",
       "note": null
     }

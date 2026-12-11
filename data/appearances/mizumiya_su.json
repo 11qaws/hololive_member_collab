@@ -1,6 +1,6 @@
 {
   "target": "mizumiya_su",
-  "count": 1383,
+  "count": 1385,
   "appearances": [
     {
       "video_id": "cHJXLXU79Nc",
@@ -15212,6 +15212,28 @@
       "published_at": "20261209",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/4p8oeS5WfyI",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "krwv6Twn9oc",
+      "title": "シンクロ目指せ✨以心伝心ポーズ【リオナ・枢・ヴィヴィの挑戦】",
+      "channel_handle": "dev_is_flowglow",
+      "channel_name": "hololive FLOW GLOW",
+      "published_at": "20261211",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/krwv6Twn9oc",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "GpkiCzH8SyI",
+      "title": "捨てんな!【ホロライブ / AZKi】#ぷちあず #shorts #ホロ鯖ARK #ASA #ARKSurvivalAscended",
+      "channel_handle": "azki",
+      "channel_name": "AZKi Channel",
+      "published_at": "20261211",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/GpkiCzH8SyI",
       "status": "unreviewed",
       "note": null
     }

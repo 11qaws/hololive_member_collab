@@ -1,6 +1,6 @@
 {
   "target": "ichijouririka",
-  "count": 2979,
+  "count": 2983,
   "entries": [
     {
       "video_id": "nHXh0p-xEQd",
@@ -51,6 +51,42 @@
       "paired_self": null
     },
     {
+      "video_id": "FP3DluKPLCU",
+      "title": "holo Indie 3周年記念スペシャル!Kaela先輩と!!",
+      "published_at": "20261211",
+      "url": "https://youtu.be/FP3DluKPLCU",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/FP3DluKPLCU/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "6NTKv6OKMuI",
+      "title": "#ReGLOSS_ARLIVE で初披露した新曲 #Gratitune ✨ #ReGLOSS #VTuber #Shorts",
+      "published_at": "20261211",
+      "url": "https://youtu.be/6NTKv6OKMuI",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/6NTKv6OKMuI/mqdefault.jpg",
+      "partner_handle": "hololivedev_is",
+      "partner_name": "hololive ReGLOSS",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "GQNtzOwTjNY",
+      "title": "【 #ホロ新春ゲーム祭2027 】チーム&ゲーム発表だ!!【常闇トワ 一条莉々華 / ホロライブ】",
+      "published_at": "20261210",
+      "url": "https://youtu.be/GQNtzOwTjNY",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/GQNtzOwTjNY/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
       "video_id": "e1bj7SaiNV0",
       "title": "【出張りりらでん日本酒の会】岐阜で美濃焼の歴史探訪&作陶体験!酒器を作ろうの会!!【儒烏風亭らでん/一条莉々華】",
       "published_at": "20261210",
@@ -83,6 +119,18 @@
       "thumbnail": "https://img.youtube.com/vi/aa8btOV3VGM/mqdefault.jpg",
       "partner_handle": "juufuuteiraden",
       "partner_name": "Raden Ch. 儒烏風亭らでん ‐ ReGLOSS",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "2lQ14y1J6_M",
+      "title": "GLOSSERのお悩みをズバっと解決!?年末にモヤモヤを打ち抜け!【#煩悩ReGLOSS】",
+      "published_at": "20261209",
+      "url": "https://youtu.be/2lQ14y1J6_M",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/2lQ14y1J6_M/mqdefault.jpg",
+      "partner_handle": "hololivedev_is",
+      "partner_name": "hololive ReGLOSS",
       "sub_entries": [],
       "paired_self": null
     },

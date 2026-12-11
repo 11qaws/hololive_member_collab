@@ -1,6 +1,6 @@
 {
   "target": "usadapekora",
-  "count": 1716,
+  "count": 1718,
   "appearances": [
     {
       "video_id": "BADL5x3Ftzc",
@@ -18875,6 +18875,28 @@
       "published_at": "20270116",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/DclgojiFTkn",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "u5Ubz0kCgAs",
+      "title": "ただいま おかえり 帰れる場所",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261210",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/u5Ubz0kCgAs",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "LC7IjDGf9ic",
+      "title": "Tadaima Okaeri Kaereru Basho",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261210",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/LC7IjDGf9ic",
       "status": "unreviewed",
       "note": null
     }

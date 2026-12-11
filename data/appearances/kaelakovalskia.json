@@ -1,6 +1,6 @@
 {
   "target": "kaelakovalskia",
-  "count": 1176,
+  "count": 1177,
   "appearances": [
     {
       "video_id": "VJXXXW8aKX4",
@@ -12935,6 +12935,17 @@
       "published_at": "20270116",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/DclgojiFTkn",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "FP3DluKPLCU",
+      "title": "holo Indie 3周年記念スペシャル!Kaela先輩と!!",
+      "channel_handle": "ichijouririka",
+      "channel_name": "Ririka Ch. 一条莉々華 ‐ ReGLOSS",
+      "published_at": "20261211",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/FP3DluKPLCU",
       "status": "unreviewed",
       "note": null
     }

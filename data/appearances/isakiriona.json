@@ -1,6 +1,6 @@
 {
   "target": "isakiriona",
-  "count": 1343,
+  "count": 1345,
   "appearances": [
     {
       "video_id": "KP63-KJkjvg",
@@ -14772,6 +14772,28 @@
       "published_at": "20251204",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/WcTXJWL5OQI",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "krwv6Twn9oc",
+      "title": "シンクロ目指せ✨以心伝心ポーズ【リオナ・枢・ヴィヴィの挑戦】",
+      "channel_handle": "dev_is_flowglow",
+      "channel_name": "hololive FLOW GLOW",
+      "published_at": "20261211",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/krwv6Twn9oc",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "EAju6jzszXo",
+      "title": "Reverberate ! LETS DANCE !",
+      "channel_handle": "holoen_erbloodflame",
+      "channel_name": "Elizabeth Rose Bloodflame Ch. hololive",
+      "published_at": "20261210",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/EAju6jzszXo",
       "status": "unreviewed",
       "note": null
     }

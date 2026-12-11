@@ -1,6 +1,6 @@
 {
   "target": "koganei_niko",
-  "count": 945,
+  "count": 946,
   "appearances": [
     {
       "video_id": "BADL5x3Ftzc",
@@ -10394,6 +10394,17 @@
       "published_at": "20261208",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/GTr0Ww4u5rU",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "f4Kj__JZ1q4",
+      "title": "【#ホロアベンジャーズ応援隊】ついに来た!最新映画『#アベンジャーズ/ドゥームズデイ』アッセンブル",
+      "channel_handle": "shirakamifubuki",
+      "channel_name": "フブキCh。白上フブキ",
+      "published_at": "20261210",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/f4Kj__JZ1q4",
       "status": "unreviewed",
       "note": null
     }

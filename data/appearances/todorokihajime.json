@@ -1,6 +1,6 @@
 {
   "target": "todorokihajime",
-  "count": 1347,
+  "count": 1349,
   "appearances": [
     {
       "video_id": "gxCeSioT-W8",
@@ -14816,6 +14816,28 @@
       "published_at": "20261210",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/XZL47FYwMfI",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "2lQ14y1J6_M",
+      "title": "GLOSSERのお悩みをズバっと解決!?年末にモヤモヤを打ち抜け!【#煩悩ReGLOSS】",
+      "channel_handle": "hololivedev_is",
+      "channel_name": "hololive ReGLOSS",
+      "published_at": "20261209",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/2lQ14y1J6_M",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "6NTKv6OKMuI",
+      "title": "#ReGLOSS_ARLIVE で初披露した新曲 #Gratitune ✨ #ReGLOSS #VTuber #Shorts",
+      "channel_handle": "hololivedev_is",
+      "channel_name": "hololive ReGLOSS",
+      "published_at": "20261211",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/6NTKv6OKMuI",
       "status": "unreviewed",
       "note": null
     }

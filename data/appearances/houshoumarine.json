@@ -1,6 +1,6 @@
 {
   "target": "houshoumarine",
-  "count": 1735,
+  "count": 1738,
   "appearances": [
     {
       "video_id": "o2FPFGroPQQ",
@@ -19084,6 +19084,39 @@
       "published_at": "20261208",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/JuC5KFK6n54",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "c8zTXtp35_E",
+      "title": "船長のケツに溺れるわため【ギリギリわるくないわため】 #ギリわる",
+      "channel_handle": "tsunomakiwatame",
+      "channel_name": "Watame Ch. 角巻わため",
+      "published_at": "20261211",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/c8zTXtp35_E",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "u5Ubz0kCgAs",
+      "title": "ただいま おかえり 帰れる場所",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261210",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/u5Ubz0kCgAs",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "LC7IjDGf9ic",
+      "title": "Tadaima Okaeri Kaereru Basho",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261210",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/LC7IjDGf9ic",
       "status": "unreviewed",
       "note": null
     }

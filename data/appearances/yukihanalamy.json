@@ -1,6 +1,6 @@
 {
   "target": "yukihanalamy",
-  "count": 1426,
+  "count": 1427,
   "appearances": [
     {
       "video_id": "aVnsgjemlxz",
@@ -15685,6 +15685,17 @@
       "published_at": "20261209",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/aa8btOV3VGM",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "MNgWGhb0RKw",
+      "title": "【#クリスマスむかえ隊】朝活☆し隊!クリスマスまであと14日…🎄✨【ホロライブ / AZKi / 戌神ころね / 雪花ラミィ】",
+      "channel_handle": "azki",
+      "channel_name": "AZKi Channel",
+      "published_at": "20261210",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/MNgWGhb0RKw",
       "status": "unreviewed",
       "note": null
     }

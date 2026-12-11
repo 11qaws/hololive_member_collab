@@ -1,6 +1,6 @@
 {
   "target": "hakuikoyori",
-  "count": 1495,
+  "count": 1496,
   "appearances": [
     {
       "video_id": "NBOtojTB5bI",
@@ -16444,6 +16444,17 @@
       "published_at": "20261210",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/7NE4SNZZYOE",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "mNiQIKXQAuw",
+      "title": "超速で頭がよくなる方法 | How to Get Smart Instantly #memes #smart",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261211",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/mNiQIKXQAuw",
       "status": "unreviewed",
       "note": null
     }
