@@ -1,6 +1,6 @@
 {
   "target": "vestia_zeta",
-  "count": 2305,
+  "count": 2306,
   "entries": [
     {
       "video_id": "oq62Hmf6VCU",
@@ -51,24 +51,36 @@
       "paired_self": null
     },
     {
-      "video_id": "dYbFJKjbl1E",
-      "title": "【Culdcept BEGINS】May the boardgames BEGIN! ※Spoilers Warning",
-      "published_at": "20261208",
-      "url": "https://youtu.be/dYbFJKjbl1E",
+      "video_id": "sFcPI1PVESw",
+      "title": "【Fortnite】NEW SKIN?!",
+      "published_at": "20261210",
+      "url": "https://youtu.be/sFcPI1PVESw",
       "entry_type": "stream",
-      "thumbnail": "https://img.youtube.com/vi/dYbFJKjbl1E/mqdefault.jpg",
+      "thumbnail": "https://img.youtube.com/vi/sFcPI1PVESw/mqdefault.jpg",
       "partner_handle": "",
       "partner_name": "",
       "sub_entries": [],
       "paired_self": null
     },
     {
-      "video_id": "sFcPI1PVESw",
-      "title": "【Fortnite】NEW SKIN?!",
-      "published_at": "20261207",
-      "url": "https://youtu.be/sFcPI1PVESw",
+      "video_id": "PtF1IqMSMVI",
+      "title": "【#KOBORNDAY2026】Noodles party on my birthday for a LONG, HEALTHY, and SMOOTH LIFE !!",
+      "published_at": "20261210",
+      "url": "https://youtu.be/PtF1IqMSMVI",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/PtF1IqMSMVI/mqdefault.jpg",
+      "partner_handle": "kobokanaeru",
+      "partner_name": "Kobo Kanaeru Ch. hololive",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "dYbFJKjbl1E",
+      "title": "【Culdcept BEGINS】May the boardgames BEGIN! ※Spoilers Warning",
+      "published_at": "20261208",
+      "url": "https://youtu.be/dYbFJKjbl1E",
       "entry_type": "stream",
-      "thumbnail": "https://img.youtube.com/vi/sFcPI1PVESw/mqdefault.jpg",
+      "thumbnail": "https://img.youtube.com/vi/dYbFJKjbl1E/mqdefault.jpg",
       "partner_handle": "",
       "partner_name": "",
       "sub_entries": [],

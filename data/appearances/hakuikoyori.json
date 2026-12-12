@@ -1,6 +1,6 @@
 {
   "target": "hakuikoyori",
-  "count": 1496,
+  "count": 1498,
   "appearances": [
     {
       "video_id": "NBOtojTB5bI",
@@ -16455,6 +16455,28 @@
       "published_at": "20261211",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/mNiQIKXQAuw",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "KW86XYwrOYH",
+      "title": "VTuber Music Radio \"VR!\" #159 | Guest: Hakui Koyori",
+      "channel_handle": "hoshimachisuisei",
+      "channel_name": "Suisei Channel",
+      "published_at": "20261219",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/KW86XYwrOYH",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "PtF1IqMSMVI",
+      "title": "【#KOBORNDAY2026】Noodles party on my birthday for a LONG, HEALTHY, and SMOOTH LIFE !!",
+      "channel_handle": "kobokanaeru",
+      "channel_name": "Kobo Kanaeru Ch. hololive",
+      "published_at": "20261210",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/PtF1IqMSMVI",
       "status": "unreviewed",
       "note": null
     }

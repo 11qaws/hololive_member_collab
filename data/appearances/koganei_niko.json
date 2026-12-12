@@ -1,6 +1,6 @@
 {
   "target": "koganei_niko",
-  "count": 946,
+  "count": 947,
   "appearances": [
     {
       "video_id": "BADL5x3Ftzc",
@@ -10405,6 +10405,17 @@
       "published_at": "20261210",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/f4Kj__JZ1q4",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "PtF1IqMSMVI",
+      "title": "【#KOBORNDAY2026】Noodles party on my birthday for a LONG, HEALTHY, and SMOOTH LIFE !!",
+      "channel_handle": "kobokanaeru",
+      "channel_name": "Kobo Kanaeru Ch. hololive",
+      "published_at": "20261210",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/PtF1IqMSMVI",
       "status": "unreviewed",
       "note": null
     }

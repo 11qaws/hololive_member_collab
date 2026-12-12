@@ -1,6 +1,6 @@
 {
   "target": "isakiriona",
-  "count": 1345,
+  "count": 1347,
   "appearances": [
     {
       "video_id": "KP63-KJkjvg",
@@ -14794,6 +14794,28 @@
       "published_at": "20261210",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/EAju6jzszXo",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "PtF1IqMSMVI",
+      "title": "【#KOBORNDAY2026】Noodles party on my birthday for a LONG, HEALTHY, and SMOOTH LIFE !!",
+      "channel_handle": "kobokanaeru",
+      "channel_name": "Kobo Kanaeru Ch. hololive",
+      "published_at": "20261210",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/PtF1IqMSMVI",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "G3_VrTtvyGw",
+      "title": "【手描き切り抜き】リオナたんはチキン派【轟はじめ】",
+      "channel_handle": "todorokihajime",
+      "channel_name": "Hajime Ch. 轟はじめ ‐ ReGLOSS",
+      "published_at": "20261212",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/G3_VrTtvyGw",
       "status": "unreviewed",
       "note": null
     }

@@ -1,6 +1,6 @@
 {
   "target": "ayunda_risu",
-  "count": 1162,
+  "count": 1163,
   "appearances": [
     {
       "video_id": "1YmpbSWWDaI",
@@ -12781,6 +12781,17 @@
       "published_at": "20261208",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/Pp8ShxgyhGE",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "qXrrlt27RhU",
+      "title": "Goblok Tenan.",
+      "channel_handle": "moona_hoshinova",
+      "channel_name": "Moona Hoshinova hololive",
+      "published_at": "20261115",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/qXrrlt27RhU",
       "status": "unreviewed",
       "note": null
     }

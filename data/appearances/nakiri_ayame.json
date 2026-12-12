@@ -1,6 +1,6 @@
 {
   "target": "nakiri_ayame",
-  "count": 963,
+  "count": 964,
   "appearances": [
     {
       "video_id": "Z1_nnb7LxYs",
@@ -10592,6 +10592,17 @@
       "published_at": "20261210",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/XZL47FYwMfI",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "cx8D1YCBR-8",
+      "title": "【マリオカート8DX】ヨッシーバイクを練習する その5  #ホロ年末CUP2026【ホロライブ/白上フブキ】",
+      "channel_handle": "shirakamifubuki",
+      "channel_name": "フブキCh。白上フブキ",
+      "published_at": "20261212",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/cx8D1YCBR-8",
       "status": "unreviewed",
       "note": null
     }

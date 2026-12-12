@@ -1,6 +1,6 @@
 {
   "target": "usadapekora",
-  "count": 1718,
+  "count": 1722,
   "appearances": [
     {
       "video_id": "BADL5x3Ftzc",
@@ -18897,6 +18897,50 @@
       "published_at": "20261210",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/LC7IjDGf9ic",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "GfomaQ5Egc0",
+      "title": "【 #ホロ7DTD 】もう2回目の襲撃?!準備しなきゃ~~~!【大神ミオ視点】",
+      "channel_handle": "ookamimio",
+      "channel_name": "Mio Channel 大神ミオ",
+      "published_at": "20261212",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/GfomaQ5Egc0",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "GGfs6iSwmcs",
+      "title": "【#ホロ7DTD】はじめての7 Days to Die!生き残りたい――DAY5【ホロライブ / AZKi】",
+      "channel_handle": "azki",
+      "channel_name": "AZKi Channel",
+      "published_at": "20261212",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/GGfs6iSwmcs",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "AJNo-K-RZ9k",
+      "title": "【 #ホロ7DTD 】襲撃きちゃ!初めての7 Days to Die!#5 【#綺々羅々ヴィヴィ #hololive  #FLOWGLOW】",
+      "channel_handle": "kikirara_vivi",
+      "channel_name": "Vivi Ch. 綺々羅々ヴィヴィ - FLOW GLOW",
+      "published_at": "20261212",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/AJNo-K-RZ9k",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "GtjhiSUSylw",
+      "title": "【 #ホロ7DTD/DAY5  】みんなでゾンビに立ち向かえ!!🧟🔥【 猫又おかゆ視点/ホロライブ 】",
+      "channel_handle": "nekomataokayu",
+      "channel_name": "Okayu Ch. 猫又おかゆ",
+      "published_at": "20261211",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/GtjhiSUSylw",
       "status": "unreviewed",
       "note": null
     }

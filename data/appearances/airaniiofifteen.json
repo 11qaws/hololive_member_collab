@@ -1,6 +1,6 @@
 {
   "target": "airaniiofifteen",
-  "count": 1192,
+  "count": 1195,
   "appearances": [
     {
       "video_id": "1YmpbSWWDaI",
@@ -13111,6 +13111,39 @@
       "published_at": "20270107",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/4k8sz2kr1ok",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "PtF1IqMSMVI",
+      "title": "【#KOBORNDAY2026】Noodles party on my birthday for a LONG, HEALTHY, and SMOOTH LIFE !!",
+      "channel_handle": "kobokanaeru",
+      "channel_name": "Kobo Kanaeru Ch. hololive",
+      "published_at": "20261210",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/PtF1IqMSMVI",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "eMQZAXdTCOs",
+      "title": "【Freetalk】Snacking and Yapping!!【hololive | moona iofi】",
+      "channel_handle": "moona_hoshinova",
+      "channel_name": "Moona Hoshinova hololive",
+      "published_at": "20261212",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/eMQZAXdTCOs",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "qXrrlt27RhU",
+      "title": "Goblok Tenan.",
+      "channel_handle": "moona_hoshinova",
+      "channel_name": "Moona Hoshinova hololive",
+      "published_at": "20261115",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/qXrrlt27RhU",
       "status": "unreviewed",
       "note": null
     }

@@ -1,6 +1,6 @@
 {
   "target": "ookamimio",
-  "count": 2033,
+  "count": 2038,
   "appearances": [
     {
       "video_id": "iMqmBxo-Esw",
@@ -22362,6 +22362,61 @@
       "published_at": "20261206",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/OzpwCns-Lrw",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "GGfs6iSwmcs",
+      "title": "【#ホロ7DTD】はじめての7 Days to Die!生き残りたい――DAY5【ホロライブ / AZKi】",
+      "channel_handle": "azki",
+      "channel_name": "AZKi Channel",
+      "published_at": "20261212",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/GGfs6iSwmcs",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "AJNo-K-RZ9k",
+      "title": "【 #ホロ7DTD 】襲撃きちゃ!初めての7 Days to Die!#5 【#綺々羅々ヴィヴィ #hololive  #FLOWGLOW】",
+      "channel_handle": "kikirara_vivi",
+      "channel_name": "Vivi Ch. 綺々羅々ヴィヴィ - FLOW GLOW",
+      "published_at": "20261212",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/AJNo-K-RZ9k",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "GtjhiSUSylw",
+      "title": "【 #ホロ7DTD/DAY5  】みんなでゾンビに立ち向かえ!!🧟🔥【 猫又おかゆ視点/ホロライブ 】",
+      "channel_handle": "nekomataokayu",
+      "channel_name": "Okayu Ch. 猫又おかゆ",
+      "published_at": "20261211",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/GtjhiSUSylw",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "V4w7b4zDnHE",
+      "title": "【#ホロ7DTD】みんなで7 Days to Dieやる🧟DAY5 ぺこ!【ホロライブ/兎田ぺこら】",
+      "channel_handle": "usadapekora",
+      "channel_name": "Pekora Ch. 兎田ぺこら",
+      "published_at": "20261212",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/V4w7b4zDnHE",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "FqkB5iLK5MQ",
+      "title": "【#ホロじゃん 】教えて!ミオ先生!!ホロじゃん初心者講座【百鬼あやめ/ホロライブ】",
+      "channel_handle": "nakiri_ayame",
+      "channel_name": "Nakiri Ayame Ch. 百鬼あやめ",
+      "published_at": "20261212",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/FqkB5iLK5MQ",
       "status": "unreviewed",
       "note": null
     }
