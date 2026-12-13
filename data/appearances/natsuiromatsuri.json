@@ -1,6 +1,6 @@
 {
   "target": "natsuiromatsuri",
-  "count": 1576,
+  "count": 1578,
   "appearances": [
     {
       "video_id": "h7XYjbvnoHc",
@@ -17335,6 +17335,28 @@
       "published_at": "20261206",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/OzpwCns-Lrw",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "J-LBAK1AYYA",
+      "title": "【 #ホロ幸運研究所 】神視点✨マイクラ企画本番#1【水宮枢/ホロライブ】",
+      "channel_handle": "mizumiya_su",
+      "channel_name": "Su Ch. 水宮枢 - FLOW GLOW",
+      "published_at": "20261213",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/J-LBAK1AYYA",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "IuEI-ziX_eA",
+      "title": "【 ミメシス 】珍しい4人で協力ホラー!!AIに騙されるな!!【​雪花ラミィ /ホロライブ】",
+      "channel_handle": "yukihanalamy",
+      "channel_name": "Lamy Ch. 雪花ラミィ",
+      "published_at": "20261213",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/IuEI-ziX_eA",
       "status": "unreviewed",
       "note": null
     }

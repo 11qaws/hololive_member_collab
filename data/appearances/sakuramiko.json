@@ -1,6 +1,6 @@
 {
   "target": "sakuramiko",
-  "count": 2471,
+  "count": 2473,
   "appearances": [
     {
       "video_id": "gxCeSioT-W8",
@@ -27180,6 +27180,28 @@
       "published_at": "20261210",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/XZL47FYwMfI",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "J-LBAK1AYYA",
+      "title": "【 #ホロ幸運研究所 】神視点✨マイクラ企画本番#1【水宮枢/ホロライブ】",
+      "channel_handle": "mizumiya_su",
+      "channel_name": "Su Ch. 水宮枢 - FLOW GLOW",
+      "published_at": "20261213",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/J-LBAK1AYYA",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "Xvc4btNdHfY",
+      "title": "1/6の夢旅人2002/樋口了一 / 角巻わため(Cover)",
+      "channel_handle": "tsunomakiwatame",
+      "channel_name": "Watame Ch. 角巻わため",
+      "published_at": "20261212",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/Xvc4btNdHfY",
       "status": "unreviewed",
       "note": null
     }

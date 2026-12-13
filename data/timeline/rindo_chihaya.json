@@ -1,6 +1,6 @@
 {
   "target": "rindo_chihaya",
-  "count": 2452,
+  "count": 2455,
   "entries": [
     {
       "video_id": "S0sVsWiJTcs",
@@ -63,6 +63,30 @@
       "paired_self": null
     },
     {
+      "video_id": "6HOWjnbjofA",
+      "title": "【 #ホロ年末CUP2026 】本番で走るコース見に行こう!!!!!【#輪堂千速 / #hololive #FLOWGLOW 】",
+      "published_at": "20261213",
+      "url": "https://youtu.be/6HOWjnbjofA",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/6HOWjnbjofA/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "J-LBAK1AYYA",
+      "title": "【 #ホロ幸運研究所 】神視点✨マイクラ企画本番#1【水宮枢/ホロライブ】",
+      "published_at": "20261213",
+      "url": "https://youtu.be/J-LBAK1AYYA",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/J-LBAK1AYYA/mqdefault.jpg",
+      "partner_handle": "mizumiya_su",
+      "partner_name": "Su Ch. 水宮枢 - FLOW GLOW",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
       "video_id": "F1waI9f2_0s",
       "title": "【GT7部門 全国決勝】全国都道府県対抗eスポーツ選手権 2026 ミラー配信【#輪堂千速 / #hololivedev_is #FLOWGLOW 】",
       "published_at": "20261212",
@@ -95,6 +119,18 @@
       "thumbnail": "https://img.youtube.com/vi/_rXEhBlusOX/mqdefault.jpg",
       "partner_handle": "shirakamifubuki",
       "partner_name": "フブキCh。白上フブキ",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "xblDYgyulO4",
+      "title": "【案件】我、Honda Racing eMS 2026アンバサダー!!千速コーチに教えてもらいながらレースするぞ🚙=3【グランツーリスモ7】",
+      "published_at": "20261211",
+      "url": "https://youtu.be/xblDYgyulO4",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/xblDYgyulO4/mqdefault.jpg",
+      "partner_handle": "inugamikorone",
+      "partner_name": "Korone Ch. 戌神ころね",
       "sub_entries": [],
       "paired_self": null
     },

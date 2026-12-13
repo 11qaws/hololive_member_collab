@@ -1,6 +1,6 @@
 {
   "target": "yukihanalamy",
-  "count": 1427,
+  "count": 1430,
   "appearances": [
     {
       "video_id": "aVnsgjemlxz",
@@ -15696,6 +15696,39 @@
       "published_at": "20261210",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/MNgWGhb0RKw",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "7k8YIhb-34s",
+      "title": "【MIMESIS】何もわからないミメシス!!!【儒烏風亭らでん】",
+      "channel_handle": "juufuuteiraden",
+      "channel_name": "Raden Ch. 儒烏風亭らでん ‐ ReGLOSS",
+      "published_at": "20261213",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/7k8YIhb-34s",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "90_jBnPs2xo",
+      "title": "【 ミメシス 】AIになんて騙されないんだからッ!!【ホロライブ/夏色まつり】",
+      "channel_handle": "natsuiromatsuri",
+      "channel_name": "Matsuri Channel 夏色まつり",
+      "published_at": "20261213",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/90_jBnPs2xo",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "9QA94oIcDbY",
+      "title": "【MIMESIS】珍しメンバーと行くミメシス❕🩵【水宮枢/ホロライブ】",
+      "channel_handle": "mizumiya_su",
+      "channel_name": "Su Ch. 水宮枢 - FLOW GLOW",
+      "published_at": "20261213",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/9QA94oIcDbY",
       "status": "unreviewed",
       "note": null
     }

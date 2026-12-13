@@ -1,6 +1,6 @@
 {
   "target": "momosuzunene",
-  "count": 1295,
+  "count": 1296,
   "appearances": [
     {
       "video_id": "KP63-KJkjvg",
@@ -14244,6 +14244,17 @@
       "published_at": "20261209",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/iNVBAabvQ20",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "J-LBAK1AYYA",
+      "title": "【 #ホロ幸運研究所 】神視点✨マイクラ企画本番#1【水宮枢/ホロライブ】",
+      "channel_handle": "mizumiya_su",
+      "channel_name": "Su Ch. 水宮枢 - FLOW GLOW",
+      "published_at": "20261213",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/J-LBAK1AYYA",
       "status": "unreviewed",
       "note": null
     }

@@ -1,6 +1,6 @@
 {
   "target": "hakosbaelz",
-  "count": 1325,
+  "count": 1327,
   "appearances": [
     {
       "video_id": "b0h8kilUBQk",
@@ -14574,6 +14574,28 @@
       "published_at": "20270107",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/4k8sz2kr1ok",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "Xvc4btNdHfY",
+      "title": "1/6の夢旅人2002/樋口了一 / 角巻わため(Cover)",
+      "channel_handle": "tsunomakiwatame",
+      "channel_name": "Watame Ch. 角巻わため",
+      "published_at": "20261212",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/Xvc4btNdHfY",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "rTIdQg7HUOI",
+      "title": "HEADSHOT!!!!! 💜❤️",
+      "channel_handle": "ninomaeinanis",
+      "channel_name": "Ninomae Ina'nis Ch. hololive",
+      "published_at": "20261213",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/rTIdQg7HUOI",
       "status": "unreviewed",
       "note": null
     }

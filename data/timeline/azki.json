@@ -1,6 +1,6 @@
 {
   "target": "azki",
-  "count": 2908,
+  "count": 2913,
   "entries": [
     {
       "video_id": "5yM0sRU5Oz-",
@@ -51,6 +51,54 @@
       "paired_self": null
     },
     {
+      "video_id": "BSazoO4uu3s",
+      "title": "【#ホロ7DTD】はじめての7 Days to Die!生き残りたい――DAY6【ホロライブ / AZKi】",
+      "published_at": "20261213",
+      "url": "https://youtu.be/BSazoO4uu3s",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/BSazoO4uu3s/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "SVfAlo0OhrE",
+      "title": "【 #ホロ7DTD 】最後の襲撃に向けて・・お引越し!【大神ミオ視点】",
+      "published_at": "20261213",
+      "url": "https://youtu.be/SVfAlo0OhrE",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/SVfAlo0OhrE/mqdefault.jpg",
+      "partner_handle": "ookamimio",
+      "partner_name": "Mio Channel 大神ミオ",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "qFR31XJ1TTA",
+      "title": "【 #ホロ7DTD 】初めての7 Days to Die!#6 【#綺々羅々ヴィヴィ #hololive  #FLOWGLOW】",
+      "published_at": "20261213",
+      "url": "https://youtu.be/qFR31XJ1TTA",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/qFR31XJ1TTA/mqdefault.jpg",
+      "partner_handle": "kikirara_vivi",
+      "partner_name": "Vivi Ch. 綺々羅々ヴィヴィ - FLOW GLOW",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "qXdVD74tctM",
+      "title": "【#ホロ7DTD】みんなで7 Days to Dieやる🧟DAY6 ぺこ!【ホロライブ/兎田ぺこら】",
+      "published_at": "20261213",
+      "url": "https://youtu.be/qXdVD74tctM",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/qXdVD74tctM/mqdefault.jpg",
+      "partner_handle": "usadapekora",
+      "partner_name": "Pekora Ch. 兎田ぺこら",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
       "video_id": "GGfs6iSwmcs",
       "title": "【#ホロ7DTD】はじめての7 Days to Die!生き残りたい――DAY5【ホロライブ / AZKi】",
       "published_at": "20261212",
@@ -95,6 +143,18 @@
       "thumbnail": "https://img.youtube.com/vi/V4w7b4zDnHE/mqdefault.jpg",
       "partner_handle": "usadapekora",
       "partner_name": "Pekora Ch. 兎田ぺこら",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "5FtLY9WsmJI",
+      "title": "【 #ホロ7DTD/DAY6  】みんなでゾンビに立ち向かえ!!🧟🔥【 猫又おかゆ視点/ホロライブ 】",
+      "published_at": "20261212",
+      "url": "https://youtu.be/5FtLY9WsmJI",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/5FtLY9WsmJI/mqdefault.jpg",
+      "partner_handle": "nekomataokayu",
+      "partner_name": "Okayu Ch. 猫又おかゆ",
       "sub_entries": [],
       "paired_self": null
     },

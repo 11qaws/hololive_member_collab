@@ -1,6 +1,6 @@
 {
   "target": "hakuikoyori",
-  "count": 5234,
+  "count": 5235,
   "entries": [
     {
       "video_id": "oq62Hmf6VCU",
@@ -77,12 +77,24 @@
     {
       "video_id": "v12nZlRG0ig",
       "title": "【〈物語〉シリーズコラボ】白金ディスコ / 博衣こより(cover)【歌ってみた】",
-      "published_at": "20261212",
+      "published_at": "20261213",
       "url": "https://youtu.be/v12nZlRG0ig",
       "entry_type": "stream",
       "thumbnail": "https://img.youtube.com/vi/v12nZlRG0ig/mqdefault.jpg",
       "partner_handle": "",
       "partner_name": "",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "DDf6I90CrNE",
+      "title": "【アニメ】中身は大人のまま赤ちゃんに!?親友兼同期にお世話されることになりました",
+      "published_at": "20261213",
+      "url": "https://youtu.be/DDf6I90CrNE",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/DDf6I90CrNE/mqdefault.jpg",
+      "partner_handle": "hololive",
+      "partner_name": "hololive ホロライブ - VTuber Group",
       "sub_entries": [],
       "paired_self": null
     },

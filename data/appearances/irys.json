@@ -1,6 +1,6 @@
 {
   "target": "irys",
-  "count": 1184,
+  "count": 1185,
   "appearances": [
     {
       "video_id": "TB1o1nprSGI",
@@ -13023,6 +13023,17 @@
       "published_at": "20261212",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/UihGB8ReTGY",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "Xvc4btNdHfY",
+      "title": "1/6の夢旅人2002/樋口了一 / 角巻わため(Cover)",
+      "channel_handle": "tsunomakiwatame",
+      "channel_name": "Watame Ch. 角巻わため",
+      "published_at": "20261212",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/Xvc4btNdHfY",
       "status": "unreviewed",
       "note": null
     }

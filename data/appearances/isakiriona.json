@@ -1,6 +1,6 @@
 {
   "target": "isakiriona",
-  "count": 1347,
+  "count": 1349,
   "appearances": [
     {
       "video_id": "KP63-KJkjvg",
@@ -14816,6 +14816,28 @@
       "published_at": "20261212",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/G3_VrTtvyGw",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "J-LBAK1AYYA",
+      "title": "【 #ホロ幸運研究所 】神視点✨マイクラ企画本番#1【水宮枢/ホロライブ】",
+      "channel_handle": "mizumiya_su",
+      "channel_name": "Su Ch. 水宮枢 - FLOW GLOW",
+      "published_at": "20261213",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/J-LBAK1AYYA",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "94OnjTjp3mE",
+      "title": "calli lives for vivi ragebait #anime #animation #hololive #flowglow #vtuber",
+      "channel_handle": "moricalliope",
+      "channel_name": "Mori Calliope Ch. hololive",
+      "published_at": "20261213",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/94OnjTjp3mE",
       "status": "unreviewed",
       "note": null
     }

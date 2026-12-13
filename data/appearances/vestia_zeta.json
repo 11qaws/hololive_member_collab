@@ -1,6 +1,6 @@
 {
   "target": "vestia_zeta",
-  "count": 1138,
+  "count": 1139,
   "appearances": [
     {
       "video_id": "rY7cYZcQd8c",
@@ -12517,6 +12517,17 @@
       "published_at": "20261210",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/PtF1IqMSMVI",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "7Ja_2Rmp4Wo",
+      "title": "【Silver Palace】LET'S EXPLOREEE!!",
+      "channel_handle": "kobokanaeru",
+      "channel_name": "Kobo Kanaeru Ch. hololive",
+      "published_at": "20261208",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/7Ja_2Rmp4Wo",
       "status": "unreviewed",
       "note": null
     }

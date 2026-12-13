@@ -1,6 +1,6 @@
 {
   "target": "holoen_raorapanthera",
-  "count": 859,
+  "count": 860,
   "appearances": [
     {
       "video_id": "47DiEPu8w3w",
@@ -9448,6 +9448,17 @@
       "published_at": "20261212",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/UihGB8ReTGY",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "KizMMmiBRZY",
+      "title": "raviolin",
+      "channel_handle": "holoen_ceciliaimmergreen",
+      "channel_name": "Cecilia Immergreen Ch. hololive",
+      "published_at": "20261217",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/KizMMmiBRZY",
       "status": "unreviewed",
       "note": null
     }

@@ -1,6 +1,6 @@
 {
   "target": "rindo_chihaya",
-  "count": 1521,
+  "count": 1523,
   "appearances": [
     {
       "video_id": "Mj0dkQj0AHU",
@@ -16730,6 +16730,28 @@
       "published_at": "20261210",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/u5Ubz0kCgAs",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "J-LBAK1AYYA",
+      "title": "【 #ホロ幸運研究所 】神視点✨マイクラ企画本番#1【水宮枢/ホロライブ】",
+      "channel_handle": "mizumiya_su",
+      "channel_name": "Su Ch. 水宮枢 - FLOW GLOW",
+      "published_at": "20261213",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/J-LBAK1AYYA",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "xblDYgyulO4",
+      "title": "【案件】我、Honda Racing eMS 2026アンバサダー!!千速コーチに教えてもらいながらレースするぞ🚙=3【グランツーリスモ7】",
+      "channel_handle": "inugamikorone",
+      "channel_name": "Korone Ch. 戌神ころね",
+      "published_at": "20261211",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/xblDYgyulO4",
       "status": "unreviewed",
       "note": null
     }

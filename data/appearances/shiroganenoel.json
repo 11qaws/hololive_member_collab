@@ -1,6 +1,6 @@
 {
   "target": "shiroganenoel",
-  "count": 1860,
+  "count": 1861,
   "appearances": [
     {
       "video_id": "BADL5x3Ftzc",
@@ -20459,6 +20459,17 @@
       "published_at": "20261210",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/_jezRMGOMq8",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "Xvc4btNdHfY",
+      "title": "1/6の夢旅人2002/樋口了一 / 角巻わため(Cover)",
+      "channel_handle": "tsunomakiwatame",
+      "channel_name": "Watame Ch. 角巻わため",
+      "published_at": "20261212",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/Xvc4btNdHfY",
       "status": "unreviewed",
       "note": null
     }

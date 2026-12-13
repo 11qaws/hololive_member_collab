@@ -1,6 +1,6 @@
 {
   "target": "takanelui",
-  "count": 1561,
+  "count": 1562,
   "appearances": [
     {
       "video_id": "zbaD2v5FtvQ",
@@ -17170,6 +17170,17 @@
       "published_at": "20261210",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/f4Kj__JZ1q4",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "MYJV39N0_jU",
+      "title": "【#ホロじゃん】人生初ホロじゃん!初心者ノエル🔰ルイねぇコーチ指導で強くなる!【白銀ノエル/ホロライブ】",
+      "channel_handle": "shiroganenoel",
+      "channel_name": "Noel Ch. 白銀ノエル",
+      "published_at": "20261213",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/MYJV39N0_jU",
       "status": "unreviewed",
       "note": null
     }

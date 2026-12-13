@@ -1,6 +1,6 @@
 {
   "target": "hakuikoyori",
-  "count": 1498,
+  "count": 1499,
   "appearances": [
     {
       "video_id": "NBOtojTB5bI",
@@ -16477,6 +16477,17 @@
       "published_at": "20261210",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/PtF1IqMSMVI",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "DDf6I90CrNE",
+      "title": "【アニメ】中身は大人のまま赤ちゃんに!?親友兼同期にお世話されることになりました",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261213",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/DDf6I90CrNE",
       "status": "unreviewed",
       "note": null
     }

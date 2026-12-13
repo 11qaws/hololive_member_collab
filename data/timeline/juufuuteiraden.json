@@ -1,6 +1,6 @@
 {
   "target": "juufuuteiraden",
-  "count": 2010,
+  "count": 2014,
   "entries": [
     {
       "video_id": "QhiKqajK5OI",
@@ -63,12 +63,72 @@
       "paired_self": null
     },
     {
+      "video_id": "7k8YIhb-34s",
+      "title": "【MIMESIS】何もわからないミメシス!!!【儒烏風亭らでん】",
+      "published_at": "20261213",
+      "url": "https://youtu.be/7k8YIhb-34s",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/7k8YIhb-34s/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "9QA94oIcDbY",
+      "title": "【MIMESIS】珍しメンバーと行くミメシス❕🩵【水宮枢/ホロライブ】",
+      "published_at": "20261213",
+      "url": "https://youtu.be/9QA94oIcDbY",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/9QA94oIcDbY/mqdefault.jpg",
+      "partner_handle": "mizumiya_su",
+      "partner_name": "Su Ch. 水宮枢 - FLOW GLOW",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "90_jBnPs2xo",
+      "title": "【 ミメシス 】AIになんて騙されないんだからッ!!【ホロライブ/夏色まつり】",
+      "published_at": "20261213",
+      "url": "https://youtu.be/90_jBnPs2xo",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/90_jBnPs2xo/mqdefault.jpg",
+      "partner_handle": "natsuiromatsuri",
+      "partner_name": "Matsuri Channel 夏色まつり",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "IuEI-ziX_eA",
+      "title": "【 ミメシス 】珍しい4人で協力ホラー!!AIに騙されるな!!【​雪花ラミィ /ホロライブ】",
+      "published_at": "20261213",
+      "url": "https://youtu.be/IuEI-ziX_eA",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/IuEI-ziX_eA/mqdefault.jpg",
+      "partner_handle": "yukihanalamy",
+      "partner_name": "Lamy Ch. 雪花ラミィ",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
       "video_id": "P5KcwGz3u9I",
       "title": "【メン限ASMR】コパール(若い琥珀)を磨きながらおしゃべり【儒烏風亭らでん #ReGLOSS 】",
       "published_at": "20261212",
       "url": "https://youtu.be/P5KcwGz3u9I",
       "entry_type": "stream",
       "thumbnail": "https://img.youtube.com/vi/P5KcwGz3u9I/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "f3YUur8iiP0",
+      "title": "【らでピク】DLCリリース!!!!!!!!【儒烏風亭らでん/宙科そぴあ】",
+      "published_at": "20261211",
+      "url": "https://youtu.be/f3YUur8iiP0",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/f3YUur8iiP0/mqdefault.jpg",
       "partner_handle": "",
       "partner_name": "",
       "sub_entries": [],
@@ -95,18 +155,6 @@
       "thumbnail": "https://img.youtube.com/vi/6NTKv6OKMuI/mqdefault.jpg",
       "partner_handle": "hololivedev_is",
       "partner_name": "hololive ReGLOSS",
-      "sub_entries": [],
-      "paired_self": null
-    },
-    {
-      "video_id": "f3YUur8iiP0",
-      "title": "【らでピク】DLCリリース!!!!!!!!【儒烏風亭らでん/宙科そぴあ】",
-      "published_at": "20261210",
-      "url": "https://youtu.be/f3YUur8iiP0",
-      "entry_type": "stream",
-      "thumbnail": "https://img.youtube.com/vi/f3YUur8iiP0/mqdefault.jpg",
-      "partner_handle": "",
-      "partner_name": "",
       "sub_entries": [],
       "paired_self": null
     },
