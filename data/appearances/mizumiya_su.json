@@ -1,6 +1,6 @@
 {
   "target": "mizumiya_su",
-  "count": 1389,
+  "count": 1393,
   "appearances": [
     {
       "video_id": "cHJXLXU79Nc",
@@ -15278,6 +15278,50 @@
       "published_at": "20261213",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/IuEI-ziX_eA",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "aLJKvLGzRsU",
+      "title": "【Phasmophobia】はじめての心霊調査😭ヴィヴィってます…!【#綺々羅々ヴィヴィ #hololive  #FLOWGLOW】",
+      "channel_handle": "kikirara_vivi",
+      "channel_name": "Vivi Ch. 綺々羅々ヴィヴィ - FLOW GLOW",
+      "published_at": "20261214",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/aLJKvLGzRsU",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "caCEcIxDqZI",
+      "title": "【ややFG】Phasmophobiaコラボ👻【ころね支店】",
+      "channel_handle": "inugamikorone",
+      "channel_name": "Korone Ch. 戌神ころね",
+      "published_at": "20261214",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/caCEcIxDqZI",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "AfZ8kdMNwh4",
+      "title": "【Phasmophobia  】心配になるメンバーで調査しに行きます【#輪堂千速 / #hololive #FLOWGLOW 】",
+      "channel_handle": "rindo_chihaya",
+      "channel_name": "Chihaya Ch. 輪堂 千速 - FLOW GLOW",
+      "published_at": "20261214",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/AfZ8kdMNwh4",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "6_1utZXdl8k",
+      "title": "12月生配信直前のFLOW GLOWを覗き見!Part1",
+      "channel_handle": "dev_is_flowglow",
+      "channel_name": "hololive FLOW GLOW",
+      "published_at": "20261214",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/6_1utZXdl8k",
       "status": "unreviewed",
       "note": null
     }

@@ -1,6 +1,6 @@
 {
   "target": "holoen_raorapanthera",
-  "count": 860,
+  "count": 861,
   "appearances": [
     {
       "video_id": "47DiEPu8w3w",
@@ -9459,6 +9459,17 @@
       "published_at": "20261217",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/KizMMmiBRZY",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "_gIAsGm0KPH",
+      "title": "SMITTEN - Slay the Spire 2",
+      "channel_handle": "kaelakovalskia",
+      "channel_name": "Kaela Kovalskia Ch. hololive",
+      "published_at": "20261218",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/_gIAsGm0KPH",
       "status": "unreviewed",
       "note": null
     }

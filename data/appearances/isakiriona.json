@@ -1,6 +1,6 @@
 {
   "target": "isakiriona",
-  "count": 1349,
+  "count": 1352,
   "appearances": [
     {
       "video_id": "KP63-KJkjvg",
@@ -14838,6 +14838,39 @@
       "published_at": "20261213",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/94OnjTjp3mE",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "yatQfXJt_Fs",
+      "title": "【 ソロライブ直前 】凸待ち!!!コール練習やライブに備えての準備していくぞ!!!【鷹嶺ルイ/ホロライブ】#鷹嶺ルイの反逆",
+      "channel_handle": "takanelui",
+      "channel_name": "Lui ch. 鷹嶺ルイ - holoX -",
+      "published_at": "20261213",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/yatQfXJt_Fs",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "RZlBtsPF7gU",
+      "title": "★★★ マリカ一緒に練習するホロメン大大大題募集中 ★★★【 #ホロ年末CUP2026 】",
+      "channel_handle": "nekomataokayu",
+      "channel_name": "Okayu Ch. 猫又おかゆ",
+      "published_at": "20261213",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/RZlBtsPF7gU",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "6_1utZXdl8k",
+      "title": "12月生配信直前のFLOW GLOWを覗き見!Part1",
+      "channel_handle": "dev_is_flowglow",
+      "channel_name": "hololive FLOW GLOW",
+      "published_at": "20261214",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/6_1utZXdl8k",
       "status": "unreviewed",
       "note": null
     }

@@ -1,6 +1,6 @@
 {
   "target": "usadapekora",
-  "count": 4899,
+  "count": 4901,
   "entries": [
     {
       "video_id": "oq62Hmf6VCU",
@@ -47,6 +47,30 @@
       "thumbnail": "https://img.youtube.com/vi/GZQn5p_QiU1/mqdefault.jpg",
       "partner_handle": "rindo_chihaya",
       "partner_name": "Chihaya Ch. 輪堂 千速 - FLOW GLOW",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "63h6iWhV1aM",
+      "title": "このまま君だけを 奪い去りたい #hololive #shorts #兎田ぺこら #白銀ノエル",
+      "published_at": "20261214",
+      "url": "https://youtu.be/63h6iWhV1aM",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/63h6iWhV1aM/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "dvKY9j2g40M",
+      "title": "初心者麻雀会に向けて!兎田流ぺコーチに磨き上げてもらう【ホロライブ/宝鐘マリン】",
+      "published_at": "20261214",
+      "url": "https://youtu.be/dvKY9j2g40M",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/dvKY9j2g40M/mqdefault.jpg",
+      "partner_handle": "houshoumarine",
+      "partner_name": "Marine Ch. 宝鐘マリン hololive3期生",
       "sub_entries": [],
       "paired_self": null
     },

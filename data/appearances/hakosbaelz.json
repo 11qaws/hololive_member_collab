@@ -1,6 +1,6 @@
 {
   "target": "hakosbaelz",
-  "count": 1327,
+  "count": 1328,
   "appearances": [
     {
       "video_id": "b0h8kilUBQk",
@@ -14596,6 +14596,17 @@
       "published_at": "20261213",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/rTIdQg7HUOI",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "yatQfXJt_Fs",
+      "title": "【 ソロライブ直前 】凸待ち!!!コール練習やライブに備えての準備していくぞ!!!【鷹嶺ルイ/ホロライブ】#鷹嶺ルイの反逆",
+      "channel_handle": "takanelui",
+      "channel_name": "Lui ch. 鷹嶺ルイ - holoX -",
+      "published_at": "20261213",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/yatQfXJt_Fs",
       "status": "unreviewed",
       "note": null
     }

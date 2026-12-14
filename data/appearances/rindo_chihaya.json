@@ -1,6 +1,6 @@
 {
   "target": "rindo_chihaya",
-  "count": 1523,
+  "count": 1527,
   "appearances": [
     {
       "video_id": "Mj0dkQj0AHU",
@@ -16752,6 +16752,50 @@
       "published_at": "20261211",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/xblDYgyulO4",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "aLJKvLGzRsU",
+      "title": "【Phasmophobia】はじめての心霊調査😭ヴィヴィってます…!【#綺々羅々ヴィヴィ #hololive  #FLOWGLOW】",
+      "channel_handle": "kikirara_vivi",
+      "channel_name": "Vivi Ch. 綺々羅々ヴィヴィ - FLOW GLOW",
+      "published_at": "20261214",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/aLJKvLGzRsU",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "caCEcIxDqZI",
+      "title": "【ややFG】Phasmophobiaコラボ👻【ころね支店】",
+      "channel_handle": "inugamikorone",
+      "channel_name": "Korone Ch. 戌神ころね",
+      "published_at": "20261214",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/caCEcIxDqZI",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "nJwhpgV5kwM",
+      "title": "【Phasmophobia】さぁ調査だ〜❕❕【水宮枢/ホロライブ】",
+      "channel_handle": "mizumiya_su",
+      "channel_name": "Su Ch. 水宮枢 - FLOW GLOW",
+      "published_at": "20261213",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/nJwhpgV5kwM",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "6_1utZXdl8k",
+      "title": "12月生配信直前のFLOW GLOWを覗き見!Part1",
+      "channel_handle": "dev_is_flowglow",
+      "channel_name": "hololive FLOW GLOW",
+      "published_at": "20261214",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/6_1utZXdl8k",
       "status": "unreviewed",
       "note": null
     }

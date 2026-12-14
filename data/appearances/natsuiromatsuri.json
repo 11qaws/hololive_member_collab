@@ -1,6 +1,6 @@
 {
   "target": "natsuiromatsuri",
-  "count": 1578,
+  "count": 1581,
   "appearances": [
     {
       "video_id": "h7XYjbvnoHc",
@@ -17357,6 +17357,39 @@
       "published_at": "20261213",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/IuEI-ziX_eA",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "EptmcDRgBwE",
+      "title": "【新グッズ】お誕生日おめでとう!",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261214",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/EptmcDRgBwE",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "9QA94oIcDbY",
+      "title": "【MIMESIS】珍しメンバーと行くミメシス❕🩵【水宮枢/ホロライブ】",
+      "channel_handle": "mizumiya_su",
+      "channel_name": "Su Ch. 水宮枢 - FLOW GLOW",
+      "published_at": "20261213",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/9QA94oIcDbY",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "7k8YIhb-34s",
+      "title": "【MIMESIS】何もわからないミメシス!!!【儒烏風亭らでん】",
+      "channel_handle": "juufuuteiraden",
+      "channel_name": "Raden Ch. 儒烏風亭らでん ‐ ReGLOSS",
+      "published_at": "20261213",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/7k8YIhb-34s",
       "status": "unreviewed",
       "note": null
     }

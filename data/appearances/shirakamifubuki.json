@@ -1,6 +1,6 @@
 {
   "target": "shirakamifubuki",
-  "count": 3608,
+  "count": 3610,
   "appearances": [
     {
       "video_id": "wICLEm3Og28",
@@ -39687,6 +39687,28 @@
       "published_at": "20261213",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/DDf6I90CrNE",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "K8ua-bPMg1Q",
+      "title": "【マリオカート8DX】大会にむけて練習していくぞ🔥【響咲リオナ/ホロライブ】",
+      "channel_handle": "isakiriona",
+      "channel_name": "Riona Ch. 響咲リオナ - FLOW GLOW",
+      "published_at": "20261213",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/K8ua-bPMg1Q",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "RZlBtsPF7gU",
+      "title": "★★★ マリカ一緒に練習するホロメン大大大題募集中 ★★★【 #ホロ年末CUP2026 】",
+      "channel_handle": "nekomataokayu",
+      "channel_name": "Okayu Ch. 猫又おかゆ",
+      "published_at": "20261213",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/RZlBtsPF7gU",
       "status": "unreviewed",
       "note": null
     }

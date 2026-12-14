@@ -1,6 +1,6 @@
 {
   "target": "nekomataokayu",
-  "count": 1826,
+  "count": 1829,
   "appearances": [
     {
       "video_id": "BADL5x3Ftzc",
@@ -20085,6 +20085,39 @@
       "published_at": "20261213",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/DDf6I90CrNE",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "yatQfXJt_Fs",
+      "title": "【 ソロライブ直前 】凸待ち!!!コール練習やライブに備えての準備していくぞ!!!【鷹嶺ルイ/ホロライブ】#鷹嶺ルイの反逆",
+      "channel_handle": "takanelui",
+      "channel_name": "Lui ch. 鷹嶺ルイ - holoX -",
+      "published_at": "20261213",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/yatQfXJt_Fs",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "K8ua-bPMg1Q",
+      "title": "【マリオカート8DX】大会にむけて練習していくぞ🔥【響咲リオナ/ホロライブ】",
+      "channel_handle": "isakiriona",
+      "channel_name": "Riona Ch. 響咲リオナ - FLOW GLOW",
+      "published_at": "20261213",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/K8ua-bPMg1Q",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "TNrmBgEtvq8",
+      "title": "【マリオカート8DX】ヨッシーバイクを練習する その6  #ホロ年末CUP2026【ホロライブ/白上フブキ】",
+      "channel_handle": "shirakamifubuki",
+      "channel_name": "フブキCh。白上フブキ",
+      "published_at": "20261213",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/TNrmBgEtvq8",
       "status": "unreviewed",
       "note": null
     }

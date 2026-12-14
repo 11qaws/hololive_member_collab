@@ -1,6 +1,6 @@
 {
   "target": "omarupolka",
-  "count": 2035,
+  "count": 2036,
   "appearances": [
     {
       "video_id": "aVnsgjemlxz",
@@ -22384,6 +22384,17 @@
       "published_at": "20210516",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/Cq10mbb7w54",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "EptmcDRgBwE",
+      "title": "【新グッズ】お誕生日おめでとう!",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261214",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/EptmcDRgBwE",
       "status": "unreviewed",
       "note": null
     }

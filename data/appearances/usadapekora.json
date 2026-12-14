@@ -1,6 +1,6 @@
 {
   "target": "usadapekora",
-  "count": 1726,
+  "count": 1727,
   "appearances": [
     {
       "video_id": "BADL5x3Ftzc",
@@ -18985,6 +18985,17 @@
       "published_at": "20261213",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/qFR31XJ1TTA",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "dvKY9j2g40M",
+      "title": "初心者麻雀会に向けて!兎田流ぺコーチに磨き上げてもらう【ホロライブ/宝鐘マリン】",
+      "channel_handle": "houshoumarine",
+      "channel_name": "Marine Ch. 宝鐘マリン hololive3期生",
+      "published_at": "20261214",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/dvKY9j2g40M",
       "status": "unreviewed",
       "note": null
     }

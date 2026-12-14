@@ -1,6 +1,6 @@
 {
   "target": "kaelakovalskia",
-  "count": 1178,
+  "count": 1180,
   "appearances": [
     {
       "video_id": "VJXXXW8aKX4",
@@ -12957,6 +12957,28 @@
       "published_at": "20261208",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/7Ja_2Rmp4Wo",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "G19kiIK1oqw",
+      "title": "今日はカエラ先輩と #Reverberate ⭐️最近カエラ先輩の針見るのが楽しみ♡ #hololive #vtuber #shorts #dance",
+      "channel_handle": "isakiriona",
+      "channel_name": "Riona Ch. 響咲リオナ - FLOW GLOW",
+      "published_at": "20261214",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/G19kiIK1oqw",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "BDxWCUoasP4",
+      "title": "Bersama menempa era nyalakan lentera! Terus tonton MV HI:STREET Time ya!",
+      "channel_handle": "hololiveindonesia",
+      "channel_name": "hololive Indonesia",
+      "published_at": "20240813",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/BDxWCUoasP4",
       "status": "unreviewed",
       "note": null
     }

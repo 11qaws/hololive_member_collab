@@ -1,6 +1,6 @@
 {
   "target": "takanashikiara",
-  "count": 1153,
+  "count": 1154,
   "appearances": [
     {
       "video_id": "sT4tuLP6UJQ",
@@ -12682,6 +12682,17 @@
       "published_at": "20270107",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/4k8sz2kr1ok",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "Z1usBhAsBBE",
+      "title": "【MARIO KART 8 DELUXE】we ride again, skeletons. #calliolive",
+      "channel_handle": "moricalliope",
+      "channel_name": "Mori Calliope Ch. hololive",
+      "published_at": "20261213",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/Z1usBhAsBBE",
       "status": "unreviewed",
       "note": null
     }

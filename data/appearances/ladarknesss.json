@@ -1,6 +1,6 @@
 {
   "target": "ladarknesss",
-  "count": 1112,
+  "count": 1116,
   "appearances": [
     {
       "video_id": "MGYmEH4oVgc",
@@ -12231,6 +12231,50 @@
       "published_at": "20270107",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/4k8sz2kr1ok",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "yatQfXJt_Fs",
+      "title": "【 ソロライブ直前 】凸待ち!!!コール練習やライブに備えての準備していくぞ!!!【鷹嶺ルイ/ホロライブ】#鷹嶺ルイの反逆",
+      "channel_handle": "takanelui",
+      "channel_name": "Lui ch. 鷹嶺ルイ - holoX -",
+      "published_at": "20261213",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/yatQfXJt_Fs",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "NreoDTnBZvY",
+      "title": "IRIS OUT / 常闇トワ×ラプラス・ダークネス ｰ(cover)",
+      "channel_handle": "tokoyamitowa",
+      "channel_name": "Towa Ch. 常闇トワ",
+      "published_at": "20261214",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/NreoDTnBZvY",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "ACuf5xUywbc",
+      "title": "【 セルフ3D 】ラプラスと1-2-Switchで対決🔥告知有り!【常闇トワ/ホロライブ】",
+      "channel_handle": "tokoyamitowa",
+      "channel_name": "Towa Ch. 常闇トワ",
+      "published_at": "20261214",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/ACuf5xUywbc",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "EptmcDRgBwE",
+      "title": "【新グッズ】お誕生日おめでとう!",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261214",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/EptmcDRgBwE",
       "status": "unreviewed",
       "note": null
     }

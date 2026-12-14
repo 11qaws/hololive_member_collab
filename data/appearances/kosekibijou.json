@@ -1,6 +1,6 @@
 {
   "target": "kosekibijou",
-  "count": 1593,
+  "count": 1594,
   "appearances": [
     {
       "video_id": "b0h8kilUBQk",
@@ -17522,6 +17522,17 @@
       "published_at": "20261210",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/PtF1IqMSMVI",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "0TJWm3KzZxl",
+      "title": "GRINDSTONE - game ( '-' ) ?",
+      "channel_handle": "kaelakovalskia",
+      "channel_name": "Kaela Kovalskia Ch. hololive",
+      "published_at": "20261216",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/0TJWm3KzZxl",
       "status": "unreviewed",
       "note": null
     }

@@ -1,6 +1,6 @@
 {
   "target": "koganei_niko",
-  "count": 947,
+  "count": 949,
   "appearances": [
     {
       "video_id": "BADL5x3Ftzc",
@@ -10416,6 +10416,28 @@
       "published_at": "20261210",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/PtF1IqMSMVI",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "lZrR6NR-LKI",
+      "title": "初見にギリバレなさそうな嘘集 #配信 #hololive #ホロライブ",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261214",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/lZrR6NR-LKI",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "6_1utZXdl8k",
+      "title": "12月生配信直前のFLOW GLOWを覗き見!Part1",
+      "channel_handle": "dev_is_flowglow",
+      "channel_name": "hololive FLOW GLOW",
+      "published_at": "20261214",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/6_1utZXdl8k",
       "status": "unreviewed",
       "note": null
     }

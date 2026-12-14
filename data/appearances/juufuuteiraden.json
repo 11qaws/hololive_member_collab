@@ -1,6 +1,6 @@
 {
   "target": "juufuuteiraden",
-  "count": 975,
+  "count": 977,
   "appearances": [
     {
       "video_id": "azxyUy7t_gw",
@@ -10724,6 +10724,28 @@
       "published_at": "20261213",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/IuEI-ziX_eA",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "EptmcDRgBwE",
+      "title": "【新グッズ】お誕生日おめでとう!",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261214",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/EptmcDRgBwE",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "C5HXS6EJ6RU",
+      "title": "#Gratitune でパーセンテージチャレンジ💪 #ReGLOSS #VTuber #Shorts",
+      "channel_handle": "hololivedev_is",
+      "channel_name": "hololive ReGLOSS",
+      "published_at": "20261214",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/C5HXS6EJ6RU",
       "status": "unreviewed",
       "note": null
     }

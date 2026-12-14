@@ -1,6 +1,6 @@
 {
   "target": "tsunomakiwatame",
-  "count": 1907,
+  "count": 1908,
   "appearances": [
     {
       "video_id": "C58svASFnvI",
@@ -20976,6 +20976,17 @@
       "published_at": "20261203",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/59EByrvhE_w",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "yatQfXJt_Fs",
+      "title": "【 ソロライブ直前 】凸待ち!!!コール練習やライブに備えての準備していくぞ!!!【鷹嶺ルイ/ホロライブ】#鷹嶺ルイの反逆",
+      "channel_handle": "takanelui",
+      "channel_name": "Lui ch. 鷹嶺ルイ - holoX -",
+      "published_at": "20261213",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/yatQfXJt_Fs",
       "status": "unreviewed",
       "note": null
     }
