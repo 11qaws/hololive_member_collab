@@ -1,6 +1,6 @@
 {
   "target": "hoshimachisuisei",
-  "count": 1515,
+  "count": 1518,
   "appearances": [
     {
       "video_id": "2qwcnPaszhA",
@@ -16664,6 +16664,39 @@
       "published_at": "20261213",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/TNrmBgEtvq8",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "OhhdgYVVJ-A",
+      "title": "【3D LIVE】Merry Go Home【#ホロ0期生ライブ2026】",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261210",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/OhhdgYVVJ-A",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "Dsnqm16Fo78",
+      "title": "【#ホロライブ0期生】0期生で騙し合いワードウルフ!!!!告知あり!!!【ホロライブ/さくらみこ】",
+      "channel_handle": "sakuramiko",
+      "channel_name": "Miko Ch. さくらみこ",
+      "published_at": "20261214",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/Dsnqm16Fo78",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "Ublxn_wKBqE",
+      "title": "✨✨✨マリカ一緒に練習するホロメン大大大募集中✨✨✨･･･誰も来ないかも🙃【 #ホロ年末CUP2026 】【博衣こより/ホロライブ】",
+      "channel_handle": "hakuikoyori",
+      "channel_name": "Koyori ch. 博衣こより - holoX -",
+      "published_at": "20261214",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/Ublxn_wKBqE",
       "status": "unreviewed",
       "note": null
     }

@@ -1,6 +1,6 @@
 {
   "target": "vestia_zeta",
-  "count": 1139,
+  "count": 1140,
   "appearances": [
     {
       "video_id": "rY7cYZcQd8c",
@@ -12528,6 +12528,17 @@
       "published_at": "20261208",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/7Ja_2Rmp4Wo",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "AyiiUPFUsU-",
+      "title": "GreyScaleX Overcooked 2",
+      "channel_handle": "shiorinovella",
+      "channel_name": "Shiori Novella Ch. hololive",
+      "published_at": "20261217",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/AyiiUPFUsU-",
       "status": "unreviewed",
       "note": null
     }

@@ -1,6 +1,6 @@
 {
   "target": "ookamimio",
-  "count": 2046,
+  "count": 2047,
   "appearances": [
     {
       "video_id": "iMqmBxo-Esw",
@@ -22505,6 +22505,17 @@
       "published_at": "20261213",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/RZlBtsPF7gU",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "Dsnqm16Fo78",
+      "title": "【#ホロライブ0期生】0期生で騙し合いワードウルフ!!!!告知あり!!!【ホロライブ/さくらみこ】",
+      "channel_handle": "sakuramiko",
+      "channel_name": "Miko Ch. さくらみこ",
+      "published_at": "20261214",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/Dsnqm16Fo78",
       "status": "unreviewed",
       "note": null
     }

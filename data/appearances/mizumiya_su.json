@@ -1,6 +1,6 @@
 {
   "target": "mizumiya_su",
-  "count": 1393,
+  "count": 1397,
   "appearances": [
     {
       "video_id": "cHJXLXU79Nc",
@@ -15322,6 +15322,50 @@
       "published_at": "20261214",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/6_1utZXdl8k",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "dhOmcdZFvTk",
+      "title": "【 #ホロ年末CUP2026 】出場者で本番想定スクリム!!【常闇トワ視点/ホロライブ】",
+      "channel_handle": "tokoyamitowa",
+      "channel_name": "Towa Ch. 常闇トワ",
+      "published_at": "20261215",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/dhOmcdZFvTk",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "SpdOxynnDjo",
+      "title": "【】マリカ模擬戦(スクリム!)【ホロライブ/大空スバル】",
+      "channel_handle": "oozora_subaru",
+      "channel_name": "Subaru Ch. 大空スバル",
+      "published_at": "20261215",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/SpdOxynnDjo",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "qimjXoCd3Hs",
+      "title": "≪#ホロ年末CUP2026≫ Scrims. We YOLO.",
+      "channel_handle": "hakosbaelz",
+      "channel_name": "Hakos Baelz Ch. hololive",
+      "published_at": "20261215",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/qimjXoCd3Hs",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "Ublxn_wKBqE",
+      "title": "✨✨✨マリカ一緒に練習するホロメン大大大募集中✨✨✨･･･誰も来ないかも🙃【 #ホロ年末CUP2026 】【博衣こより/ホロライブ】",
+      "channel_handle": "hakuikoyori",
+      "channel_name": "Koyori ch. 博衣こより - holoX -",
+      "published_at": "20261214",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/Ublxn_wKBqE",
       "status": "unreviewed",
       "note": null
     }

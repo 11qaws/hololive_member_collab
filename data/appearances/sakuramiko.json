@@ -1,6 +1,6 @@
 {
   "target": "sakuramiko",
-  "count": 2473,
+  "count": 2480,
   "appearances": [
     {
       "video_id": "gxCeSioT-W8",
@@ -27202,6 +27202,83 @@
       "published_at": "20261212",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/Xvc4btNdHfY",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "OhhdgYVVJ-A",
+      "title": "【3D LIVE】Merry Go Home【#ホロ0期生ライブ2026】",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261210",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/OhhdgYVVJ-A",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "dhOmcdZFvTk",
+      "title": "【 #ホロ年末CUP2026 】出場者で本番想定スクリム!!【常闇トワ視点/ホロライブ】",
+      "channel_handle": "tokoyamitowa",
+      "channel_name": "Towa Ch. 常闇トワ",
+      "published_at": "20261215",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/dhOmcdZFvTk",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "SpdOxynnDjo",
+      "title": "【】マリカ模擬戦(スクリム!)【ホロライブ/大空スバル】",
+      "channel_handle": "oozora_subaru",
+      "channel_name": "Subaru Ch. 大空スバル",
+      "published_at": "20261215",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/SpdOxynnDjo",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "qimjXoCd3Hs",
+      "title": "≪#ホロ年末CUP2026≫ Scrims. We YOLO.",
+      "channel_handle": "hakosbaelz",
+      "channel_name": "Hakos Baelz Ch. hololive",
+      "published_at": "20261215",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/qimjXoCd3Hs",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "yatQfXJt_Fs",
+      "title": "【 ソロライブ直前 】凸待ち!!!コール練習やライブに備えての準備していくぞ!!!【鷹嶺ルイ/ホロライブ】#鷹嶺ルイの反逆",
+      "channel_handle": "takanelui",
+      "channel_name": "Lui ch. 鷹嶺ルイ - holoX -",
+      "published_at": "20261213",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/yatQfXJt_Fs",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "K8ua-bPMg1Q",
+      "title": "【マリオカート8DX】大会にむけて練習していくぞ🔥【響咲リオナ/ホロライブ】",
+      "channel_handle": "isakiriona",
+      "channel_name": "Riona Ch. 響咲リオナ - FLOW GLOW",
+      "published_at": "20261213",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/K8ua-bPMg1Q",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "RZlBtsPF7gU",
+      "title": "★★★ マリカ一緒に練習するホロメン大大大題募集中 ★★★【 #ホロ年末CUP2026 】",
+      "channel_handle": "nekomataokayu",
+      "channel_name": "Okayu Ch. 猫又おかゆ",
+      "published_at": "20261213",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/RZlBtsPF7gU",
       "status": "unreviewed",
       "note": null
     }

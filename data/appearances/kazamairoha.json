@@ -1,6 +1,6 @@
 {
   "target": "kazamairoha",
-  "count": 1117,
+  "count": 1118,
   "appearances": [
     {
       "video_id": "h0jykfxgmj0",
@@ -12286,6 +12286,17 @@
       "published_at": "20261213",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/J-LBAK1AYYA",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "aDrSJVRwgsM",
+      "title": "【同時視聴】鷹嶺ルイ1stライブ “REBELLION\" #鷹嶺ルイの反逆 をholoXで応援しよう!【ラプラス・ダークネス/博衣こより/風真いろは/ホロライブ】",
+      "channel_handle": "hakuikoyori",
+      "channel_name": "Koyori ch. 博衣こより - holoX -",
+      "published_at": "20261215",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/aDrSJVRwgsM",
       "status": "unreviewed",
       "note": null
     }

@@ -1,6 +1,6 @@
 {
   "target": "tokinosora",
-  "count": 880,
+  "count": 882,
   "appearances": [
     {
       "video_id": "lKd07PQLCLM",
@@ -9679,6 +9679,28 @@
       "published_at": "20270107",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/4k8sz2kr1ok",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "OhhdgYVVJ-A",
+      "title": "【3D LIVE】Merry Go Home【#ホロ0期生ライブ2026】",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261210",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/OhhdgYVVJ-A",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "Dsnqm16Fo78",
+      "title": "【#ホロライブ0期生】0期生で騙し合いワードウルフ!!!!告知あり!!!【ホロライブ/さくらみこ】",
+      "channel_handle": "sakuramiko",
+      "channel_name": "Miko Ch. さくらみこ",
+      "published_at": "20261214",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/Dsnqm16Fo78",
       "status": "unreviewed",
       "note": null
     }

@@ -1,6 +1,6 @@
 {
   "target": "tokinosora",
-  "count": 3316,
+  "count": 3318,
   "entries": [
     {
       "video_id": "5yM0sRU5Oz-",
@@ -39,6 +39,18 @@
       "paired_self": null
     },
     {
+      "video_id": "Dsnqm16Fo78",
+      "title": "【#ホロライブ0期生】0期生で騙し合いワードウルフ!!!!告知あり!!!【ホロライブ/さくらみこ】",
+      "published_at": "20261214",
+      "url": "https://youtu.be/Dsnqm16Fo78",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/Dsnqm16Fo78/mqdefault.jpg",
+      "partner_handle": "sakuramiko",
+      "partner_name": "Miko Ch. さくらみこ",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
       "video_id": "9fIivzgdVyY",
       "title": "【まものダンジョン+】復刻コラボ中!遊んじゃお~!!【ときのそら/ホロライブ】",
       "published_at": "20261211",
@@ -59,6 +71,18 @@
       "thumbnail": "https://img.youtube.com/vi/HAN4XXR2LRM/mqdefault.jpg",
       "partner_handle": "",
       "partner_name": "",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "OhhdgYVVJ-A",
+      "title": "【3D LIVE】Merry Go Home【#ホロ0期生ライブ2026】",
+      "published_at": "20261210",
+      "url": "https://youtu.be/OhhdgYVVJ-A",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/OhhdgYVVJ-A/mqdefault.jpg",
+      "partner_handle": "hololive",
+      "partner_name": "hololive ホロライブ - VTuber Group",
       "sub_entries": [],
       "paired_self": null
     },

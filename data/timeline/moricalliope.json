@@ -1,6 +1,6 @@
 {
   "target": "moricalliope",
-  "count": 3936,
+  "count": 3938,
   "entries": [
     {
       "video_id": "5yM0sRU5Oz-",
@@ -35,6 +35,30 @@
       "thumbnail": "https://img.youtube.com/vi/GZQn5p_QiU1/mqdefault.jpg",
       "partner_handle": "rindo_chihaya",
       "partner_name": "Chihaya Ch. 輪堂 千速 - FLOW GLOW",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "Hun4ZmaZNQQ",
+      "title": "scrublord mori plays an EASY game… #hololive #storytime #anime #vtuberclips",
+      "published_at": "20261215",
+      "url": "https://youtu.be/Hun4ZmaZNQQ",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/Hun4ZmaZNQQ/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "3D1Ly_uwZWw",
+      "title": "【hi】just checking in! #calliolive",
+      "published_at": "20261215",
+      "url": "https://youtu.be/3D1Ly_uwZWw",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/3D1Ly_uwZWw/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
       "sub_entries": [],
       "paired_self": null
     },

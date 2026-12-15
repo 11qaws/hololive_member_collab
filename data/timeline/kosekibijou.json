@@ -1,6 +1,6 @@
 {
   "target": "kosekibijou",
-  "count": 2675,
+  "count": 2677,
   "entries": [
     {
       "video_id": "nHXh0p-xEQd",
@@ -51,6 +51,18 @@
       "paired_self": null
     },
     {
+      "video_id": "5OMziNhgkJ4",
+      "title": "【Hollow Knight: Silksong】Parley?",
+      "published_at": "20261215",
+      "url": "https://youtu.be/5OMziNhgkJ4",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/5OMziNhgkJ4/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
       "video_id": "QaBFa1KrIc0",
       "title": "【Monster Hunter Wilds: Ascendance Beta test】LET'S HUNT A TOASTER",
       "published_at": "20261214",
@@ -59,6 +71,18 @@
       "thumbnail": "https://img.youtube.com/vi/QaBFa1KrIc0/mqdefault.jpg",
       "partner_handle": "",
       "partner_name": "",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "cEiNWOK9YdQ",
+      "title": "【Mario Kart 8 Deluxe】Polishing my Rust 練習!!! #ホロ年末CUP2026",
+      "published_at": "20261214",
+      "url": "https://youtu.be/cEiNWOK9YdQ",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/cEiNWOK9YdQ/mqdefault.jpg",
+      "partner_handle": "irys",
+      "partner_name": "IRyS Ch. hololive",
       "sub_entries": [],
       "paired_self": null
     },

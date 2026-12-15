@@ -1,6 +1,6 @@
 {
   "target": "rindo_chihaya",
-  "count": 1527,
+  "count": 1529,
   "appearances": [
     {
       "video_id": "Mj0dkQj0AHU",
@@ -16796,6 +16796,28 @@
       "published_at": "20261214",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/6_1utZXdl8k",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "_Z0yoTUJAEI",
+      "title": "【#ホロアベンジャーズ応援隊】アベンジャーズ/エンドゲーム：アンコールを皆で見るぞ!アッセンブル!",
+      "channel_handle": "koganei_niko",
+      "channel_name": "Niko Ch. 虎金妃笑虎 - FLOW GLOW",
+      "published_at": "20261215",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/_Z0yoTUJAEI",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "rd39IVe9rqc",
+      "title": "【新ボイス】キミと一緒だと、ついつい飲みすぎちゃうなぁ",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261215",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/rd39IVe9rqc",
       "status": "unreviewed",
       "note": null
     }

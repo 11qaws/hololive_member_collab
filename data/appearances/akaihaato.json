@@ -1,6 +1,6 @@
 {
   "target": "akaihaato",
-  "count": 747,
+  "count": 748,
   "appearances": [
     {
       "video_id": "dKhLn-042Yo",
@@ -8216,6 +8216,17 @@
       "published_at": "20261206",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/OzpwCns-Lrw",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "rd39IVe9rqc",
+      "title": "【新ボイス】キミと一緒だと、ついつい飲みすぎちゃうなぁ",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261215",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/rd39IVe9rqc",
       "status": "unreviewed",
       "note": null
     }

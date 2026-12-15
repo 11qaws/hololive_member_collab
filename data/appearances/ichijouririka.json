@@ -1,6 +1,6 @@
 {
   "target": "ichijouririka",
-  "count": 1550,
+  "count": 1554,
   "appearances": [
     {
       "video_id": "RGlLewvi5i4",
@@ -17049,6 +17049,50 @@
       "published_at": "20261214",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/C5HXS6EJ6RU",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "IQL8IuJL3gQ",
+      "title": "【#ホロ初心者麻雀会】麻雀初心者・・余はあがれるのか・・!?!【百鬼あやめ/ホロライブ】",
+      "channel_handle": "nakiri_ayame",
+      "channel_name": "Nakiri Ayame Ch. 百鬼あやめ",
+      "published_at": "20261215",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/IQL8IuJL3gQ",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "GWs-0G6BAmE",
+      "title": "ガバガバ初心者麻雀バトル!!イライラ注意【ホロライブ/宝鐘マリン】",
+      "channel_handle": "houshoumarine",
+      "channel_name": "Marine Ch. 宝鐘マリン hololive3期生",
+      "published_at": "20261215",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/GWs-0G6BAmE",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "OasGnMWYJT4",
+      "title": "【#ホロ初心者麻雀会】ス タ イ リ ッ シ ュ 断 腸【白銀ノエル/ホロライブ】",
+      "channel_handle": "shiroganenoel",
+      "channel_name": "Noel Ch. 白銀ノエル",
+      "published_at": "20261215",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/OasGnMWYJT4",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "rd39IVe9rqc",
+      "title": "【新ボイス】キミと一緒だと、ついつい飲みすぎちゃうなぁ",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261215",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/rd39IVe9rqc",
       "status": "unreviewed",
       "note": null
     }

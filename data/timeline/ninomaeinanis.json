@@ -1,6 +1,6 @@
 {
   "target": "ninomaeinanis",
-  "count": 2286,
+  "count": 2288,
   "entries": [
     {
       "video_id": "QhiKqajK5OI",
@@ -59,6 +59,30 @@
       "thumbnail": "https://img.youtube.com/vi/GZQn5p_QiU1/mqdefault.jpg",
       "partner_handle": "rindo_chihaya",
       "partner_name": "Chihaya Ch. 輪堂 千速 - FLOW GLOW",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "_Z0yoTUJAEI",
+      "title": "【#ホロアベンジャーズ応援隊】アベンジャーズ/エンドゲーム：アンコールを皆で見るぞ!アッセンブル!",
+      "published_at": "20261215",
+      "url": "https://youtu.be/_Z0yoTUJAEI",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/_Z0yoTUJAEI/mqdefault.jpg",
+      "partner_handle": "koganei_niko",
+      "partner_name": "Niko Ch. 虎金妃笑虎 - FLOW GLOW",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "TChm912iABQ",
+      "title": "【 #ホロ年末CUP2026 】Derust Of the Century",
+      "published_at": "20261214",
+      "url": "https://youtu.be/TChm912iABQ",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/TChm912iABQ/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
       "sub_entries": [],
       "paired_self": null
     },

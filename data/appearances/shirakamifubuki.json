@@ -1,6 +1,6 @@
 {
   "target": "shirakamifubuki",
-  "count": 3610,
+  "count": 3615,
   "appearances": [
     {
       "video_id": "wICLEm3Og28",
@@ -39709,6 +39709,61 @@
       "published_at": "20261213",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/RZlBtsPF7gU",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "dhOmcdZFvTk",
+      "title": "【 #ホロ年末CUP2026 】出場者で本番想定スクリム!!【常闇トワ視点/ホロライブ】",
+      "channel_handle": "tokoyamitowa",
+      "channel_name": "Towa Ch. 常闇トワ",
+      "published_at": "20261215",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/dhOmcdZFvTk",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "SpdOxynnDjo",
+      "title": "【】マリカ模擬戦(スクリム!)【ホロライブ/大空スバル】",
+      "channel_handle": "oozora_subaru",
+      "channel_name": "Subaru Ch. 大空スバル",
+      "published_at": "20261215",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/SpdOxynnDjo",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "qimjXoCd3Hs",
+      "title": "≪#ホロ年末CUP2026≫ Scrims. We YOLO.",
+      "channel_handle": "hakosbaelz",
+      "channel_name": "Hakos Baelz Ch. hololive",
+      "published_at": "20261215",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/qimjXoCd3Hs",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "YJ4YPEqzQzU",
+      "title": "「うんうん」って聞いてくれてたのに!!! #hololive #ホロライブ #フブラ #優しさ",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261215",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/YJ4YPEqzQzU",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "yatQfXJt_Fs",
+      "title": "【 ソロライブ直前 】凸待ち!!!コール練習やライブに備えての準備していくぞ!!!【鷹嶺ルイ/ホロライブ】#鷹嶺ルイの反逆",
+      "channel_handle": "takanelui",
+      "channel_name": "Lui ch. 鷹嶺ルイ - holoX -",
+      "published_at": "20261213",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/yatQfXJt_Fs",
       "status": "unreviewed",
       "note": null
     }

@@ -1,6 +1,6 @@
 {
   "target": "yuzuki_choco",
-  "count": 1090,
+  "count": 1092,
   "appearances": [
     {
       "video_id": "QpYSkEMJeTM",
@@ -11989,6 +11989,28 @@
       "published_at": "20261212",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/Xvc4btNdHfY",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "8UK2m1UWjxQ",
+      "title": "【#アキちょこナイパレ|第65回】プレゼントは実用性 VS 特別感|ちょこのお悩み相談室 💋~深夜のひとくちラジオ~",
+      "channel_handle": "akirose",
+      "channel_name": "アキロゼCh。Vtuber/ホロライブ所属",
+      "published_at": "20261214",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/8UK2m1UWjxQ",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "rd39IVe9rqc",
+      "title": "【新ボイス】キミと一緒だと、ついつい飲みすぎちゃうなぁ",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261215",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/rd39IVe9rqc",
       "status": "unreviewed",
       "note": null
     }

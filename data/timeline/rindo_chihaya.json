@@ -1,6 +1,6 @@
 {
   "target": "rindo_chihaya",
-  "count": 2460,
+  "count": 2463,
   "entries": [
     {
       "video_id": "S0sVsWiJTcs",
@@ -59,6 +59,42 @@
       "thumbnail": "https://img.youtube.com/vi/HkJBJuzHrmI/mqdefault.jpg",
       "partner_handle": "mizumiya_su",
       "partner_name": "Su Ch. 水宮枢 - FLOW GLOW",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "CydfviNgH6U",
+      "title": "【メンバー限定 】ぺしょぺしょだったひ【#輪堂千速 / #hololive #FLOWGLOW 】",
+      "published_at": "20261215",
+      "url": "https://youtu.be/CydfviNgH6U",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/CydfviNgH6U/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "_Z0yoTUJAEI",
+      "title": "【#ホロアベンジャーズ応援隊】アベンジャーズ/エンドゲーム：アンコールを皆で見るぞ!アッセンブル!",
+      "published_at": "20261215",
+      "url": "https://youtu.be/_Z0yoTUJAEI",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/_Z0yoTUJAEI/mqdefault.jpg",
+      "partner_handle": "koganei_niko",
+      "partner_name": "Niko Ch. 虎金妃笑虎 - FLOW GLOW",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "rd39IVe9rqc",
+      "title": "【新ボイス】キミと一緒だと、ついつい飲みすぎちゃうなぁ",
+      "published_at": "20261215",
+      "url": "https://youtu.be/rd39IVe9rqc",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/rd39IVe9rqc/mqdefault.jpg",
+      "partner_handle": "hololive",
+      "partner_name": "hololive ホロライブ - VTuber Group",
       "sub_entries": [],
       "paired_self": null
     },
@@ -123,6 +159,18 @@
       "paired_self": null
     },
     {
+      "video_id": "F1waI9f2_0s",
+      "title": "【GT7部門 全国決勝】全国都道府県対抗eスポーツ選手権 2026 ミラー配信【#輪堂千速 / #hololivedev_is #FLOWGLOW 】",
+      "published_at": "20261213",
+      "url": "https://youtu.be/F1waI9f2_0s",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/F1waI9f2_0s/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
       "video_id": "J-LBAK1AYYA",
       "title": "【 #ホロ幸運研究所 】神視点✨マイクラ企画本番#1【水宮枢/ホロライブ】",
       "published_at": "20261213",
@@ -143,18 +191,6 @@
       "thumbnail": "https://img.youtube.com/vi/nJwhpgV5kwM/mqdefault.jpg",
       "partner_handle": "mizumiya_su",
       "partner_name": "Su Ch. 水宮枢 - FLOW GLOW",
-      "sub_entries": [],
-      "paired_self": null
-    },
-    {
-      "video_id": "F1waI9f2_0s",
-      "title": "【GT7部門 全国決勝】全国都道府県対抗eスポーツ選手権 2026 ミラー配信【#輪堂千速 / #hololivedev_is #FLOWGLOW 】",
-      "published_at": "20261212",
-      "url": "https://youtu.be/F1waI9f2_0s",
-      "entry_type": "stream",
-      "thumbnail": "https://img.youtube.com/vi/F1waI9f2_0s/mqdefault.jpg",
-      "partner_handle": "",
-      "partner_name": "",
       "sub_entries": [],
       "paired_self": null
     },
