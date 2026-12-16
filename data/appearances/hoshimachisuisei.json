@@ -1,6 +1,6 @@
 {
   "target": "hoshimachisuisei",
-  "count": 1518,
+  "count": 1520,
   "appearances": [
     {
       "video_id": "2qwcnPaszhA",
@@ -16697,6 +16697,28 @@
       "published_at": "20261214",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/Ublxn_wKBqE",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "-CgC_Z5bdek",
+      "title": "【謎解き】すいせい先輩と二人きり。ただし、この列車爆発します。※ネタバレを含みます【UNSTOPPABLE / 星街すいせい・一条莉々華】",
+      "channel_handle": "ichijouririka",
+      "channel_name": "Ririka Ch. 一条莉々華 ‐ ReGLOSS",
+      "published_at": "20261216",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/-CgC_Z5bdek",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "AUlr9-tYRAA",
+      "title": "ご注文は暴力ですか? #hololive #ホロライブ #ホロぐら",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261216",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/AUlr9-tYRAA",
       "status": "unreviewed",
       "note": null
     }

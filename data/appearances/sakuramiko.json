@@ -1,6 +1,6 @@
 {
   "target": "sakuramiko",
-  "count": 2480,
+  "count": 2485,
   "appearances": [
     {
       "video_id": "gxCeSioT-W8",
@@ -27279,6 +27279,61 @@
       "published_at": "20261213",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/RZlBtsPF7gU",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "Y0r-3f0WE6M",
+      "title": "【 #ホロ年末CUP2026 】本番想定スクリムでメンバーと走る!!【轟はじめ視点】",
+      "channel_handle": "todorokihajime",
+      "channel_name": "Hajime Ch. 轟はじめ ‐ ReGLOSS",
+      "published_at": "20261216",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/Y0r-3f0WE6M",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "hHRWtS5UqXg",
+      "title": "【 #ホロ年末CUP2026 】本番想定スクリム!!きあい【水宮枢/ホロライブ】",
+      "channel_handle": "mizumiya_su",
+      "channel_name": "Su Ch. 水宮枢 - FLOW GLOW",
+      "published_at": "20261215",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/hHRWtS5UqXg",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "VoUlb8i3Uf4",
+      "title": "★★★ 模擬戦+練習 ★★★【 #ホロ年末CUP2026 】",
+      "channel_handle": "nekomataokayu",
+      "channel_name": "Okayu Ch. 猫又おかゆ",
+      "published_at": "20261216",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/VoUlb8i3Uf4",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "WMbnxdxYTrk",
+      "title": "【マリオカート8DX】ヨッシーバイクを練習する その7  #ホロ年末CUP2026【ホロライブ/白上フブキ】",
+      "channel_handle": "shirakamifubuki",
+      "channel_name": "フブキCh。白上フブキ",
+      "published_at": "20261216",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/WMbnxdxYTrk",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "_eaG0DMTyE4",
+      "title": "1/6の夢旅人2002 Coverしました🎲 #shorts",
+      "channel_handle": "tsunomakiwatame",
+      "channel_name": "Watame Ch. 角巻わため",
+      "published_at": "20261216",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/_eaG0DMTyE4",
       "status": "unreviewed",
       "note": null
     }

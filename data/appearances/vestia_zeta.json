@@ -1,6 +1,6 @@
 {
   "target": "vestia_zeta",
-  "count": 1140,
+  "count": 1141,
   "appearances": [
     {
       "video_id": "rY7cYZcQd8c",
@@ -12539,6 +12539,17 @@
       "published_at": "20261217",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/AyiiUPFUsU-",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "jqirutTKq3g",
+      "title": "Teaching my cat to cook 【Overcooked 2】",
+      "channel_handle": "shiorinovella",
+      "channel_name": "Shiori Novella Ch. hololive",
+      "published_at": "20261216",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/jqirutTKq3g",
       "status": "unreviewed",
       "note": null
     }

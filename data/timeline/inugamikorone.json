@@ -1,6 +1,6 @@
 {
   "target": "inugamikorone",
-  "count": 3097,
+  "count": 3098,
   "entries": [
     {
       "video_id": "oq62Hmf6VCU",
@@ -11,6 +11,18 @@
       "thumbnail": "https://img.youtube.com/vi/oq62Hmf6VCU/mqdefault.jpg",
       "partner_handle": "hololive",
       "partner_name": "hololive ホロライブ - VTuber Group",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "jpI45-VfyNs",
+      "title": "#4【ド★初見】ゼルダの伝説 時のオカリナ リメイク 遊ぶ!",
+      "published_at": "20261216",
+      "url": "https://youtu.be/jpI45-VfyNs",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/jpI45-VfyNs/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
       "sub_entries": [],
       "paired_self": null
     },
@@ -45,6 +57,18 @@
       "url": "https://youtu.be/caCEcIxDqZI",
       "entry_type": "stream",
       "thumbnail": "https://img.youtube.com/vi/caCEcIxDqZI/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "xblDYgyulO4",
+      "title": "【案件】我、Honda Racing eMS 2026アンバサダー!!千速コーチに教えてもらいながらレースするぞ🚙=3【グランツーリスモ7】",
+      "published_at": "20261214",
+      "url": "https://youtu.be/xblDYgyulO4",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/xblDYgyulO4/mqdefault.jpg",
       "partner_handle": "",
       "partner_name": "",
       "sub_entries": [],
@@ -93,18 +117,6 @@
       "url": "https://youtu.be/asiW1MQBSC8",
       "entry_type": "stream",
       "thumbnail": "https://img.youtube.com/vi/asiW1MQBSC8/mqdefault.jpg",
-      "partner_handle": "",
-      "partner_name": "",
-      "sub_entries": [],
-      "paired_self": null
-    },
-    {
-      "video_id": "xblDYgyulO4",
-      "title": "【案件】我、Honda Racing eMS 2026アンバサダー!!千速コーチに教えてもらいながらレースするぞ🚙=3【グランツーリスモ7】",
-      "published_at": "20261211",
-      "url": "https://youtu.be/xblDYgyulO4",
-      "entry_type": "stream",
-      "thumbnail": "https://img.youtube.com/vi/xblDYgyulO4/mqdefault.jpg",
       "partner_handle": "",
       "partner_name": "",
       "sub_entries": [],

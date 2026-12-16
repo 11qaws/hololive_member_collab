@@ -1,6 +1,6 @@
 {
   "target": "mococo_abyssgard",
-  "count": 1271,
+  "count": 1272,
   "appearances": [
     {
       "video_id": "TB1o1nprSGI",
@@ -13980,6 +13980,17 @@
       "published_at": "20261211",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/6Xdk1mwBSEM",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "AUlr9-tYRAA",
+      "title": "ご注文は暴力ですか? #hololive #ホロライブ #ホロぐら",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261216",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/AUlr9-tYRAA",
       "status": "unreviewed",
       "note": null
     }
