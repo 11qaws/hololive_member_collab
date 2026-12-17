@@ -1,6 +1,6 @@
 {
   "target": "juufuuteiraden",
-  "count": 2016,
+  "count": 2017,
   "entries": [
     {
       "video_id": "QhiKqajK5OI",
@@ -59,6 +59,18 @@
       "thumbnail": "https://img.youtube.com/vi/GZQn5p_QiU1/mqdefault.jpg",
       "partner_handle": "rindo_chihaya",
       "partner_name": "Chihaya Ch. 輪堂 千速 - FLOW GLOW",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "sd6Uz2-2EMU",
+      "title": "【#らでんと北前船を学ぼう】1泊2日小樽旅 in 新日本海フェリー【儒烏風亭らでん #ReGLOSS 】",
+      "published_at": "20261216",
+      "url": "https://youtu.be/sd6Uz2-2EMU",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/sd6Uz2-2EMU/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
       "sub_entries": [],
       "paired_self": null
     },

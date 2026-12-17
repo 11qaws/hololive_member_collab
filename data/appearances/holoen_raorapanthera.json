@@ -1,6 +1,6 @@
 {
   "target": "holoen_raorapanthera",
-  "count": 861,
+  "count": 862,
   "appearances": [
     {
       "video_id": "47DiEPu8w3w",
@@ -9470,6 +9470,17 @@
       "published_at": "20261218",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/_gIAsGm0KPH",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "K1oqyWDUWw8",
+      "title": "【Slay the Spire 2】RAORA PANTHERA will carry 【SMITTEN】",
+      "channel_handle": "kaelakovalskia",
+      "channel_name": "Kaela Kovalskia Ch. hololive",
+      "published_at": "20261216",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/K1oqyWDUWw8",
       "status": "unreviewed",
       "note": null
     }

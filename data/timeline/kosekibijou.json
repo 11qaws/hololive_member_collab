@@ -1,6 +1,6 @@
 {
   "target": "kosekibijou",
-  "count": 2677,
+  "count": 2679,
   "entries": [
     {
       "video_id": "nHXh0p-xEQd",
@@ -39,6 +39,18 @@
       "paired_self": null
     },
     {
+      "video_id": "o7mnbghALdo",
+      "title": "【 Mario Kart 8 Deluxe】Learning to drive (again) #ホロ年末CUP2026",
+      "published_at": "20261216",
+      "url": "https://youtu.be/o7mnbghALdo",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/o7mnbghALdo/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
       "video_id": "0TJWm3KzZxl",
       "title": "GRINDSTONE - game ( '-' ) ?",
       "published_at": "20261216",
@@ -47,6 +59,18 @@
       "thumbnail": "https://img.youtube.com/vi/0TJWm3KzZxl/mqdefault.jpg",
       "partner_handle": "kaelakovalskia",
       "partner_name": "Kaela Kovalskia Ch. hololive",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "0pO2RgHeGdA",
+      "title": "I never give up. #anime #hololive #animation #storytime #vtuber",
+      "published_at": "20261216",
+      "url": "https://youtu.be/0pO2RgHeGdA",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/0pO2RgHeGdA/mqdefault.jpg",
+      "partner_handle": "moricalliope",
+      "partner_name": "Mori Calliope Ch. hololive",
       "sub_entries": [],
       "paired_self": null
     },
@@ -65,7 +89,7 @@
     {
       "video_id": "QaBFa1KrIc0",
       "title": "【Monster Hunter Wilds: Ascendance Beta test】LET'S HUNT A TOASTER",
-      "published_at": "20261214",
+      "published_at": "20261215",
       "url": "https://youtu.be/QaBFa1KrIc0",
       "entry_type": "stream",
       "thumbnail": "https://img.youtube.com/vi/QaBFa1KrIc0/mqdefault.jpg",

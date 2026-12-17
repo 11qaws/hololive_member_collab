@@ -1,6 +1,6 @@
 {
   "target": "ninomaeinanis",
-  "count": 1200,
+  "count": 1201,
   "appearances": [
     {
       "video_id": "b0h8kilUBQk",
@@ -13199,6 +13199,17 @@
       "published_at": "20261216",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/AmWfclPNLBQ",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "UaOe88n352Q",
+      "title": "VIZ manga & anime unboxing with hololive! #sponsored",
+      "channel_handle": "shiorinovella",
+      "channel_name": "Shiori Novella Ch. hololive",
+      "published_at": "20261217",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/UaOe88n352Q",
       "status": "unreviewed",
       "note": null
     }

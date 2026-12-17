@@ -1,6 +1,6 @@
 {
   "target": "koganei_niko",
-  "count": 950,
+  "count": 951,
   "appearances": [
     {
       "video_id": "BADL5x3Ftzc",
@@ -10449,6 +10449,17 @@
       "published_at": "20261211",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/YlzM_XPcxGY",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "VgpX22UmxOw",
+      "title": "【企画発表】リオニコでクリスマスにとある企画やります歌枠🎤【響咲リオナ 虎金妃笑虎/ホロライブ】",
+      "channel_handle": "isakiriona",
+      "channel_name": "Riona Ch. 響咲リオナ - FLOW GLOW",
+      "published_at": "20261216",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/VgpX22UmxOw",
       "status": "unreviewed",
       "note": null
     }

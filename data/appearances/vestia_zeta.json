@@ -1,6 +1,6 @@
 {
   "target": "vestia_zeta",
-  "count": 1141,
+  "count": 1142,
   "appearances": [
     {
       "video_id": "rY7cYZcQd8c",
@@ -12550,6 +12550,17 @@
       "published_at": "20261216",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/jqirutTKq3g",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "0pO2RgHeGdA",
+      "title": "I never give up. #anime #hololive #animation #storytime #vtuber",
+      "channel_handle": "moricalliope",
+      "channel_name": "Mori Calliope Ch. hololive",
+      "published_at": "20261216",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/0pO2RgHeGdA",
       "status": "unreviewed",
       "note": null
     }

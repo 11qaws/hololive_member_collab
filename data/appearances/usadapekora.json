@@ -1,6 +1,6 @@
 {
   "target": "usadapekora",
-  "count": 1734,
+  "count": 1735,
   "appearances": [
     {
       "video_id": "BADL5x3Ftzc",
@@ -19073,6 +19073,17 @@
       "published_at": "20261216",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/WMbnxdxYTrk",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "INEwkXtZDo0",
+      "title": "【#ホロ年末CUP2026】大会前スクリム!!!走れるのか・・!?!?🚙【百鬼あやめ/ホロライブ】",
+      "channel_handle": "nakiri_ayame",
+      "channel_name": "Nakiri Ayame Ch. 百鬼あやめ",
+      "published_at": "20261216",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/INEwkXtZDo0",
       "status": "unreviewed",
       "note": null
     }

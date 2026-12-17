@@ -1,6 +1,6 @@
 {
   "target": "momosuzunene",
-  "count": 1298,
+  "count": 1300,
   "appearances": [
     {
       "video_id": "KP63-KJkjvg",
@@ -14277,6 +14277,28 @@
       "published_at": "20261215",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/_WkIoH0F2gE",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "CNo05ctwXmI",
+      "title": "ふたりはだぶちーず! (Instrumental)",
+      "channel_handle": "sakuramiko",
+      "channel_name": "Miko Ch. さくらみこ",
+      "published_at": "20261216",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/CNo05ctwXmI",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "d8xC8I5RpW8",
+      "title": "ふたりはだぶちーず!",
+      "channel_handle": "sakuramiko",
+      "channel_name": "Miko Ch. さくらみこ",
+      "published_at": "20261216",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/d8xC8I5RpW8",
       "status": "unreviewed",
       "note": null
     }
