@@ -1,6 +1,6 @@
 {
   "target": "yuzuki_choco",
-  "count": 1093,
+  "count": 1095,
   "appearances": [
     {
       "video_id": "QpYSkEMJeTM",
@@ -12022,6 +12022,28 @@
       "published_at": "20261216",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/_eaG0DMTyE4",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "V_uxdIZ1FGE",
+      "title": "【#アキちょこナイパレ 特別回🎅】クリスマスリアル凸待ち!????",
+      "channel_handle": "akirose",
+      "channel_name": "アキロゼCh。Vtuber/ホロライブ所属",
+      "published_at": "20261218",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/V_uxdIZ1FGE",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "sqgdvnrmVTc",
+      "title": "この日の給食、キャビアだってさ!/Today's School Lunch: Caviar #存在しない架空のアニメ #hololive #ホロライブ",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261218",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/sqgdvnrmVTc",
       "status": "unreviewed",
       "note": null
     }

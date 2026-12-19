@@ -1,6 +1,6 @@
 {
   "target": "ourokronii",
-  "count": 1101,
+  "count": 1103,
   "appearances": [
     {
       "video_id": "u5ice9Ud8Rk",
@@ -12110,6 +12110,28 @@
       "published_at": "20261212",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/UihGB8ReTGY",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "p1Bsb-_LfHc",
+      "title": "They didn't even wait for the question😭😭😈#friends #fyp #hololive",
+      "channel_handle": "hololiveenglish",
+      "channel_name": "hololive English",
+      "published_at": "20261219",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/p1Bsb-_LfHc",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "-hkzVMVAhNY",
+      "title": "I THINK I BROKE HER... 💀 #shorts #animation",
+      "channel_handle": "holoen_raorapanthera",
+      "channel_name": "Raora Panthera Ch. hololive",
+      "published_at": "20261217",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/-hkzVMVAhNY",
       "status": "unreviewed",
       "note": null
     }

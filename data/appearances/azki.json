@@ -1,6 +1,6 @@
 {
   "target": "azki",
-  "count": 1176,
+  "count": 1179,
   "appearances": [
     {
       "video_id": "BADL5x3Ftzc",
@@ -12935,6 +12935,39 @@
       "published_at": "20261216",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/QbN8JeMIzHU",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "GLc9E8eV_68",
+      "title": "【#クリスマスむかえ隊】3人で朝活!クリスマスまであと7日…🎄✨【戌神ころね/雪花ラミィ/AZKi】",
+      "channel_handle": "yukihanalamy",
+      "channel_name": "Lamy Ch. 雪花ラミィ",
+      "published_at": "20261217",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/GLc9E8eV_68",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "ECOjBWWYCyg",
+      "title": "【新ボイス】今夜は朝までずーっと一緒だよ",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261217",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/ECOjBWWYCyg",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "C1yPC7c91dI",
+      "title": "【3D ASMR 】#RosaMiA  三姉妹の距離が近すぎる♡ 【ホロライブ/アキロゼ】",
+      "channel_handle": "akirose",
+      "channel_name": "アキロゼCh。Vtuber/ホロライブ所属",
+      "published_at": "20261217",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/C1yPC7c91dI",
       "status": "unreviewed",
       "note": null
     }

@@ -1,6 +1,6 @@
 {
   "target": "kosekibijou",
-  "count": 1596,
+  "count": 1598,
   "appearances": [
     {
       "video_id": "b0h8kilUBQk",
@@ -17555,6 +17555,28 @@
       "published_at": "20261216",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/0pO2RgHeGdA",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "vi_9g_Miv6o",
+      "title": "【Finals Week】GRINDSTONE ASMR",
+      "channel_handle": "kaelakovalskia",
+      "channel_name": "Kaela Kovalskia Ch. hololive",
+      "published_at": "20261218",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/vi_9g_Miv6o",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "z2Dwg2stYZE",
+      "title": "【 #ホロ年末CUP2026 】2026年一番早いのは誰だ!!!!!!🏎️🏁マリオカート8 デラックス【全体視点有/常闇トワ・輪堂千速 】",
+      "channel_handle": "rindo_chihaya",
+      "channel_name": "Chihaya Ch. 輪堂 千速 - FLOW GLOW",
+      "published_at": "20261218",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/z2Dwg2stYZE",
       "status": "unreviewed",
       "note": null
     }

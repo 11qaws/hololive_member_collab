@@ -1,6 +1,6 @@
 {
   "target": "akirose",
-  "count": 1347,
+  "count": 1349,
   "appearances": [
     {
       "video_id": "h0jykfxgmj0",
@@ -14816,6 +14816,28 @@
       "published_at": "20261206",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/OzpwCns-Lrw",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "sqgdvnrmVTc",
+      "title": "この日の給食、キャビアだってさ!/Today's School Lunch: Caviar #存在しない架空のアニメ #hololive #ホロライブ",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261218",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/sqgdvnrmVTc",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "ECOjBWWYCyg",
+      "title": "【新ボイス】今夜は朝までずーっと一緒だよ",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261217",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/ECOjBWWYCyg",
       "status": "unreviewed",
       "note": null
     }

@@ -1,6 +1,6 @@
 {
   "target": "kaelakovalskia",
-  "count": 3036,
+  "count": 3039,
   "entries": [
     {
       "video_id": "oq62Hmf6VCU",
@@ -39,14 +39,50 @@
       "paired_self": null
     },
     {
+      "video_id": "vi_9g_Miv6o",
+      "title": "【Finals Week】GRINDSTONE ASMR",
+      "published_at": "20261218",
+      "url": "https://youtu.be/vi_9g_Miv6o",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/vi_9g_Miv6o/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
       "video_id": "K1oqyWDUWw8",
       "title": "【Slay the Spire 2】RAORA PANTHERA will carry 【SMITTEN】",
-      "published_at": "20261216",
+      "published_at": "20261218",
       "url": "https://youtu.be/K1oqyWDUWw8",
       "entry_type": "stream",
       "thumbnail": "https://img.youtube.com/vi/K1oqyWDUWw8/mqdefault.jpg",
       "partner_handle": "",
       "partner_name": "",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "hzlxFyZnO3Y",
+      "title": "【FINALS WEEK】i bonked my head before the test kaela help #grindstone",
+      "published_at": "20261218",
+      "url": "https://youtu.be/hzlxFyZnO3Y",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/hzlxFyZnO3Y/mqdefault.jpg",
+      "partner_handle": "kosekibijou",
+      "partner_name": "Koseki Bijou Ch. hololive",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "PeproX_7wyw",
+      "title": "【​​SLAY THE SPIRE 2】Born to SLAY but forced to THINK???💅【​​SMITTEN】",
+      "published_at": "20261218",
+      "url": "https://youtu.be/PeproX_7wyw",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/PeproX_7wyw/mqdefault.jpg",
+      "partner_handle": "holoen_raorapanthera",
+      "partner_name": "Raora Panthera Ch. hololive",
       "sub_entries": [],
       "paired_self": null
     },

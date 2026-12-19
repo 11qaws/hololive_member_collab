@@ -1,6 +1,6 @@
 {
   "target": "kobokanaeru",
-  "count": 871,
+  "count": 872,
   "appearances": [
     {
       "video_id": "B8vLpzLFK-Q",
@@ -9580,6 +9580,17 @@
       "published_at": "20270107",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/4k8sz2kr1ok",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "U3BdG6tQJV4",
+      "title": "今日はこぼ先輩と #Reverberate ダンス💃 #shorts #dance",
+      "channel_handle": "isakiriona",
+      "channel_name": "Riona Ch. 響咲リオナ - FLOW GLOW",
+      "published_at": "20261217",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/U3BdG6tQJV4",
       "status": "unreviewed",
       "note": null
     }

@@ -1,6 +1,6 @@
 {
   "target": "inugamikorone",
-  "count": 1182,
+  "count": 1183,
   "appearances": [
     {
       "video_id": "iMqmBxo-Esw",
@@ -13001,6 +13001,17 @@
       "published_at": "20261213",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/nJwhpgV5kwM",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "GLc9E8eV_68",
+      "title": "【#クリスマスむかえ隊】3人で朝活!クリスマスまであと7日…🎄✨【戌神ころね/雪花ラミィ/AZKi】",
+      "channel_handle": "yukihanalamy",
+      "channel_name": "Lamy Ch. 雪花ラミィ",
+      "published_at": "20261217",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/GLc9E8eV_68",
       "status": "unreviewed",
       "note": null
     }

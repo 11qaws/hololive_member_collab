@@ -1,6 +1,6 @@
 {
   "target": "koganei_niko",
-  "count": 951,
+  "count": 952,
   "appearances": [
     {
       "video_id": "BADL5x3Ftzc",
@@ -10460,6 +10460,17 @@
       "published_at": "20261216",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/VgpX22UmxOw",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "_IzyUJA80kU",
+      "title": "【新ボイス】二度ある幕は、三度ある!!!",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261218",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/_IzyUJA80kU",
       "status": "unreviewed",
       "note": null
     }

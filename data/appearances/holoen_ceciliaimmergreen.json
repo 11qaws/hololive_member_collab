@@ -1,6 +1,6 @@
 {
   "target": "holoen_ceciliaimmergreen",
-  "count": 843,
+  "count": 845,
   "appearances": [
     {
       "video_id": "47DiEPu8w3w",
@@ -9272,6 +9272,28 @@
       "published_at": "20261213",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/J-LBAK1AYYA",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "p1Bsb-_LfHc",
+      "title": "They didn't even wait for the question😭😭😈#friends #fyp #hololive",
+      "channel_handle": "hololiveenglish",
+      "channel_name": "hololive English",
+      "published_at": "20261219",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/p1Bsb-_LfHc",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "uAWQa8jaNUA",
+      "title": "【RESIDENT EVIL 2】OOOOOOOOOOOOOPSIE WE FIGHT ZOMBIES INSTED【RAVIOLIN】",
+      "channel_handle": "holoen_raorapanthera",
+      "channel_name": "Raora Panthera Ch. hololive",
+      "published_at": "20261217",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/uAWQa8jaNUA",
       "status": "unreviewed",
       "note": null
     }

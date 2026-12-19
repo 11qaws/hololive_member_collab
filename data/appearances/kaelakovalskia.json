@@ -1,6 +1,6 @@
 {
   "target": "kaelakovalskia",
-  "count": 1180,
+  "count": 1182,
   "appearances": [
     {
       "video_id": "VJXXXW8aKX4",
@@ -12979,6 +12979,28 @@
       "published_at": "20240813",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/BDxWCUoasP4",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "hzlxFyZnO3Y",
+      "title": "【FINALS WEEK】i bonked my head before the test kaela help #grindstone",
+      "channel_handle": "kosekibijou",
+      "channel_name": "Koseki Bijou Ch. hololive",
+      "published_at": "20261218",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/hzlxFyZnO3Y",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "PeproX_7wyw",
+      "title": "【​​SLAY THE SPIRE 2】Born to SLAY but forced to THINK???💅【​​SMITTEN】",
+      "channel_handle": "holoen_raorapanthera",
+      "channel_name": "Raora Panthera Ch. hololive",
+      "published_at": "20261218",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/PeproX_7wyw",
       "status": "unreviewed",
       "note": null
     }

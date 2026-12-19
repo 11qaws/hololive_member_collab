@@ -1,6 +1,6 @@
 {
   "target": "juufuuteiraden",
-  "count": 977,
+  "count": 982,
   "appearances": [
     {
       "video_id": "azxyUy7t_gw",
@@ -10746,6 +10746,61 @@
       "published_at": "20261214",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/C5HXS6EJ6RU",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "N2ceXGfhRto",
+      "title": "【 #ホロ年末CUP2026 】来年に力を備えろ🔥 予選後半戦・決勝戦【全体視点有/常闇トワ・輪堂千速 】",
+      "channel_handle": "tokoyamitowa",
+      "channel_name": "Towa Ch. 常闇トワ",
+      "published_at": "20261219",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/N2ceXGfhRto",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "sqgdvnrmVTc",
+      "title": "この日の給食、キャビアだってさ!/Today's School Lunch: Caviar #存在しない架空のアニメ #hololive #ホロライブ",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261218",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/sqgdvnrmVTc",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "z2Dwg2stYZE",
+      "title": "【 #ホロ年末CUP2026 】2026年一番早いのは誰だ!!!!!!🏎️🏁マリオカート8 デラックス【全体視点有/常闇トワ・輪堂千速 】",
+      "channel_handle": "rindo_chihaya",
+      "channel_name": "Chihaya Ch. 輪堂 千速 - FLOW GLOW",
+      "published_at": "20261218",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/z2Dwg2stYZE",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "AoIdB7elX8g",
+      "title": "#Gratitune でリレーダンス💃 みなさんもぜひ一緒に踊ってください〜! #ReGLOSS #VTuber #Shorts",
+      "channel_handle": "hololivedev_is",
+      "channel_name": "hololive ReGLOSS",
+      "published_at": "20261218",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/AoIdB7elX8g",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "_IzyUJA80kU",
+      "title": "【新ボイス】二度ある幕は、三度ある!!!",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261218",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/_IzyUJA80kU",
       "status": "unreviewed",
       "note": null
     }
