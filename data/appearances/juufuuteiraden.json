@@ -1,6 +1,6 @@
 {
   "target": "juufuuteiraden",
-  "count": 982,
+  "count": 985,
   "appearances": [
     {
       "video_id": "azxyUy7t_gw",
@@ -10801,6 +10801,39 @@
       "published_at": "20261218",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/_IzyUJA80kU",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "0DXCW3t1hPs",
+      "title": "【 めっちゃカメレオン 】絶対見つからないし、全員見つけちゃうぞっ!!!【角巻わため/ホロライブ4期生】",
+      "channel_handle": "tsunomakiwatame",
+      "channel_name": "Watame Ch. 角巻わため",
+      "published_at": "20261219",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/0DXCW3t1hPs",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "0PIZCUG0y1Q",
+      "title": "【めっちゃカメレオン】初めてのめちゃカメ!上手く隠れられるかな?【​雪花ラミィ /ホロライブ】",
+      "channel_handle": "yukihanalamy",
+      "channel_name": "Lamy Ch. 雪花ラミィ",
+      "published_at": "20261220",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/0PIZCUG0y1Q",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "ZbFsm4HBn8E",
+      "title": "【めっちゃカメレオン】見つけるのも隠れるのも余裕ですわよ!【ホロライブ/夏色まつり】",
+      "channel_handle": "natsuiromatsuri",
+      "channel_name": "Matsuri Channel 夏色まつり",
+      "published_at": "20261219",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/ZbFsm4HBn8E",
       "status": "unreviewed",
       "note": null
     }

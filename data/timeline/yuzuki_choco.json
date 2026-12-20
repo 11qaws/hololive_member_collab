@@ -1,6 +1,6 @@
 {
   "target": "yuzuki_choco",
-  "count": 3285,
+  "count": 3286,
   "entries": [
     {
       "video_id": "oq62Hmf6VCU",
@@ -11,6 +11,18 @@
       "thumbnail": "https://img.youtube.com/vi/oq62Hmf6VCU/mqdefault.jpg",
       "partner_handle": "hololive",
       "partner_name": "hololive ホロライブ - VTuber Group",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "YklKmLY_3e0",
+      "title": "アーニャ様のOrgandy踊ってみた #hololive #踊ってみた #vtuber #ホロライブ #dance #shorts",
+      "published_at": "20261220",
+      "url": "https://youtu.be/YklKmLY_3e0",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/YklKmLY_3e0/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
       "sub_entries": [],
       "paired_self": null
     },

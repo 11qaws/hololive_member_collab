@@ -1,6 +1,6 @@
 {
   "target": "yukihanalamy",
-  "count": 1434,
+  "count": 1436,
   "appearances": [
     {
       "video_id": "aVnsgjemlxz",
@@ -15773,6 +15773,28 @@
       "published_at": "20261217",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/1RjMc8jvE6s",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "0DXCW3t1hPs",
+      "title": "【 めっちゃカメレオン 】絶対見つからないし、全員見つけちゃうぞっ!!!【角巻わため/ホロライブ4期生】",
+      "channel_handle": "tsunomakiwatame",
+      "channel_name": "Watame Ch. 角巻わため",
+      "published_at": "20261219",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/0DXCW3t1hPs",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "ZbFsm4HBn8E",
+      "title": "【めっちゃカメレオン】見つけるのも隠れるのも余裕ですわよ!【ホロライブ/夏色まつり】",
+      "channel_handle": "natsuiromatsuri",
+      "channel_name": "Matsuri Channel 夏色まつり",
+      "published_at": "20261219",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/ZbFsm4HBn8E",
       "status": "unreviewed",
       "note": null
     }

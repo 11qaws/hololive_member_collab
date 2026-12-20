@@ -1,6 +1,6 @@
 {
   "target": "sakuramiko",
-  "count": 2493,
+  "count": 2495,
   "appearances": [
     {
       "video_id": "gxCeSioT-W8",
@@ -27422,6 +27422,28 @@
       "published_at": "20261217",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/1RjMc8jvE6s",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "3XBbZ3j5mNQ",
+      "title": "【大興奮!】『雨穴の変な世界展。』にみこちと潜入!!【ルイ姉、今日なにする?】#11",
+      "channel_handle": "takanelui",
+      "channel_name": "Lui ch. 鷹嶺ルイ - holoX -",
+      "published_at": "20261219",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/3XBbZ3j5mNQ",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "N2ceXGfhRto",
+      "title": "【 #ホロ年末CUP2026 】来年に力を備えろ🔥 予選後半戦・決勝戦【全体視点有/常闇トワ・輪堂千速 】",
+      "channel_handle": "tokoyamitowa",
+      "channel_name": "Towa Ch. 常闇トワ",
+      "published_at": "20261219",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/N2ceXGfhRto",
       "status": "unreviewed",
       "note": null
     }

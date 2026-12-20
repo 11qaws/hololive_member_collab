@@ -1,6 +1,6 @@
 {
   "target": "kosekibijou",
-  "count": 1598,
+  "count": 1599,
   "appearances": [
     {
       "video_id": "b0h8kilUBQk",
@@ -17577,6 +17577,17 @@
       "published_at": "20261218",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/z2Dwg2stYZE",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "t_G3zw2ld3E",
+      "title": "rock fears reaper…. #hololive #anime #animation #vtuber #envtuber",
+      "channel_handle": "moricalliope",
+      "channel_name": "Mori Calliope Ch. hololive",
+      "published_at": "20261219",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/t_G3zw2ld3E",
       "status": "unreviewed",
       "note": null
     }

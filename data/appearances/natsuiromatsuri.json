@@ -1,6 +1,6 @@
 {
   "target": "natsuiromatsuri",
-  "count": 1585,
+  "count": 1586,
   "appearances": [
     {
       "video_id": "h7XYjbvnoHc",
@@ -17434,6 +17434,17 @@
       "published_at": "20261218",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/_IzyUJA80kU",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "0DXCW3t1hPs",
+      "title": "【 めっちゃカメレオン 】絶対見つからないし、全員見つけちゃうぞっ!!!【角巻わため/ホロライブ4期生】",
+      "channel_handle": "tsunomakiwatame",
+      "channel_name": "Watame Ch. 角巻わため",
+      "published_at": "20261219",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/0DXCW3t1hPs",
       "status": "unreviewed",
       "note": null
     }

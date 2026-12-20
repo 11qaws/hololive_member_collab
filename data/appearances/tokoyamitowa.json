@@ -1,6 +1,6 @@
 {
   "target": "tokoyamitowa",
-  "count": 1740,
+  "count": 1746,
   "appearances": [
     {
       "video_id": "zRfugM7ZT4M",
@@ -19139,6 +19139,72 @@
       "published_at": "20261218",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/TYz0IaTT7y4",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "5F53lffDe7s",
+      "title": "【 #ホロ年末CUP2026 】★★★ 大会振り返り配信 ★★★【 猫又おかゆ/ホロライブ 】",
+      "channel_handle": "nekomataokayu",
+      "channel_name": "Okayu Ch. 猫又おかゆ",
+      "published_at": "20261219",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/5F53lffDe7s",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "YKnBPjfdo_Q",
+      "title": "【 #ホロ年末CUP2026】決勝みこ視点同時視聴するぜ~~~~~~!!!【ホロライブ/さくらみこ】",
+      "channel_handle": "sakuramiko",
+      "channel_name": "Miko Ch. さくらみこ",
+      "published_at": "20261219",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/YKnBPjfdo_Q",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "i3LAcSeVznY",
+      "title": "#ホロ年末CUP2026 幻の大会本番、ぺこら視点!ぺこ!【ホロライブ/兎田ぺこら】",
+      "channel_handle": "usadapekora",
+      "channel_name": "Pekora Ch. 兎田ぺこら",
+      "published_at": "20261219",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/i3LAcSeVznY",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "G7tnScJhR-U",
+      "title": "【 #ホロ年末CUP2026 part2】決勝視点!優勝するにぇえええええええ!動画アーカイブ!!!!!!!!【ホロライブ/さくらみこ】",
+      "channel_handle": "sakuramiko",
+      "channel_name": "Miko Ch. さくらみこ",
+      "published_at": "20261219",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/G7tnScJhR-U",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "NNzAsHs_rBk",
+      "title": "【 #ホロ年末CUP2026 】Bグループ本番!!きあい【水宮枢/ホロライブ】",
+      "channel_handle": "mizumiya_su",
+      "channel_name": "Su Ch. 水宮枢 - FLOW GLOW",
+      "published_at": "20261219",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/NNzAsHs_rBk",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "pKraX7XDtxw",
+      "title": "【#ホロ年末CUP2026】ヨッシーバイク本当にありがとう、乗り換えて良かったぜ相棒!!【ホロライブ/白上フブキ】",
+      "channel_handle": "shirakamifubuki",
+      "channel_name": "フブキCh。白上フブキ",
+      "published_at": "20261218",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/pKraX7XDtxw",
       "status": "unreviewed",
       "note": null
     }
