@@ -1,6 +1,6 @@
 {
   "target": "momosuzunene",
-  "count": 1302,
+  "count": 1303,
   "appearances": [
     {
       "video_id": "KP63-KJkjvg",
@@ -14321,6 +14321,17 @@
       "published_at": "20261218",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/z2Dwg2stYZE",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "7YMz-3W2HVs",
+      "title": "【えかきうた大合戦】絵心あるおれたちの戦い【#みっころねねち】",
+      "channel_handle": "sakuramiko",
+      "channel_name": "Miko Ch. さくらみこ",
+      "published_at": "20261220",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/7YMz-3W2HVs",
       "status": "unreviewed",
       "note": null
     }

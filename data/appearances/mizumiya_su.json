@@ -1,6 +1,6 @@
 {
   "target": "mizumiya_su",
-  "count": 1427,
+  "count": 1432,
   "appearances": [
     {
       "video_id": "cHJXLXU79Nc",
@@ -15696,6 +15696,61 @@
       "published_at": "20261219",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/9E0QAdJiYIo",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "npB-KPYA9sU",
+      "title": "【アークナイツ：エンドフィールド】すうまちゅで巫数バトル✨【ホロライブ/夏色まつり】",
+      "channel_handle": "natsuiromatsuri",
+      "channel_name": "Matsuri Channel 夏色まつり",
+      "published_at": "20261218",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/npB-KPYA9sU",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "v6qFO6xW9ro",
+      "title": "【 #めっちゃカメレオン 】負ける気がしねえ【儒烏風亭らでん #ReGLOSS 】",
+      "channel_handle": "juufuuteiraden",
+      "channel_name": "Raden Ch. 儒烏風亭らでん ‐ ReGLOSS",
+      "published_at": "20261220",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/v6qFO6xW9ro",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "a_lVEpYiKvE",
+      "title": "【 めっちゃカメレオン 】お絵描き頑張るのらぞおおお!!!【姫森ルーナ/ホロライブ】",
+      "channel_handle": "himemoriluna",
+      "channel_name": "Luna Ch. 姫森ルーナ",
+      "published_at": "20261220",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/a_lVEpYiKvE",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "DvYwfKaF7Xo",
+      "title": "【 1stライブ直前 】凸待ち!!!ライブに向けてコール練習など準備もしてこーーー!!!【博衣こより/ホロライブ】",
+      "channel_handle": "hakuikoyori",
+      "channel_name": "Koyori ch. 博衣こより - holoX -",
+      "published_at": "20261219",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/DvYwfKaF7Xo",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "nqbLIRJdFRc",
+      "title": "【アニメ】回答できたら入社確定!?激ムズ試験チャレンジ",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261220",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/nqbLIRJdFRc",
       "status": "unreviewed",
       "note": null
     }

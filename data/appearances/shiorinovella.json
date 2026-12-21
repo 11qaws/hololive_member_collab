@@ -1,6 +1,6 @@
 {
   "target": "shiorinovella",
-  "count": 1021,
+  "count": 1022,
   "appearances": [
     {
       "video_id": "b0h8kilUBQk",
@@ -11230,6 +11230,17 @@
       "published_at": "20261219",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/p1Bsb-_LfHc",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "oVE_94dh0EQ",
+      "title": "【Overcooked 2】IT'S TIME",
+      "channel_handle": "vestia_zeta",
+      "channel_name": "Vestia Zeta Ch. hololive",
+      "published_at": "20261220",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/oVE_94dh0EQ",
       "status": "unreviewed",
       "note": null
     }

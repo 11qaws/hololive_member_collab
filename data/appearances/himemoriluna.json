@@ -1,6 +1,6 @@
 {
   "target": "himemoriluna",
-  "count": 1091,
+  "count": 1094,
   "appearances": [
     {
       "video_id": "BADL5x3Ftzc",
@@ -12000,6 +12000,39 @@
       "published_at": "20261219",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/ZbFsm4HBn8E",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "v6qFO6xW9ro",
+      "title": "【 #めっちゃカメレオン 】負ける気がしねえ【儒烏風亭らでん #ReGLOSS 】",
+      "channel_handle": "juufuuteiraden",
+      "channel_name": "Raden Ch. 儒烏風亭らでん ‐ ReGLOSS",
+      "published_at": "20261220",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/v6qFO6xW9ro",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "enon7aZ0ubM",
+      "title": "【めっちゃカメレオン】全員みつける✋すう視点【水宮枢/ホロライブ】",
+      "channel_handle": "mizumiya_su",
+      "channel_name": "Su Ch. 水宮枢 - FLOW GLOW",
+      "published_at": "20261220",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/enon7aZ0ubM",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "0PIZCUG0y1Q",
+      "title": "【めっちゃカメレオン】初めてのめちゃカメ!上手く隠れられるかな?【​雪花ラミィ /ホロライブ】",
+      "channel_handle": "yukihanalamy",
+      "channel_name": "Lamy Ch. 雪花ラミィ",
+      "published_at": "20261220",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/0PIZCUG0y1Q",
       "status": "unreviewed",
       "note": null
     }

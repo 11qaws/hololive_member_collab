@@ -1,6 +1,6 @@
 {
   "target": "shiorinovella",
-  "count": 2133,
+  "count": 2135,
   "entries": [
     {
       "video_id": "oq62Hmf6VCU",
@@ -39,12 +39,48 @@
       "paired_self": null
     },
     {
+      "video_id": "lxmZgBibeCU",
+      "title": "It's Time for a Holiday FEAST!【Deep Dish Dungeon】",
+      "published_at": "20261221",
+      "url": "https://youtu.be/lxmZgBibeCU",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/lxmZgBibeCU/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
       "video_id": "qyIhthpG89Q",
       "title": "Asserting Dominance 101: Mounting Your Target",
       "published_at": "20261220",
       "url": "https://youtu.be/qyIhthpG89Q",
       "entry_type": "stream",
       "thumbnail": "https://img.youtube.com/vi/qyIhthpG89Q/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "oVE_94dh0EQ",
+      "title": "【Overcooked 2】IT'S TIME",
+      "published_at": "20261220",
+      "url": "https://youtu.be/oVE_94dh0EQ",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/oVE_94dh0EQ/mqdefault.jpg",
+      "partner_handle": "vestia_zeta",
+      "partner_name": "Vestia Zeta Ch. hololive",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "ESPmxSCmzSU",
+      "title": "Painting with the Clumsiest, Shakey Hands Ever 【Handcam】",
+      "published_at": "20261219",
+      "url": "https://youtu.be/ESPmxSCmzSU",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/ESPmxSCmzSU/mqdefault.jpg",
       "partner_handle": "",
       "partner_name": "",
       "sub_entries": [],
@@ -59,18 +95,6 @@
       "thumbnail": "https://img.youtube.com/vi/p1Bsb-_LfHc/mqdefault.jpg",
       "partner_handle": "hololiveenglish",
       "partner_name": "hololive English",
-      "sub_entries": [],
-      "paired_self": null
-    },
-    {
-      "video_id": "ESPmxSCmzSU",
-      "title": "Painting with the Clumsiest, Shakey Hands Ever 【Handcam】",
-      "published_at": "20261218",
-      "url": "https://youtu.be/ESPmxSCmzSU",
-      "entry_type": "stream",
-      "thumbnail": "https://img.youtube.com/vi/ESPmxSCmzSU/mqdefault.jpg",
-      "partner_handle": "",
-      "partner_name": "",
       "sub_entries": [],
       "paired_self": null
     },

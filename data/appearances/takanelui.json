@@ -1,6 +1,6 @@
 {
   "target": "takanelui",
-  "count": 1564,
+  "count": 1565,
   "appearances": [
     {
       "video_id": "zbaD2v5FtvQ",
@@ -17203,6 +17203,17 @@
       "published_at": "20261213",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/RZlBtsPF7gU",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "DvYwfKaF7Xo",
+      "title": "【 1stライブ直前 】凸待ち!!!ライブに向けてコール練習など準備もしてこーーー!!!【博衣こより/ホロライブ】",
+      "channel_handle": "hakuikoyori",
+      "channel_name": "Koyori ch. 博衣こより - holoX -",
+      "published_at": "20261219",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/DvYwfKaF7Xo",
       "status": "unreviewed",
       "note": null
     }

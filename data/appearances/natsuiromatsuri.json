@@ -1,6 +1,6 @@
 {
   "target": "natsuiromatsuri",
-  "count": 1586,
+  "count": 1591,
   "appearances": [
     {
       "video_id": "h7XYjbvnoHc",
@@ -17445,6 +17445,61 @@
       "published_at": "20261219",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/0DXCW3t1hPs",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "zbN3nEhUor8",
+      "title": "【アークナイツ：エンドフィールド】二人で行くぞー【水宮枢/ホロライブ】#PR",
+      "channel_handle": "mizumiya_su",
+      "channel_name": "Su Ch. 水宮枢 - FLOW GLOW",
+      "published_at": "20261220",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/zbN3nEhUor8",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "v6qFO6xW9ro",
+      "title": "【 #めっちゃカメレオン 】負ける気がしねえ【儒烏風亭らでん #ReGLOSS 】",
+      "channel_handle": "juufuuteiraden",
+      "channel_name": "Raden Ch. 儒烏風亭らでん ‐ ReGLOSS",
+      "published_at": "20261220",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/v6qFO6xW9ro",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "enon7aZ0ubM",
+      "title": "【めっちゃカメレオン】全員みつける✋すう視点【水宮枢/ホロライブ】",
+      "channel_handle": "mizumiya_su",
+      "channel_name": "Su Ch. 水宮枢 - FLOW GLOW",
+      "published_at": "20261220",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/enon7aZ0ubM",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "0PIZCUG0y1Q",
+      "title": "【めっちゃカメレオン】初めてのめちゃカメ!上手く隠れられるかな?【​雪花ラミィ /ホロライブ】",
+      "channel_handle": "yukihanalamy",
+      "channel_name": "Lamy Ch. 雪花ラミィ",
+      "published_at": "20261220",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/0PIZCUG0y1Q",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "a_lVEpYiKvE",
+      "title": "【 めっちゃカメレオン 】お絵描き頑張るのらぞおおお!!!【姫森ルーナ/ホロライブ】",
+      "channel_handle": "himemoriluna",
+      "channel_name": "Luna Ch. 姫森ルーナ",
+      "published_at": "20261220",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/a_lVEpYiKvE",
       "status": "unreviewed",
       "note": null
     }

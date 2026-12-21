@@ -1,6 +1,6 @@
 {
   "target": "nekomataokayu",
-  "count": 1848,
+  "count": 1849,
   "appearances": [
     {
       "video_id": "BADL5x3Ftzc",
@@ -20327,6 +20327,17 @@
       "published_at": "20261219",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/-1XYJpt6fFw",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "nqbLIRJdFRc",
+      "title": "【アニメ】回答できたら入社確定!?激ムズ試験チャレンジ",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261220",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/nqbLIRJdFRc",
       "status": "unreviewed",
       "note": null
     }

@@ -1,6 +1,6 @@
 {
   "target": "kaelakovalskia",
-  "count": 1182,
+  "count": 1183,
   "appearances": [
     {
       "video_id": "VJXXXW8aKX4",
@@ -13001,6 +13001,17 @@
       "published_at": "20261218",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/PeproX_7wyw",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "Kc-eovCUcsw",
+      "title": "【FINALS WEEK】it's not the head trauma i'm just dumb #grindstone",
+      "channel_handle": "kosekibijou",
+      "channel_name": "Koseki Bijou Ch. hololive",
+      "published_at": "20261220",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/Kc-eovCUcsw",
       "status": "unreviewed",
       "note": null
     }

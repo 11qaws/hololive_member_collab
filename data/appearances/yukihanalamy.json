@@ -1,6 +1,6 @@
 {
   "target": "yukihanalamy",
-  "count": 1436,
+  "count": 1439,
   "appearances": [
     {
       "video_id": "aVnsgjemlxz",
@@ -15795,6 +15795,39 @@
       "published_at": "20261219",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/ZbFsm4HBn8E",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "v6qFO6xW9ro",
+      "title": "【 #めっちゃカメレオン 】負ける気がしねえ【儒烏風亭らでん #ReGLOSS 】",
+      "channel_handle": "juufuuteiraden",
+      "channel_name": "Raden Ch. 儒烏風亭らでん ‐ ReGLOSS",
+      "published_at": "20261220",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/v6qFO6xW9ro",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "enon7aZ0ubM",
+      "title": "【めっちゃカメレオン】全員みつける✋すう視点【水宮枢/ホロライブ】",
+      "channel_handle": "mizumiya_su",
+      "channel_name": "Su Ch. 水宮枢 - FLOW GLOW",
+      "published_at": "20261220",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/enon7aZ0ubM",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "a_lVEpYiKvE",
+      "title": "【 めっちゃカメレオン 】お絵描き頑張るのらぞおおお!!!【姫森ルーナ/ホロライブ】",
+      "channel_handle": "himemoriluna",
+      "channel_name": "Luna Ch. 姫森ルーナ",
+      "published_at": "20261220",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/a_lVEpYiKvE",
       "status": "unreviewed",
       "note": null
     }

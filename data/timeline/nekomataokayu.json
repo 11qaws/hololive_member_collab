@@ -1,6 +1,6 @@
 {
   "target": "nekomataokayu",
-  "count": 4225,
+  "count": 4226,
   "entries": [
     {
       "video_id": "oq62Hmf6VCU",
@@ -23,6 +23,18 @@
       "thumbnail": "https://img.youtube.com/vi/4k8sz2kr1ok/mqdefault.jpg",
       "partner_handle": "ichijouririka",
       "partner_name": "Ririka Ch. 一条莉々華 ‐ ReGLOSS",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "nqbLIRJdFRc",
+      "title": "【アニメ】回答できたら入社確定!?激ムズ試験チャレンジ",
+      "published_at": "20261220",
+      "url": "https://youtu.be/nqbLIRJdFRc",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/nqbLIRJdFRc/mqdefault.jpg",
+      "partner_handle": "hololive",
+      "partner_name": "hololive ホロライブ - VTuber Group",
       "sub_entries": [],
       "paired_self": null
     },

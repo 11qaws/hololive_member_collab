@@ -1,6 +1,6 @@
 {
   "target": "omarupolka",
-  "count": 2040,
+  "count": 2041,
   "appearances": [
     {
       "video_id": "aVnsgjemlxz",
@@ -22439,6 +22439,17 @@
       "published_at": "20261218",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/_IzyUJA80kU",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "DvYwfKaF7Xo",
+      "title": "【 1stライブ直前 】凸待ち!!!ライブに向けてコール練習など準備もしてこーーー!!!【博衣こより/ホロライブ】",
+      "channel_handle": "hakuikoyori",
+      "channel_name": "Koyori ch. 博衣こより - holoX -",
+      "published_at": "20261219",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/DvYwfKaF7Xo",
       "status": "unreviewed",
       "note": null
     }

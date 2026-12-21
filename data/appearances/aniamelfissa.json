@@ -1,6 +1,6 @@
 {
   "target": "aniamelfissa",
-  "count": 1575,
+  "count": 1576,
   "appearances": [
     {
       "video_id": "BADL5x3Ftzc",
@@ -17324,6 +17324,17 @@
       "published_at": "20261218",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/z2Dwg2stYZE",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "0-EuDg9Fkhm",
+      "title": "Dumb Ways to Build w/ Anya & Kobo",
+      "channel_handle": "kaelakovalskia",
+      "channel_name": "Kaela Kovalskia Ch. hololive",
+      "published_at": "20261223",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/0-EuDg9Fkhm",
       "status": "unreviewed",
       "note": null
     }

@@ -1,6 +1,6 @@
 {
   "target": "juufuuteiraden",
-  "count": 985,
+  "count": 989,
   "appearances": [
     {
       "video_id": "azxyUy7t_gw",
@@ -10834,6 +10834,50 @@
       "published_at": "20261219",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/ZbFsm4HBn8E",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "enon7aZ0ubM",
+      "title": "【めっちゃカメレオン】全員みつける✋すう視点【水宮枢/ホロライブ】",
+      "channel_handle": "mizumiya_su",
+      "channel_name": "Su Ch. 水宮枢 - FLOW GLOW",
+      "published_at": "20261220",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/enon7aZ0ubM",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "a_lVEpYiKvE",
+      "title": "【 めっちゃカメレオン 】お絵描き頑張るのらぞおおお!!!【姫森ルーナ/ホロライブ】",
+      "channel_handle": "himemoriluna",
+      "channel_name": "Luna Ch. 姫森ルーナ",
+      "published_at": "20261220",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/a_lVEpYiKvE",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "2QFmw1rT_B8",
+      "title": "おれは一般成人女性だ… @JuufuuteiRaden",
+      "channel_handle": "koganei_niko",
+      "channel_name": "Niko Ch. 虎金妃笑虎 - FLOW GLOW",
+      "published_at": "20261220",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/2QFmw1rT_B8",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "nqbLIRJdFRc",
+      "title": "【アニメ】回答できたら入社確定!?激ムズ試験チャレンジ",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261220",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/nqbLIRJdFRc",
       "status": "unreviewed",
       "note": null
     }
