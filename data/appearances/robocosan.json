@@ -1,6 +1,6 @@
 {
   "target": "robocosan",
-  "count": 1394,
+  "count": 1397,
   "appearances": [
     {
       "video_id": "HFxJG_uIOd8",
@@ -15333,6 +15333,39 @@
       "published_at": "20261220",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/oSiIeniwOrI",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "ihAvdUregaJ",
+      "title": "Collab at Roboco's",
+      "channel_handle": "mizumiya_su",
+      "channel_name": "Su Ch. 水宮枢 - FLOW GLOW",
+      "published_at": "20261224",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/ihAvdUregaJ",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "rFjiBE-W0OY",
+      "title": "#ホロ0期生ライブ2026 まであと3️⃣日🎄✨クリスマス絶対みてにぇ〜❕",
+      "channel_handle": "sakuramiko",
+      "channel_name": "Miko Ch. さくらみこ",
+      "published_at": "20261222",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/rFjiBE-W0OY",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "olbegEgH6zQ",
+      "title": "#ホロ0期生ライブ2026 𝐌𝐞𝐫𝐫𝐲 𝐆𝐨 𝐇𝐨𝐦𝐞開催まであと4日🎄✨",
+      "channel_handle": "hoshimachisuisei",
+      "channel_name": "Suisei Channel",
+      "published_at": "20261221",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/olbegEgH6zQ",
       "status": "unreviewed",
       "note": null
     }

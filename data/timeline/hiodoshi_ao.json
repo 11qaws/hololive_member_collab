@@ -1,6 +1,6 @@
 {
   "target": "hiodoshi_ao",
-  "count": 1161,
+  "count": 1160,
   "entries": [
     {
       "video_id": "_pv18gHgjQI",
@@ -1995,24 +1995,24 @@
       "paired_self": null
     },
     {
-      "video_id": "U3i34RJf_fo",
-      "title": "ダンスがよく見えるver　#一旦ステイTONIGHT #いつでもどこでも一旦ステイ #踊ってみた【火威青】#hololiveDEV_IS #ReGLOSS #shorts",
-      "published_at": "20250125",
-      "url": "https://youtu.be/U3i34RJf_fo",
-      "entry_type": "stream",
-      "thumbnail": "https://img.youtube.com/vi/U3i34RJf_fo/mqdefault.jpg",
-      "partner_handle": "",
-      "partner_name": "",
-      "sub_entries": [],
-      "paired_self": null
-    },
-    {
       "video_id": "yLBxnDlvpAs",
       "title": "#一旦ステイTONIGHT #いつでもどこでも一旦ステイ #踊ってみた【火威青】#hololiveDEV_IS #ReGLOSS #shorts",
       "published_at": "20250125",
       "url": "https://youtu.be/yLBxnDlvpAs",
       "entry_type": "stream",
       "thumbnail": "https://img.youtube.com/vi/yLBxnDlvpAs/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "U3i34RJf_fo",
+      "title": "ダンスがよく見えるver　#一旦ステイTONIGHT #いつでもどこでも一旦ステイ #踊ってみた【火威青】#hololiveDEV_IS #ReGLOSS #shorts",
+      "published_at": "20250125",
+      "url": "https://youtu.be/U3i34RJf_fo",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/U3i34RJf_fo/mqdefault.jpg",
       "partner_handle": "",
       "partner_name": "",
       "sub_entries": [],
@@ -13919,18 +13919,6 @@
       "thumbnail": "https://img.youtube.com/vi/WCV59aJY9qg/mqdefault.jpg",
       "partner_handle": "hololivedev_is",
       "partner_name": "hololive DEV_IS ReGLOSS",
-      "sub_entries": [],
-      "paired_self": null
-    },
-    {
-      "video_id": "w7VwVsqpo24",
-      "title": "【#青くんチョコもらってください】チョコ受け渡し会場【火威青 】#hololiveDEV_IS #ReGLOSS",
-      "published_at": "",
-      "url": "https://youtu.be/w7VwVsqpo24",
-      "entry_type": "stream",
-      "thumbnail": "https://img.youtube.com/vi/w7VwVsqpo24/mqdefault.jpg",
-      "partner_handle": "",
-      "partner_name": "",
       "sub_entries": [],
       "paired_self": null
     }

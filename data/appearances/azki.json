@@ -1,6 +1,6 @@
 {
   "target": "azki",
-  "count": 1180,
+  "count": 1181,
   "appearances": [
     {
       "video_id": "BADL5x3Ftzc",
@@ -12979,6 +12979,17 @@
       "published_at": "20261221",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/olbegEgH6zQ",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "rFjiBE-W0OY",
+      "title": "#ホロ0期生ライブ2026 まであと3️⃣日🎄✨クリスマス絶対みてにぇ〜❕",
+      "channel_handle": "sakuramiko",
+      "channel_name": "Miko Ch. さくらみこ",
+      "published_at": "20261222",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/rFjiBE-W0OY",
       "status": "unreviewed",
       "note": null
     }

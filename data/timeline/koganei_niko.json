@@ -1,6 +1,6 @@
 {
   "target": "koganei_niko",
-  "count": 1868,
+  "count": 1866,
   "entries": [
     {
       "video_id": "S0sVsWiJTcs",
@@ -35,6 +35,18 @@
       "thumbnail": "https://img.youtube.com/vi/1izBd_B1_Ld/mqdefault.jpg",
       "partner_handle": "hololive",
       "partner_name": "hololive ホロライブ - VTuber Group",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "c9QLPNUfsyI",
+      "title": "【 #ホロクリスマス歌枠リレー 】今年も歌うぞ〜🎄【水宮枢/ホロライブ】",
+      "published_at": "20261221",
+      "url": "https://youtu.be/c9QLPNUfsyI",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/c9QLPNUfsyI/mqdefault.jpg",
+      "partner_handle": "mizumiya_su",
+      "partner_name": "Su Ch. 水宮枢 - FLOW GLOW",
       "sub_entries": [],
       "paired_self": null
     },
@@ -22379,42 +22391,6 @@
       "thumbnail": "https://img.youtube.com/vi/usIGdR_Re_I/mqdefault.jpg",
       "partner_handle": "dev_is_flowglow",
       "partner_name": "hololive DEV_IS FLOW GLOW",
-      "sub_entries": [],
-      "paired_self": null
-    },
-    {
-      "video_id": "pylOG0ntH_s",
-      "title": "【歌枠】今宵も虎の遠吠え聞かせてやるゼ！【虎金妃笑虎】",
-      "published_at": "",
-      "url": "https://youtu.be/pylOG0ntH_s",
-      "entry_type": "stream",
-      "thumbnail": "https://img.youtube.com/vi/pylOG0ntH_s/mqdefault.jpg",
-      "partner_handle": "",
-      "partner_name": "",
-      "sub_entries": [],
-      "paired_self": null
-    },
-    {
-      "video_id": "TK6OchILmqw",
-      "title": "ひ　み　つ　💛",
-      "published_at": "",
-      "url": "https://youtu.be/TK6OchILmqw",
-      "entry_type": "stream",
-      "thumbnail": "https://img.youtube.com/vi/TK6OchILmqw/mqdefault.jpg",
-      "partner_handle": "",
-      "partner_name": "",
-      "sub_entries": [],
-      "paired_self": null
-    },
-    {
-      "video_id": "v9ea3cDKhX4",
-      "title": "【ホロのスイカ】スイカのゲームで気持ちよくなるッ！【虎金妃笑虎】",
-      "published_at": "",
-      "url": "https://youtu.be/v9ea3cDKhX4",
-      "entry_type": "stream",
-      "thumbnail": "https://img.youtube.com/vi/v9ea3cDKhX4/mqdefault.jpg",
-      "partner_handle": "",
-      "partner_name": "",
       "sub_entries": [],
       "paired_self": null
     }

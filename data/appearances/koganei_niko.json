@@ -1,6 +1,6 @@
 {
   "target": "koganei_niko",
-  "count": 953,
+  "count": 954,
   "appearances": [
     {
       "video_id": "BADL5x3Ftzc",
@@ -10482,6 +10482,17 @@
       "published_at": "20261219",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/DvYwfKaF7Xo",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "c9QLPNUfsyI",
+      "title": "【 #ホロクリスマス歌枠リレー 】今年も歌うぞ〜🎄【水宮枢/ホロライブ】",
+      "channel_handle": "mizumiya_su",
+      "channel_name": "Su Ch. 水宮枢 - FLOW GLOW",
+      "published_at": "20261221",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/c9QLPNUfsyI",
       "status": "unreviewed",
       "note": null
     }

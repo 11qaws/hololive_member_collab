@@ -1,6 +1,6 @@
 {
   "target": "kobokanaeru",
-  "count": 873,
+  "count": 874,
   "appearances": [
     {
       "video_id": "B8vLpzLFK-Q",
@@ -9602,6 +9602,17 @@
       "published_at": "20261223",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/0-EuDg9Fkhm",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "lxmZgBibeCU",
+      "title": "It's Time for a Holiday FEAST!【Deep Dish Dungeon】",
+      "channel_handle": "shiorinovella",
+      "channel_name": "Shiori Novella Ch. hololive",
+      "published_at": "20261221",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/lxmZgBibeCU",
       "status": "unreviewed",
       "note": null
     }

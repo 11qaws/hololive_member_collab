@@ -1,6 +1,6 @@
 {
   "target": "momosuzunene",
-  "count": 2830,
+  "count": 2826,
   "entries": [
     {
       "video_id": "nHXh0p-xEQd",
@@ -23,6 +23,18 @@
       "thumbnail": "https://img.youtube.com/vi/4k8sz2kr1ok/mqdefault.jpg",
       "partner_handle": "ichijouririka",
       "partner_name": "Ririka Ch. 一条莉々華 ‐ ReGLOSS",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "0lqoozT6tR8",
+      "title": "【マジック】今から一瞬で見えなくなります!【失敗】#hololive #ホロライブ #magic #illusion",
+      "published_at": "20261221",
+      "url": "https://youtu.be/0lqoozT6tR8",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/0lqoozT6tR8/mqdefault.jpg",
+      "partner_handle": "hololive",
+      "partner_name": "hololive ホロライブ - VTuber Group",
       "sub_entries": [],
       "paired_self": null
     },
@@ -2223,24 +2235,24 @@
       "paired_self": null
     },
     {
-      "video_id": "b06HeLYeSjg",
-      "title": "Orange Sparkle",
-      "published_at": "20260707",
-      "url": "https://youtu.be/b06HeLYeSjg",
-      "entry_type": "stream",
-      "thumbnail": "https://img.youtube.com/vi/b06HeLYeSjg/mqdefault.jpg",
-      "partner_handle": "",
-      "partner_name": "",
-      "sub_entries": [],
-      "paired_self": null
-    },
-    {
       "video_id": "BuYwlbg8Tmo",
       "title": "LOVE受信、ヒクツ発信",
       "published_at": "20260707",
       "url": "https://youtu.be/BuYwlbg8Tmo",
       "entry_type": "stream",
       "thumbnail": "https://img.youtube.com/vi/BuYwlbg8Tmo/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "b06HeLYeSjg",
+      "title": "Orange Sparkle",
+      "published_at": "20260707",
+      "url": "https://youtu.be/b06HeLYeSjg",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/b06HeLYeSjg/mqdefault.jpg",
       "partner_handle": "",
       "partner_name": "",
       "sub_entries": [],
@@ -8067,24 +8079,24 @@
       "paired_self": null
     },
     {
-      "video_id": "hjRLAKyT-rA",
-      "title": "【 BLEACH Rebirth of Souls 】ブリーチ夢女子による冒険 #5 【 桃鈴ねね / hololive 】",
-      "published_at": "20250528",
-      "url": "https://youtu.be/hjRLAKyT-rA",
-      "entry_type": "stream",
-      "thumbnail": "https://img.youtube.com/vi/hjRLAKyT-rA/mqdefault.jpg",
-      "partner_handle": "",
-      "partner_name": "",
-      "sub_entries": [],
-      "paired_self": null
-    },
-    {
       "video_id": "XF6TgnON3Rs",
       "title": "【 BLEACH Rebirth of Souls 】ブリーチ夢女子による冒険 #5【 桃鈴ねね / hololive 】",
       "published_at": "20250528",
       "url": "https://youtu.be/XF6TgnON3Rs",
       "entry_type": "stream",
       "thumbnail": "https://img.youtube.com/vi/XF6TgnON3Rs/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "hjRLAKyT-rA",
+      "title": "【 BLEACH Rebirth of Souls 】ブリーチ夢女子による冒険 #5 【 桃鈴ねね / hololive 】",
+      "published_at": "20250528",
+      "url": "https://youtu.be/hjRLAKyT-rA",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/hjRLAKyT-rA/mqdefault.jpg",
       "partner_handle": "",
       "partner_name": "",
       "sub_entries": [],
@@ -17331,24 +17343,24 @@
       "paired_self": null
     },
     {
-      "video_id": "2H6wWQ91xf8",
-      "title": "モモノネ",
-      "published_at": "20230610",
-      "url": "https://youtu.be/2H6wWQ91xf8",
-      "entry_type": "stream",
-      "thumbnail": "https://img.youtube.com/vi/2H6wWQ91xf8/mqdefault.jpg",
-      "partner_handle": "",
-      "partner_name": "",
-      "sub_entries": [],
-      "paired_self": null
-    },
-    {
       "video_id": "q6ZKeOa6YY4",
       "title": "Lunch with me",
       "published_at": "20230610",
       "url": "https://youtu.be/q6ZKeOa6YY4",
       "entry_type": "stream",
       "thumbnail": "https://img.youtube.com/vi/q6ZKeOa6YY4/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "2H6wWQ91xf8",
+      "title": "モモノネ",
+      "published_at": "20230610",
+      "url": "https://youtu.be/2H6wWQ91xf8",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/2H6wWQ91xf8/mqdefault.jpg",
       "partner_handle": "",
       "partner_name": "",
       "sub_entries": [],
@@ -33899,66 +33911,6 @@
       "thumbnail": "https://img.youtube.com/vi/F76OBO9W7ZY/mqdefault.jpg",
       "partner_handle": "hololive",
       "partner_name": "hololive ホロライブ - VTuber Group",
-      "sub_entries": [],
-      "paired_self": null
-    },
-    {
-      "video_id": "-aihsO26QBI",
-      "title": "AIに言葉を教えたい桃鈴ねね #shorts",
-      "published_at": "",
-      "url": "https://youtu.be/-aihsO26QBI",
-      "entry_type": "stream",
-      "thumbnail": "https://img.youtube.com/vi/-aihsO26QBI/mqdefault.jpg",
-      "partner_handle": "",
-      "partner_name": "",
-      "sub_entries": [],
-      "paired_self": null
-    },
-    {
-      "video_id": "gReFh-GWGfA",
-      "title": "【羨ま゛し゛い゛】故の嫉妬【桃鈴ねね/ホロライブ】 #vtuber #shorts",
-      "published_at": "",
-      "url": "https://youtu.be/gReFh-GWGfA",
-      "entry_type": "stream",
-      "thumbnail": "https://img.youtube.com/vi/gReFh-GWGfA/mqdefault.jpg",
-      "partner_handle": "",
-      "partner_name": "",
-      "sub_entries": [],
-      "paired_self": null
-    },
-    {
-      "video_id": "jT3CGTTWv7I",
-      "title": "🌸3月のメンバーシップ限定壁紙配布🌸 おそくなってごめええええん！ 今回は「あたらなる旅立ち～」　みたいなテーマにしてみたよおお！ エモ感ある壁紙です！！！！！！！！ メンバーシッ",
-      "published_at": "",
-      "url": "https://youtu.be/jT3CGTTWv7I",
-      "entry_type": "stream",
-      "thumbnail": "https://img.youtube.com/vi/jT3CGTTWv7I/mqdefault.jpg",
-      "partner_handle": "",
-      "partner_name": "",
-      "sub_entries": [],
-      "paired_self": null
-    },
-    {
-      "video_id": "JVG9XQJNja4",
-      "title": "おはよぉぉぉおおおお【 桃鈴ねね / hololive 】",
-      "published_at": "",
-      "url": "https://youtu.be/JVG9XQJNja4",
-      "entry_type": "stream",
-      "thumbnail": "https://img.youtube.com/vi/JVG9XQJNja4/mqdefault.jpg",
-      "partner_handle": "",
-      "partner_name": "",
-      "sub_entries": [],
-      "paired_self": null
-    },
-    {
-      "video_id": "NtHKELQoO9I",
-      "title": "みぎかたに～～むらさきちょうちょ～～#shorts 【桃鈴ねね/ホロライブ】",
-      "published_at": "",
-      "url": "https://youtu.be/NtHKELQoO9I",
-      "entry_type": "stream",
-      "thumbnail": "https://img.youtube.com/vi/NtHKELQoO9I/mqdefault.jpg",
-      "partner_handle": "",
-      "partner_name": "",
       "sub_entries": [],
       "paired_self": null
     }

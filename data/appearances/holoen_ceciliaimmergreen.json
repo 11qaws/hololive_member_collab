@@ -1,6 +1,6 @@
 {
   "target": "holoen_ceciliaimmergreen",
-  "count": 845,
+  "count": 846,
   "appearances": [
     {
       "video_id": "47DiEPu8w3w",
@@ -9294,6 +9294,17 @@
       "published_at": "20261217",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/uAWQa8jaNUA",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "kPURj8-QlUu",
+      "title": "Heavy Rain Finale w/ Cece",
+      "channel_handle": "holoen_gigimurin",
+      "channel_name": "Gigi Murin Ch. hololive",
+      "published_at": "20261225",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/kPURj8-QlUu",
       "status": "unreviewed",
       "note": null
     }

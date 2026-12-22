@@ -1,6 +1,6 @@
 {
   "target": "nekomataokayu",
-  "count": 1849,
+  "count": 1850,
   "appearances": [
     {
       "video_id": "BADL5x3Ftzc",
@@ -20338,6 +20338,17 @@
       "published_at": "20261220",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/nqbLIRJdFRc",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "t1JF2e8BK4Y",
+      "title": "【】猫又塾REPO【ホロライブ/大空スバル】",
+      "channel_handle": "oozora_subaru",
+      "channel_name": "Subaru Ch. 大空スバル",
+      "published_at": "20261221",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/t1JF2e8BK4Y",
       "status": "unreviewed",
       "note": null
     }

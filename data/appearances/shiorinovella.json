@@ -1,6 +1,6 @@
 {
   "target": "shiorinovella",
-  "count": 1022,
+  "count": 1023,
   "appearances": [
     {
       "video_id": "b0h8kilUBQk",
@@ -11241,6 +11241,17 @@
       "published_at": "20261220",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/oVE_94dh0EQ",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "2keN4heWlbg",
+      "title": "【Deep Dish Dungeon】Doing exploration with @OuroKronii and @ShioriNovella",
+      "channel_handle": "kobokanaeru",
+      "channel_name": "Kobo Kanaeru Ch. hololive",
+      "published_at": "20261221",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/2keN4heWlbg",
       "status": "unreviewed",
       "note": null
     }

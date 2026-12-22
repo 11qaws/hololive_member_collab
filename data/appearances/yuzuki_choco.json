@@ -1,6 +1,6 @@
 {
   "target": "yuzuki_choco",
-  "count": 1095,
+  "count": 1096,
   "appearances": [
     {
       "video_id": "QpYSkEMJeTM",
@@ -12044,6 +12044,17 @@
       "published_at": "20261218",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/sqgdvnrmVTc",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "VKx-NjpJdyU",
+      "title": "【#アキちょこナイパレ|第66回】 今年もありがとう!2026年最後のナイパレ✨~深夜のひとくちラジオ~",
+      "channel_handle": "akirose",
+      "channel_name": "アキロゼCh。Vtuber/ホロライブ所属",
+      "published_at": "20261221",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/VKx-NjpJdyU",
       "status": "unreviewed",
       "note": null
     }

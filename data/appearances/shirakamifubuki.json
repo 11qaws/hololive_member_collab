@@ -1,6 +1,6 @@
 {
   "target": "shirakamifubuki",
-  "count": 3628,
+  "count": 3629,
   "appearances": [
     {
       "video_id": "wICLEm3Og28",
@@ -39907,6 +39907,17 @@
       "published_at": "20261219",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/N2ceXGfhRto",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "mj2nMTwKr-c",
+      "title": "【 #夢煌めけこより 】Hakui Koyori 1st Live “Dream Spark\" 同時視聴(気相席)【白上フブキ/鷹嶺ルイ/ホロライブ】",
+      "channel_handle": "takanelui",
+      "channel_name": "Lui ch. 鷹嶺ルイ - holoX -",
+      "published_at": "20261221",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/mj2nMTwKr-c",
       "status": "unreviewed",
       "note": null
     }
