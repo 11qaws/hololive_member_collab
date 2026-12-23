@@ -1,6 +1,6 @@
 {
   "target": "rindo_chihaya",
-  "count": 1554,
+  "count": 1555,
   "appearances": [
     {
       "video_id": "Mj0dkQj0AHU",
@@ -17093,6 +17093,17 @@
       "published_at": "20261219",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/NNzAsHs_rBk",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "EpY5oMjRm4t",
+      "title": "Collab w/ Chihaya",
+      "channel_handle": "isakiriona",
+      "channel_name": "Riona Ch. 響咲リオナ - FLOW GLOW",
+      "published_at": "20261225",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/EpY5oMjRm4t",
       "status": "unreviewed",
       "note": null
     }

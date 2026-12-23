@@ -1,6 +1,6 @@
 {
   "target": "hakuikoyori",
-  "count": 1505,
+  "count": 1506,
   "appearances": [
     {
       "video_id": "NBOtojTB5bI",
@@ -16554,6 +16554,17 @@
       "published_at": "20261218",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/S58YyHZ9Cxc",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "Fq2A9ND6s5E",
+      "title": "寝てる時に邪魔するな!!! #hololive #ホロライブ",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261222",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/Fq2A9ND6s5E",
       "status": "unreviewed",
       "note": null
     }

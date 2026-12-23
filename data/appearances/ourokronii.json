@@ -1,6 +1,6 @@
 {
   "target": "ourokronii",
-  "count": 1106,
+  "count": 1108,
   "appearances": [
     {
       "video_id": "u5ice9Ud8Rk",
@@ -12165,6 +12165,28 @@
       "published_at": "20261221",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/lxmZgBibeCU",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "c3sPghyC0l4",
+      "title": "【Put Your Toys Away Together!】20.000 toys wont matter if i have Ouro Kronii【Timesmith】",
+      "channel_handle": "kaelakovalskia",
+      "channel_name": "Kaela Kovalskia Ch. hololive",
+      "published_at": "20261222",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/c3sPghyC0l4",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "Q7_RnzfQEXQ",
+      "title": "【CHRISTMAS EVENT】hohoho come sit on my lap and tell me all your christmas wishes! 🎅",
+      "channel_handle": "holoen_ceciliaimmergreen",
+      "channel_name": "Cecilia Immergreen Ch. hololive",
+      "published_at": "20261222",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/Q7_RnzfQEXQ",
       "status": "unreviewed",
       "note": null
     }

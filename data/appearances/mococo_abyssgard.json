@@ -1,6 +1,6 @@
 {
   "target": "mococo_abyssgard",
-  "count": 1274,
+  "count": 1276,
   "appearances": [
     {
       "video_id": "TB1o1nprSGI",
@@ -14013,6 +14013,28 @@
       "published_at": "20261218",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/z2Dwg2stYZE",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "FJF-TeDR9Po",
+      "title": "HAVE A VERY HAPPY HOLO HOLIDAY🎄🎁🎅 #christmas #happyholidays #hololive",
+      "channel_handle": "hololiveenglish",
+      "channel_name": "hololive English",
+      "published_at": "20261223",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/FJF-TeDR9Po",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "Q7_RnzfQEXQ",
+      "title": "【CHRISTMAS EVENT】hohoho come sit on my lap and tell me all your christmas wishes! 🎅",
+      "channel_handle": "holoen_ceciliaimmergreen",
+      "channel_name": "Cecilia Immergreen Ch. hololive",
+      "published_at": "20261222",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/Q7_RnzfQEXQ",
       "status": "unreviewed",
       "note": null
     }

@@ -1,6 +1,6 @@
 {
   "target": "kobokanaeru",
-  "count": 874,
+  "count": 875,
   "appearances": [
     {
       "video_id": "B8vLpzLFK-Q",
@@ -9613,6 +9613,17 @@
       "published_at": "20261221",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/lxmZgBibeCU",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "rq2io-eoqX4",
+      "title": "【Dumb Ways to Build】oh no",
+      "channel_handle": "kaelakovalskia",
+      "channel_name": "Kaela Kovalskia Ch. hololive",
+      "published_at": "20261222",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/rq2io-eoqX4",
       "status": "unreviewed",
       "note": null
     }

@@ -1,6 +1,6 @@
 {
   "target": "holoen_erbloodflame",
-  "count": 626,
+  "count": 627,
   "appearances": [
     {
       "video_id": "TYkOI8OwCPY",
@@ -6885,6 +6885,17 @@
       "published_at": "20261210",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/1zLT508uo_I",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "Q7_RnzfQEXQ",
+      "title": "【CHRISTMAS EVENT】hohoho come sit on my lap and tell me all your christmas wishes! 🎅",
+      "channel_handle": "holoen_ceciliaimmergreen",
+      "channel_name": "Cecilia Immergreen Ch. hololive",
+      "published_at": "20261222",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/Q7_RnzfQEXQ",
       "status": "unreviewed",
       "note": null
     }

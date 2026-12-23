@@ -1,6 +1,6 @@
 {
   "target": "koganei_niko",
-  "count": 954,
+  "count": 956,
   "appearances": [
     {
       "video_id": "BADL5x3Ftzc",
@@ -10493,6 +10493,28 @@
       "published_at": "20261221",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/c9QLPNUfsyI",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "671VznP581g",
+      "title": "【 #ホロクリスマス歌枠リレー 】わためりーくりすます!今年も歌うよ🎤🐑【角巻わため/ホロライブ4期生】",
+      "channel_handle": "tsunomakiwatame",
+      "channel_name": "Watame Ch. 角巻わため",
+      "published_at": "20261223",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/671VznP581g",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "RSJ8h-RVnNw",
+      "title": "【 #ホロクリスマス歌枠リレー 】【鷹嶺ルイ/ホロライブ】",
+      "channel_handle": "takanelui",
+      "channel_name": "Lui ch. 鷹嶺ルイ - holoX -",
+      "published_at": "20261223",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/RSJ8h-RVnNw",
       "status": "unreviewed",
       "note": null
     }

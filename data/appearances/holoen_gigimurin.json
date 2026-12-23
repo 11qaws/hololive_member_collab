@@ -1,6 +1,6 @@
 {
   "target": "holoen_gigimurin",
-  "count": 980,
+  "count": 982,
   "appearances": [
     {
       "video_id": "b0h8kilUBQk",
@@ -10779,6 +10779,28 @@
       "published_at": "20261219",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/p1Bsb-_LfHc",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "Q7_RnzfQEXQ",
+      "title": "【CHRISTMAS EVENT】hohoho come sit on my lap and tell me all your christmas wishes! 🎅",
+      "channel_handle": "holoen_ceciliaimmergreen",
+      "channel_name": "Cecilia Immergreen Ch. hololive",
+      "published_at": "20261222",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/Q7_RnzfQEXQ",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "V7sg0StHFEg",
+      "title": "Mori asks Gigi “the gacha question\"…. #hololive #envtuber #vtuberclips #holoen #gigimurin",
+      "channel_handle": "moricalliope",
+      "channel_name": "Mori Calliope Ch. hololive",
+      "published_at": "20261222",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/V7sg0StHFEg",
       "status": "unreviewed",
       "note": null
     }

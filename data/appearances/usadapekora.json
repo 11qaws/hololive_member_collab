@@ -1,6 +1,6 @@
 {
   "target": "usadapekora",
-  "count": 1741,
+  "count": 1743,
   "appearances": [
     {
       "video_id": "BADL5x3Ftzc",
@@ -19150,6 +19150,28 @@
       "published_at": "20261217",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/ma3fPIQ_UTY",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "v0A8XVDbJDk",
+      "title": "【 #ホロ7DTD 】最後の襲撃!初めての7 Days to Die!#7【#綺々羅々ヴィヴィ #hololive  #FLOWGLOW】",
+      "channel_handle": "kikirara_vivi",
+      "channel_name": "Vivi Ch. 綺々羅々ヴィヴィ - FLOW GLOW",
+      "published_at": "20261223",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/v0A8XVDbJDk",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "N6iGl9f8GM8",
+      "title": "【 #ホロ7DTD/DAY7  】みんなでゾンビに立ち向かえ!!🧟🔥【 猫又おかゆ視点/ホロライブ 】",
+      "channel_handle": "nekomataokayu",
+      "channel_name": "Okayu Ch. 猫又おかゆ",
+      "published_at": "20261222",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/N6iGl9f8GM8",
       "status": "unreviewed",
       "note": null
     }

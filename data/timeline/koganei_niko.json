@@ -1,6 +1,6 @@
 {
   "target": "koganei_niko",
-  "count": 1866,
+  "count": 1869,
   "entries": [
     {
       "video_id": "S0sVsWiJTcs",
@@ -35,6 +35,42 @@
       "thumbnail": "https://img.youtube.com/vi/1izBd_B1_Ld/mqdefault.jpg",
       "partner_handle": "hololive",
       "partner_name": "hololive ホロライブ - VTuber Group",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "671VznP581g",
+      "title": "【 #ホロクリスマス歌枠リレー 】わためりーくりすます!今年も歌うよ🎤🐑【角巻わため/ホロライブ4期生】",
+      "published_at": "20261223",
+      "url": "https://youtu.be/671VznP581g",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/671VznP581g/mqdefault.jpg",
+      "partner_handle": "tsunomakiwatame",
+      "partner_name": "Watame Ch. 角巻わため",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "RSJ8h-RVnNw",
+      "title": "【 #ホロクリスマス歌枠リレー 】【鷹嶺ルイ/ホロライブ】",
+      "published_at": "20261223",
+      "url": "https://youtu.be/RSJ8h-RVnNw",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/RSJ8h-RVnNw/mqdefault.jpg",
+      "partner_handle": "takanelui",
+      "partner_name": "Lui ch. 鷹嶺ルイ - holoX -",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "wi3NqgeoJps",
+      "title": "【 #ホロクリスマス歌枠リレー  】聖夜!ソリヤ!トラヤ!【虎金妃笑虎】",
+      "published_at": "20261222",
+      "url": "https://youtu.be/wi3NqgeoJps",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/wi3NqgeoJps/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
       "sub_entries": [],
       "paired_self": null
     },

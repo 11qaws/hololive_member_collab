@@ -1,6 +1,6 @@
 {
   "target": "shiorinovella",
-  "count": 1023,
+  "count": 1025,
   "appearances": [
     {
       "video_id": "b0h8kilUBQk",
@@ -11252,6 +11252,28 @@
       "published_at": "20261221",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/2keN4heWlbg",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "FJF-TeDR9Po",
+      "title": "HAVE A VERY HAPPY HOLO HOLIDAY🎄🎁🎅 #christmas #happyholidays #hololive",
+      "channel_handle": "hololiveenglish",
+      "channel_name": "hololive English",
+      "published_at": "20261223",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/FJF-TeDR9Po",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "Q7_RnzfQEXQ",
+      "title": "【CHRISTMAS EVENT】hohoho come sit on my lap and tell me all your christmas wishes! 🎅",
+      "channel_handle": "holoen_ceciliaimmergreen",
+      "channel_name": "Cecilia Immergreen Ch. hololive",
+      "published_at": "20261222",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/Q7_RnzfQEXQ",
       "status": "unreviewed",
       "note": null
     }

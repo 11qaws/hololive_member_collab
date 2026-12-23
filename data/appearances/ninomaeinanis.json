@@ -1,6 +1,6 @@
 {
   "target": "ninomaeinanis",
-  "count": 1204,
+  "count": 1205,
   "appearances": [
     {
       "video_id": "b0h8kilUBQk",
@@ -13243,6 +13243,17 @@
       "published_at": "20261221",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/c9QLPNUfsyI",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "Q7_RnzfQEXQ",
+      "title": "【CHRISTMAS EVENT】hohoho come sit on my lap and tell me all your christmas wishes! 🎅",
+      "channel_handle": "holoen_ceciliaimmergreen",
+      "channel_name": "Cecilia Immergreen Ch. hololive",
+      "published_at": "20261222",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/Q7_RnzfQEXQ",
       "status": "unreviewed",
       "note": null
     }

@@ -1,6 +1,6 @@
 {
   "target": "pavoliareine",
-  "count": 1053,
+  "count": 1054,
   "appearances": [
     {
       "video_id": "XqtmxbIUVAs",
@@ -11582,6 +11582,17 @@
       "published_at": "20261205",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/r1Yd6jhBT9I",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "671VznP581g",
+      "title": "【 #ホロクリスマス歌枠リレー 】わためりーくりすます!今年も歌うよ🎤🐑【角巻わため/ホロライブ4期生】",
+      "channel_handle": "tsunomakiwatame",
+      "channel_name": "Watame Ch. 角巻わため",
+      "published_at": "20261223",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/671VznP581g",
       "status": "unreviewed",
       "note": null
     }

@@ -1,6 +1,6 @@
 {
   "target": "kikirara_vivi",
-  "count": 1454,
+  "count": 1456,
   "appearances": [
     {
       "video_id": "Mj0dkQj0AHU",
@@ -15993,6 +15993,28 @@
       "published_at": "20261218",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/_IzyUJA80kU",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "N6iGl9f8GM8",
+      "title": "【 #ホロ7DTD/DAY7  】みんなでゾンビに立ち向かえ!!🧟🔥【 猫又おかゆ視点/ホロライブ 】",
+      "channel_handle": "nekomataokayu",
+      "channel_name": "Okayu Ch. 猫又おかゆ",
+      "published_at": "20261222",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/N6iGl9f8GM8",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "mlrHSeY-olo",
+      "title": "【#ホロ7DTD】みんなで7 Days to Dieやる🧟最終日 ぺこ!【ホロライブ/兎田ぺこら】",
+      "channel_handle": "usadapekora",
+      "channel_name": "Pekora Ch. 兎田ぺこら",
+      "published_at": "20261222",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/mlrHSeY-olo",
       "status": "unreviewed",
       "note": null
     }
