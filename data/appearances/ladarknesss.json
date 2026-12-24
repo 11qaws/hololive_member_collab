@@ -1,6 +1,6 @@
 {
   "target": "ladarknesss",
-  "count": 1118,
+  "count": 1119,
   "appearances": [
     {
       "video_id": "MGYmEH4oVgc",
@@ -12297,6 +12297,17 @@
       "published_at": "20261216",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/AUlr9-tYRAA",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "V_uxdIZ1FGE",
+      "title": "【#アキちょこナイパレ 特別回🎅】クリスマスリアル凸待ち!????",
+      "channel_handle": "akirose",
+      "channel_name": "アキロゼCh。Vtuber/ホロライブ所属",
+      "published_at": "20261218",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/V_uxdIZ1FGE",
       "status": "unreviewed",
       "note": null
     }

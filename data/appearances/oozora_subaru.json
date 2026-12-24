@@ -1,6 +1,6 @@
 {
   "target": "oozora_subaru",
-  "count": 2202,
+  "count": 2204,
   "appearances": [
     {
       "video_id": "_pr72KtKeXw",
@@ -24221,6 +24221,28 @@
       "published_at": "20261222",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/0tPxOjbP7DQ",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "Wy41tK24DIM",
+      "title": "【クレイジーライフ】クリスマスイブの夜、それは人生。【ラプラス・ダークネス/ホロライブ】",
+      "channel_handle": "ladarknesss",
+      "channel_name": "Laplus ch. ラプラス・ダークネス - holoX -",
+      "published_at": "20261223",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/Wy41tK24DIM",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "V_uxdIZ1FGE",
+      "title": "【#アキちょこナイパレ 特別回🎅】クリスマスリアル凸待ち!????",
+      "channel_handle": "akirose",
+      "channel_name": "アキロゼCh。Vtuber/ホロライブ所属",
+      "published_at": "20261218",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/V_uxdIZ1FGE",
       "status": "unreviewed",
       "note": null
     }

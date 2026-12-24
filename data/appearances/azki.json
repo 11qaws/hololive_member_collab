@@ -1,6 +1,6 @@
 {
   "target": "azki",
-  "count": 1185,
+  "count": 1188,
   "appearances": [
     {
       "video_id": "BADL5x3Ftzc",
@@ -13034,6 +13034,39 @@
       "published_at": "20261223",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/FHnnOaLcDvc",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "v8xPKljwh4o",
+      "title": "🎄Christmas Karaoke Relay🎶🎅",
+      "channel_handle": "isakiriona",
+      "channel_name": "Riona Ch. 響咲リオナ - FLOW GLOW",
+      "published_at": "20261224",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/v8xPKljwh4o",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "rkafSBZdi3U",
+      "title": "#ホロ0期生ライブ2026 𝐌𝐞𝐫𝐫𝐲 𝐆𝐨 𝐇𝐨𝐦𝐞いよいよ明日🎄✨",
+      "channel_handle": "tokinosora",
+      "channel_name": "SoraCh. ときのそらチャンネル",
+      "published_at": "20261224",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/rkafSBZdi3U",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "br9dUwGWzjk",
+      "title": "【 #ホロ7DTD 】いよいよ最終回?!最後は無事に朝を迎えられるのか・・【大神ミオ視点】",
+      "channel_handle": "ookamimio",
+      "channel_name": "Mio Channel 大神ミオ",
+      "published_at": "20261223",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/br9dUwGWzjk",
       "status": "unreviewed",
       "note": null
     }

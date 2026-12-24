@@ -1,6 +1,6 @@
 {
   "target": "kaelakovalskia",
-  "count": 1183,
+  "count": 1185,
   "appearances": [
     {
       "video_id": "VJXXXW8aKX4",
@@ -13012,6 +13012,28 @@
       "published_at": "20261220",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/Kc-eovCUcsw",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "oZfSClkQLjA",
+      "title": "【Dumb Ways to Build】IYAAA IYAAAAAAAA【hololive holoro | Anya Melfissa】",
+      "channel_handle": "aniamelfissa",
+      "channel_name": "Anya Melfissa Ch. hololive",
+      "published_at": "20261223",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/oZfSClkQLjA",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "fE223DO2qNw",
+      "title": "【Dumb Ways to Build】PURA-PURA JADI BODOH UNTUK MAIN INI PADAHAL BER IQ TINGGI!!",
+      "channel_handle": "kobokanaeru",
+      "channel_name": "Kobo Kanaeru Ch. hololive",
+      "published_at": "20261223",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/fE223DO2qNw",
       "status": "unreviewed",
       "note": null
     }

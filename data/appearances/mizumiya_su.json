@@ -1,6 +1,6 @@
 {
   "target": "mizumiya_su",
-  "count": 1432,
+  "count": 1434,
   "appearances": [
     {
       "video_id": "cHJXLXU79Nc",
@@ -15751,6 +15751,28 @@
       "published_at": "20261220",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/nqbLIRJdFRc",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "v8xPKljwh4o",
+      "title": "🎄Christmas Karaoke Relay🎶🎅",
+      "channel_handle": "isakiriona",
+      "channel_name": "Riona Ch. 響咲リオナ - FLOW GLOW",
+      "published_at": "20261224",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/v8xPKljwh4o",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "TgMn7PRV_wg",
+      "title": "シンクロ目指せ✨以心伝心ポーズ【FGの挑戦】",
+      "channel_handle": "dev_is_flowglow",
+      "channel_name": "hololive FLOW GLOW",
+      "published_at": "20261223",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/TgMn7PRV_wg",
       "status": "unreviewed",
       "note": null
     }

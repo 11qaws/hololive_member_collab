@@ -1,6 +1,6 @@
 {
   "target": "isakiriona",
-  "count": 1358,
+  "count": 1359,
   "appearances": [
     {
       "video_id": "KP63-KJkjvg",
@@ -14937,6 +14937,17 @@
       "published_at": "20261223",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/RSJ8h-RVnNw",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "TgMn7PRV_wg",
+      "title": "シンクロ目指せ✨以心伝心ポーズ【FGの挑戦】",
+      "channel_handle": "dev_is_flowglow",
+      "channel_name": "hololive FLOW GLOW",
+      "published_at": "20261223",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/TgMn7PRV_wg",
       "status": "unreviewed",
       "note": null
     }

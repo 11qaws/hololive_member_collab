@@ -1,6 +1,6 @@
 {
   "target": "shirakamifubuki",
-  "count": 3629,
+  "count": 3630,
   "appearances": [
     {
       "video_id": "wICLEm3Og28",
@@ -39918,6 +39918,17 @@
       "published_at": "20261221",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/mj2nMTwKr-c",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "V_uxdIZ1FGE",
+      "title": "【#アキちょこナイパレ 特別回🎅】クリスマスリアル凸待ち!????",
+      "channel_handle": "akirose",
+      "channel_name": "アキロゼCh。Vtuber/ホロライブ所属",
+      "published_at": "20261218",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/V_uxdIZ1FGE",
       "status": "unreviewed",
       "note": null
     }

@@ -1,6 +1,6 @@
 {
   "target": "robocosan",
-  "count": 1397,
+  "count": 1398,
   "appearances": [
     {
       "video_id": "HFxJG_uIOd8",
@@ -15366,6 +15366,17 @@
       "published_at": "20261221",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/olbegEgH6zQ",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "v8xPKljwh4o",
+      "title": "🎄Christmas Karaoke Relay🎶🎅",
+      "channel_handle": "isakiriona",
+      "channel_name": "Riona Ch. 響咲リオナ - FLOW GLOW",
+      "published_at": "20261224",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/v8xPKljwh4o",
       "status": "unreviewed",
       "note": null
     }

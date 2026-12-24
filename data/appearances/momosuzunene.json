@@ -1,6 +1,6 @@
 {
   "target": "momosuzunene",
-  "count": 1305,
+  "count": 1307,
   "appearances": [
     {
       "video_id": "KP63-KJkjvg",
@@ -14354,6 +14354,28 @@
       "published_at": "20261223",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/stEyOID7imE",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "v8xPKljwh4o",
+      "title": "🎄Christmas Karaoke Relay🎶🎅",
+      "channel_handle": "isakiriona",
+      "channel_name": "Riona Ch. 響咲リオナ - FLOW GLOW",
+      "published_at": "20261224",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/v8xPKljwh4o",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "V_uxdIZ1FGE",
+      "title": "【#アキちょこナイパレ 特別回🎅】クリスマスリアル凸待ち!????",
+      "channel_handle": "akirose",
+      "channel_name": "アキロゼCh。Vtuber/ホロライブ所属",
+      "published_at": "20261218",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/V_uxdIZ1FGE",
       "status": "unreviewed",
       "note": null
     }

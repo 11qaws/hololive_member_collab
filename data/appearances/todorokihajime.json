@@ -1,6 +1,6 @@
 {
   "target": "todorokihajime",
-  "count": 1374,
+  "count": 1378,
   "appearances": [
     {
       "video_id": "gxCeSioT-W8",
@@ -15113,6 +15113,50 @@
       "published_at": "20261217",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/ma3fPIQ_UTY",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "GShwkr2vex4",
+      "title": "サンタを目指せ!プレゼント運びやアドリブ演技に挑戦!【#ReGLOSSサンタ試験】",
+      "channel_handle": "hololivedev_is",
+      "channel_name": "hololive ReGLOSS",
+      "published_at": "20261222",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/GShwkr2vex4",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "v8xPKljwh4o",
+      "title": "🎄Christmas Karaoke Relay🎶🎅",
+      "channel_handle": "isakiriona",
+      "channel_name": "Riona Ch. 響咲リオナ - FLOW GLOW",
+      "published_at": "20261224",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/v8xPKljwh4o",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "y05CSNAF8qY",
+      "title": "【3Dオフコラボ】#あずいろ クリスマス会🎄リアル凸待ちあり!?【ホロライブ / AZKi / 風真いろは】",
+      "channel_handle": "azki",
+      "channel_name": "AZKi Channel",
+      "published_at": "20261223",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/y05CSNAF8qY",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "638Fkf9jwJE",
+      "title": "【 #ReGLOSSサンタ試験 】「世界公認サンタクロース試験」をReGLOSS風にアレンジして挑戦してみた!#ReGLOSS #VTuber #Shorts",
+      "channel_handle": "hololivedev_is",
+      "channel_name": "hololive ReGLOSS",
+      "published_at": "20261223",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/638Fkf9jwJE",
       "status": "unreviewed",
       "note": null
     }

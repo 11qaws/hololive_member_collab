@@ -1,6 +1,6 @@
 {
   "target": "omarupolka",
-  "count": 2042,
+  "count": 2045,
   "appearances": [
     {
       "video_id": "aVnsgjemlxz",
@@ -22461,6 +22461,39 @@
       "published_at": "20261221",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/0lqoozT6tR8",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "A1Q_0Dua1AI",
+      "title": "【その13】チルラジオ配信 #狐族密会 「聖夜の大喜利!トナカイ達からの苦情とは?」【ホロライブ/白上フブキ/尾丸ポルカ】",
+      "channel_handle": "shirakamifubuki",
+      "channel_name": "フブキCh。白上フブキ",
+      "published_at": "20261223",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/A1Q_0Dua1AI",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "v8xPKljwh4o",
+      "title": "🎄Christmas Karaoke Relay🎶🎅",
+      "channel_handle": "isakiriona",
+      "channel_name": "Riona Ch. 響咲リオナ - FLOW GLOW",
+      "published_at": "20261224",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/v8xPKljwh4o",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "rVizZ2S-y_c",
+      "title": "マンドラゴラをナスだと思ってる女 #hololive #ホロライブ #ホロぐら",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261223",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/rVizZ2S-y_c",
       "status": "unreviewed",
       "note": null
     }

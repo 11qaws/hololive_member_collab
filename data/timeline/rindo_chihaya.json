@@ -1,6 +1,6 @@
 {
   "target": "rindo_chihaya",
-  "count": 2494,
+  "count": 2498,
   "entries": [
     {
       "video_id": "S0sVsWiJTcs",
@@ -63,6 +63,42 @@
       "paired_self": null
     },
     {
+      "video_id": "LvZk1iT3mjI",
+      "title": "【#ホロクリスマス歌枠リレー】今年もクリスマスはホロライブで!!🎄【#輪堂千速 / #hololive #FLOWGLOW 】",
+      "published_at": "20261223",
+      "url": "https://youtu.be/LvZk1iT3mjI",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/LvZk1iT3mjI/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "WBxWh9ukcAA",
+      "title": "【メン限】低音鼻声おしゃべり魔人【#輪堂千速 / #hololive #FLOWGLOW 】",
+      "published_at": "20261223",
+      "url": "https://youtu.be/WBxWh9ukcAA",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/WBxWh9ukcAA/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "TgMn7PRV_wg",
+      "title": "シンクロ目指せ✨以心伝心ポーズ【FGの挑戦】",
+      "published_at": "20261223",
+      "url": "https://youtu.be/TgMn7PRV_wg",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/TgMn7PRV_wg/mqdefault.jpg",
+      "partner_handle": "dev_is_flowglow",
+      "partner_name": "hololive FLOW GLOW",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
       "video_id": "2SbDmOixo_Q",
       "title": "【Vlog】MotfGP行ってきたちょい見せ👀",
       "published_at": "20261222",
@@ -71,6 +107,18 @@
       "thumbnail": "https://img.youtube.com/vi/2SbDmOixo_Q/mqdefault.jpg",
       "partner_handle": "",
       "partner_name": "",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "forjBPOk6LI",
+      "title": "風のアンセム(feat. suis from ヨルシカ) / 虎金妃笑虎 × 輪堂千速(cover)【Eve /歌ってみた】",
+      "published_at": "20261222",
+      "url": "https://youtu.be/forjBPOk6LI",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/forjBPOk6LI/mqdefault.jpg",
+      "partner_handle": "dev_is_flowglow",
+      "partner_name": "hololive FLOW GLOW",
       "sub_entries": [],
       "paired_self": null
     },

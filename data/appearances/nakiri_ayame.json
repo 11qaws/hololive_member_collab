@@ -1,6 +1,6 @@
 {
   "target": "nakiri_ayame",
-  "count": 989,
+  "count": 990,
   "appearances": [
     {
       "video_id": "Z1_nnb7LxYs",
@@ -10878,6 +10878,17 @@
       "published_at": "20261221",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/t1JF2e8BK4Y",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "rVizZ2S-y_c",
+      "title": "マンドラゴラをナスだと思ってる女 #hololive #ホロライブ #ホロぐら",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261223",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/rVizZ2S-y_c",
       "status": "unreviewed",
       "note": null
     }

@@ -1,6 +1,6 @@
 {
   "target": "holoen_gigimurin",
-  "count": 1656,
+  "count": 1658,
   "entries": [
     {
       "video_id": "oq62Hmf6VCU",
@@ -27,12 +27,48 @@
       "paired_self": null
     },
     {
+      "video_id": "r3NrE1U_WqK",
+      "title": "CCGG Heavy Rain...",
+      "published_at": "20261225",
+      "url": "https://youtu.be/r3NrE1U_WqK",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/r3NrE1U_WqK/mqdefault.jpg",
+      "partner_handle": "holoen_ceciliaimmergreen",
+      "partner_name": "Cecilia Immergreen Ch. hololive",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "mJBrQVh7dwE",
+      "title": "【UNARCHIVED】IT'S CHRISTMAS EVE!!",
+      "published_at": "20261224",
+      "url": "https://youtu.be/mJBrQVh7dwE",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/mJBrQVh7dwE/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
       "video_id": "hdm1Kc1kuWs",
       "title": "【GRAND THEFT AUTO VI】my name is florida man wife guy",
       "published_at": "20261223",
       "url": "https://youtu.be/hdm1Kc1kuWs",
       "entry_type": "stream",
       "thumbnail": "https://img.youtube.com/vi/hdm1Kc1kuWs/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "RDXckdiCOEM",
+      "title": "【AGREEEE】LET'S REMEMBER HOW TO PLAY AGREEEE...!??!!?",
+      "published_at": "20261222",
+      "url": "https://youtu.be/RDXckdiCOEM",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/RDXckdiCOEM/mqdefault.jpg",
       "partner_handle": "",
       "partner_name": "",
       "sub_entries": [],
@@ -59,18 +95,6 @@
       "thumbnail": "https://img.youtube.com/vi/V7sg0StHFEg/mqdefault.jpg",
       "partner_handle": "moricalliope",
       "partner_name": "Mori Calliope Ch. hololive",
-      "sub_entries": [],
-      "paired_self": null
-    },
-    {
-      "video_id": "RDXckdiCOEM",
-      "title": "【AGREEEE】LET'S REMEMBER HOW TO PLAY AGREEEE...!??!!?",
-      "published_at": "20261221",
-      "url": "https://youtu.be/RDXckdiCOEM",
-      "entry_type": "stream",
-      "thumbnail": "https://img.youtube.com/vi/RDXckdiCOEM/mqdefault.jpg",
-      "partner_handle": "",
-      "partner_name": "",
       "sub_entries": [],
       "paired_self": null
     },

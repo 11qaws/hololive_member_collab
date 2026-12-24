@@ -1,6 +1,6 @@
 {
   "target": "natsuiromatsuri",
-  "count": 4151,
+  "count": 4152,
   "entries": [
     {
       "video_id": "QhiKqajK5OI",
@@ -39,6 +39,18 @@
       "paired_self": null
     },
     {
+      "video_id": "v8xPKljwh4o",
+      "title": "🎄Christmas Karaoke Relay🎶🎅",
+      "published_at": "20261224",
+      "url": "https://youtu.be/v8xPKljwh4o",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/v8xPKljwh4o/mqdefault.jpg",
+      "partner_handle": "isakiriona",
+      "partner_name": "Riona Ch. 響咲リオナ - FLOW GLOW",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
       "video_id": "stEyOID7imE",
       "title": "【 #ホロクリスマス歌枠リレー 】クリスマスはホロライブメドレー✨【ホロライブ/夏色まつり】",
       "published_at": "20261223",
@@ -57,6 +69,18 @@
       "url": "https://youtu.be/FEIO3P2z7bQ",
       "entry_type": "stream",
       "thumbnail": "https://img.youtube.com/vi/FEIO3P2z7bQ/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "npB-KPYA9sU",
+      "title": "【アークナイツ：エンドフィールド】すうまちゅで巫数バトル✨【ホロライブ/夏色まつり】",
+      "published_at": "20261221",
+      "url": "https://youtu.be/npB-KPYA9sU",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/npB-KPYA9sU/mqdefault.jpg",
       "partner_handle": "",
       "partner_name": "",
       "sub_entries": [],
@@ -179,18 +203,6 @@
       "thumbnail": "https://img.youtube.com/vi/0DXCW3t1hPs/mqdefault.jpg",
       "partner_handle": "tsunomakiwatame",
       "partner_name": "Watame Ch. 角巻わため",
-      "sub_entries": [],
-      "paired_self": null
-    },
-    {
-      "video_id": "npB-KPYA9sU",
-      "title": "【アークナイツ：エンドフィールド】すうまちゅで巫数バトル✨【ホロライブ/夏色まつり】",
-      "published_at": "20261218",
-      "url": "https://youtu.be/npB-KPYA9sU",
-      "entry_type": "stream",
-      "thumbnail": "https://img.youtube.com/vi/npB-KPYA9sU/mqdefault.jpg",
-      "partner_handle": "",
-      "partner_name": "",
       "sub_entries": [],
       "paired_self": null
     },

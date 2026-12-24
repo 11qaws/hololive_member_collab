@@ -1,6 +1,6 @@
 {
   "target": "pavoliareine",
-  "count": 1054,
+  "count": 1056,
   "appearances": [
     {
       "video_id": "XqtmxbIUVAs",
@@ -11593,6 +11593,28 @@
       "published_at": "20261223",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/671VznP581g",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "v8xPKljwh4o",
+      "title": "🎄Christmas Karaoke Relay🎶🎅",
+      "channel_handle": "isakiriona",
+      "channel_name": "Riona Ch. 響咲リオナ - FLOW GLOW",
+      "published_at": "20261224",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/v8xPKljwh4o",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "C5E3kxfmNjA",
+      "title": "【歌ってみた】 Trancing Pulse - Triad Primus/トライアドプリムス w/@AnyaMelfissa @PavoliaReine 【holoro cover】",
+      "channel_handle": "kureijiollie",
+      "channel_name": "Kureiji Ollie Ch. hololive",
+      "published_at": "20261224",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/C5E3kxfmNjA",
       "status": "unreviewed",
       "note": null
     }

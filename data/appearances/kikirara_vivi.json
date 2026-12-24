@@ -1,6 +1,6 @@
 {
   "target": "kikirara_vivi",
-  "count": 1456,
+  "count": 1461,
   "appearances": [
     {
       "video_id": "Mj0dkQj0AHU",
@@ -16015,6 +16015,61 @@
       "published_at": "20261222",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/mlrHSeY-olo",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "v8xPKljwh4o",
+      "title": "🎄Christmas Karaoke Relay🎶🎅",
+      "channel_handle": "isakiriona",
+      "channel_name": "Riona Ch. 響咲リオナ - FLOW GLOW",
+      "published_at": "20261224",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/v8xPKljwh4o",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "y05CSNAF8qY",
+      "title": "【3Dオフコラボ】#あずいろ クリスマス会🎄リアル凸待ちあり!?【ホロライブ / AZKi / 風真いろは】",
+      "channel_handle": "azki",
+      "channel_name": "AZKi Channel",
+      "published_at": "20261223",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/y05CSNAF8qY",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "br9dUwGWzjk",
+      "title": "【 #ホロ7DTD 】いよいよ最終回?!最後は無事に朝を迎えられるのか・・【大神ミオ視点】",
+      "channel_handle": "ookamimio",
+      "channel_name": "Mio Channel 大神ミオ",
+      "published_at": "20261223",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/br9dUwGWzjk",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "_1NUKZzMJJM",
+      "title": "【#ホロ7DTD】はじめての7 Days to Die!生き残りたい――DAY7 最終回!!!【ホロライブ / AZKi】",
+      "channel_handle": "azki",
+      "channel_name": "AZKi Channel",
+      "published_at": "20261223",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/_1NUKZzMJJM",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "TgMn7PRV_wg",
+      "title": "シンクロ目指せ✨以心伝心ポーズ【FGの挑戦】",
+      "channel_handle": "dev_is_flowglow",
+      "channel_name": "hololive FLOW GLOW",
+      "published_at": "20261223",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/TgMn7PRV_wg",
       "status": "unreviewed",
       "note": null
     }

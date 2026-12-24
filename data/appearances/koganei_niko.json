@@ -1,6 +1,6 @@
 {
   "target": "koganei_niko",
-  "count": 956,
+  "count": 960,
   "appearances": [
     {
       "video_id": "BADL5x3Ftzc",
@@ -10515,6 +10515,50 @@
       "published_at": "20261223",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/RSJ8h-RVnNw",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "forjBPOk6LI",
+      "title": "風のアンセム(feat. suis from ヨルシカ) / 虎金妃笑虎 × 輪堂千速(cover)【Eve /歌ってみた】",
+      "channel_handle": "dev_is_flowglow",
+      "channel_name": "hololive FLOW GLOW",
+      "published_at": "20261222",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/forjBPOk6LI",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "v8xPKljwh4o",
+      "title": "🎄Christmas Karaoke Relay🎶🎅",
+      "channel_handle": "isakiriona",
+      "channel_name": "Riona Ch. 響咲リオナ - FLOW GLOW",
+      "published_at": "20261224",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/v8xPKljwh4o",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "y05CSNAF8qY",
+      "title": "【3Dオフコラボ】#あずいろ クリスマス会🎄リアル凸待ちあり!?【ホロライブ / AZKi / 風真いろは】",
+      "channel_handle": "azki",
+      "channel_name": "AZKi Channel",
+      "published_at": "20261223",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/y05CSNAF8qY",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "TgMn7PRV_wg",
+      "title": "シンクロ目指せ✨以心伝心ポーズ【FGの挑戦】",
+      "channel_handle": "dev_is_flowglow",
+      "channel_name": "hololive FLOW GLOW",
+      "published_at": "20261223",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/TgMn7PRV_wg",
       "status": "unreviewed",
       "note": null
     }

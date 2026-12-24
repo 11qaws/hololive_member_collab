@@ -1,6 +1,6 @@
 {
   "target": "nekomataokayu",
-  "count": 1853,
+  "count": 1855,
   "appearances": [
     {
       "video_id": "BADL5x3Ftzc",
@@ -20382,6 +20382,28 @@
       "published_at": "20261222",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/0tPxOjbP7DQ",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "br9dUwGWzjk",
+      "title": "【 #ホロ7DTD 】いよいよ最終回?!最後は無事に朝を迎えられるのか・・【大神ミオ視点】",
+      "channel_handle": "ookamimio",
+      "channel_name": "Mio Channel 大神ミオ",
+      "published_at": "20261223",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/br9dUwGWzjk",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "_1NUKZzMJJM",
+      "title": "【#ホロ7DTD】はじめての7 Days to Die!生き残りたい――DAY7 最終回!!!【ホロライブ / AZKi】",
+      "channel_handle": "azki",
+      "channel_name": "AZKi Channel",
+      "published_at": "20261223",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/_1NUKZzMJJM",
       "status": "unreviewed",
       "note": null
     }

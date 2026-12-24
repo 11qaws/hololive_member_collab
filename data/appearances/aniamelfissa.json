@@ -1,6 +1,6 @@
 {
   "target": "aniamelfissa",
-  "count": 1577,
+  "count": 1580,
   "appearances": [
     {
       "video_id": "BADL5x3Ftzc",
@@ -17346,6 +17346,39 @@
       "published_at": "20261222",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/rq2io-eoqX4",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "C5E3kxfmNjA",
+      "title": "【歌ってみた】 Trancing Pulse - Triad Primus/トライアドプリムス w/@AnyaMelfissa @PavoliaReine 【holoro cover】",
+      "channel_handle": "kureijiollie",
+      "channel_name": "Kureiji Ollie Ch. hololive",
+      "published_at": "20261224",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/C5E3kxfmNjA",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "fE223DO2qNw",
+      "title": "【Dumb Ways to Build】PURA-PURA JADI BODOH UNTUK MAIN INI PADAHAL BER IQ TINGGI!!",
+      "channel_handle": "kobokanaeru",
+      "channel_name": "Kobo Kanaeru Ch. hololive",
+      "published_at": "20261223",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/fE223DO2qNw",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "V_uxdIZ1FGE",
+      "title": "【#アキちょこナイパレ 特別回🎅】クリスマスリアル凸待ち!????",
+      "channel_handle": "akirose",
+      "channel_name": "アキロゼCh。Vtuber/ホロライブ所属",
+      "published_at": "20261218",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/V_uxdIZ1FGE",
       "status": "unreviewed",
       "note": null
     }

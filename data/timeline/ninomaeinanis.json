@@ -1,6 +1,6 @@
 {
   "target": "ninomaeinanis",
-  "count": 2301,
+  "count": 2302,
   "entries": [
     {
       "video_id": "QhiKqajK5OI",
@@ -39,8 +39,32 @@
       "paired_self": null
     },
     {
+      "video_id": "Ih6RAX_TftY",
+      "title": "【DRAWING】Holiday Drawing Spirit!!!!!",
+      "published_at": "20261224",
+      "url": "https://youtu.be/Ih6RAX_TftY",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/Ih6RAX_TftY/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "v8xPKljwh4o",
+      "title": "🎄Christmas Karaoke Relay🎶🎅",
+      "published_at": "20261224",
+      "url": "https://youtu.be/v8xPKljwh4o",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/v8xPKljwh4o/mqdefault.jpg",
+      "partner_handle": "isakiriona",
+      "partner_name": "Riona Ch. 響咲リオナ - FLOW GLOW",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
       "video_id": "11n_yeYcL60",
-      "title": "【#ホロクリスマス歌枠リレー】OHOHOHO CAROLS BELLS COOKIES!!!!",
+      "title": "【#ホロクリスマス歌枠リレー】OHOHOHO CAROLS BELLS COOKIES!!!! (unarchived)",
       "published_at": "20261223",
       "url": "https://youtu.be/11n_yeYcL60",
       "entry_type": "stream",
@@ -51,12 +75,12 @@
       "paired_self": null
     },
     {
-      "video_id": "Ih6RAX_TftY",
-      "title": "【DRAWING】Holiday Drawing Spirit!!!!!",
-      "published_at": "20261223",
-      "url": "https://youtu.be/Ih6RAX_TftY",
+      "video_id": "kjGP0hu8b34",
+      "title": "【Warframe】A New Adventure...In Space?! #sponsored",
+      "published_at": "20261222",
+      "url": "https://youtu.be/kjGP0hu8b34",
       "entry_type": "stream",
-      "thumbnail": "https://img.youtube.com/vi/Ih6RAX_TftY/mqdefault.jpg",
+      "thumbnail": "https://img.youtube.com/vi/kjGP0hu8b34/mqdefault.jpg",
       "partner_handle": "",
       "partner_name": "",
       "sub_entries": [],
@@ -71,18 +95,6 @@
       "thumbnail": "https://img.youtube.com/vi/Q7_RnzfQEXQ/mqdefault.jpg",
       "partner_handle": "holoen_ceciliaimmergreen",
       "partner_name": "Cecilia Immergreen Ch. hololive",
-      "sub_entries": [],
-      "paired_self": null
-    },
-    {
-      "video_id": "kjGP0hu8b34",
-      "title": "【Warframe】A New Adventure...In Space?! #sponsored",
-      "published_at": "20261221",
-      "url": "https://youtu.be/kjGP0hu8b34",
-      "entry_type": "stream",
-      "thumbnail": "https://img.youtube.com/vi/kjGP0hu8b34/mqdefault.jpg",
-      "partner_handle": "",
-      "partner_name": "",
       "sub_entries": [],
       "paired_self": null
     },

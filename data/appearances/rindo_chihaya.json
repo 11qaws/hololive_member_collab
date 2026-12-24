@@ -1,6 +1,6 @@
 {
   "target": "rindo_chihaya",
-  "count": 1555,
+  "count": 1557,
   "appearances": [
     {
       "video_id": "Mj0dkQj0AHU",
@@ -17104,6 +17104,28 @@
       "published_at": "20261225",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/EpY5oMjRm4t",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "forjBPOk6LI",
+      "title": "風のアンセム(feat. suis from ヨルシカ) / 虎金妃笑虎 × 輪堂千速(cover)【Eve /歌ってみた】",
+      "channel_handle": "dev_is_flowglow",
+      "channel_name": "hololive FLOW GLOW",
+      "published_at": "20261222",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/forjBPOk6LI",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "TgMn7PRV_wg",
+      "title": "シンクロ目指せ✨以心伝心ポーズ【FGの挑戦】",
+      "channel_handle": "dev_is_flowglow",
+      "channel_name": "hololive FLOW GLOW",
+      "published_at": "20261223",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/TgMn7PRV_wg",
       "status": "unreviewed",
       "note": null
     }

@@ -1,6 +1,6 @@
 {
   "target": "tsunomakiwatame",
-  "count": 1914,
+  "count": 1915,
   "appearances": [
     {
       "video_id": "C58svASFnvI",
@@ -21053,6 +21053,17 @@
       "published_at": "20261220",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/a_lVEpYiKvE",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "v8xPKljwh4o",
+      "title": "🎄Christmas Karaoke Relay🎶🎅",
+      "channel_handle": "isakiriona",
+      "channel_name": "Riona Ch. 響咲リオナ - FLOW GLOW",
+      "published_at": "20261224",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/v8xPKljwh4o",
       "status": "unreviewed",
       "note": null
     }
