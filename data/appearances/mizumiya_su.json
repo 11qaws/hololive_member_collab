@@ -1,6 +1,6 @@
 {
   "target": "mizumiya_su",
-  "count": 1434,
+  "count": 1435,
   "appearances": [
     {
       "video_id": "cHJXLXU79Nc",
@@ -15773,6 +15773,17 @@
       "published_at": "20261223",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/TgMn7PRV_wg",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "XqnaeK1PJ0U",
+      "title": "【 オフコラボ】お子様バッテリーで聖夜のクリスマスパーティー🎅【ホロライブ/ #お子様バッテリー】",
+      "channel_handle": "robocosan",
+      "channel_name": "Roboco Ch. - ロボ子",
+      "published_at": "20261224",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/XqnaeK1PJ0U",
       "status": "unreviewed",
       "note": null
     }

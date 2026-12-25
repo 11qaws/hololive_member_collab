@@ -1,6 +1,6 @@
 {
   "target": "kikirara_vivi",
-  "count": 1461,
+  "count": 1464,
   "appearances": [
     {
       "video_id": "Mj0dkQj0AHU",
@@ -16070,6 +16070,39 @@
       "published_at": "20261223",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/TgMn7PRV_wg",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "jdUt72moisa",
+      "title": "【holo Out, holo In 2026】hololive music gallery 2026",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261231",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/jdUt72moisa",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "3-yypQBZ5bU",
+      "title": "【3D】リアル凸待ち🎄みんなでクリスマスパーティしませんか?2026【ホロライブ/兎田ぺこら】",
+      "channel_handle": "usadapekora",
+      "channel_name": "Pekora Ch. 兎田ぺこら",
+      "published_at": "20261216",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/3-yypQBZ5bU",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "zsxJdopSBQM",
+      "title": "アイドルVTuberにドキッとする瞬間10連発♡ #holocountdown2026 #年末年始はホロライブと",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261224",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/zsxJdopSBQM",
       "status": "unreviewed",
       "note": null
     }

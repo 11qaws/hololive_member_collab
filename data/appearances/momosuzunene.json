@@ -1,6 +1,6 @@
 {
   "target": "momosuzunene",
-  "count": 1307,
+  "count": 1309,
   "appearances": [
     {
       "video_id": "KP63-KJkjvg",
@@ -14376,6 +14376,28 @@
       "published_at": "20261218",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/V_uxdIZ1FGE",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "h1egCu2Zq4M",
+      "title": "【#メリクリホロパーティ2026】今年もホロメンとクリスマス3Dパーティ開催!!!【ホロライブ/白上フブキ】",
+      "channel_handle": "shirakamifubuki",
+      "channel_name": "フブキCh。白上フブキ",
+      "published_at": "20261223",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/h1egCu2Zq4M",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "zsxJdopSBQM",
+      "title": "アイドルVTuberにドキッとする瞬間10連発♡ #holocountdown2026 #年末年始はホロライブと",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261224",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/zsxJdopSBQM",
       "status": "unreviewed",
       "note": null
     }

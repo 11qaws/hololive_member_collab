@@ -1,6 +1,6 @@
 {
   "target": "shirakamifubuki",
-  "count": 3630,
+  "count": 3632,
   "appearances": [
     {
       "video_id": "wICLEm3Og28",
@@ -39929,6 +39929,28 @@
       "published_at": "20261218",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/V_uxdIZ1FGE",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "v456Xm68RQU",
+      "title": "【聖夜はコマンドー】またしても #聖夜のコマンドー 同時視聴【尾丸ポルカ/白上フブキ/ホロライブ】",
+      "channel_handle": "omarupolka",
+      "channel_name": "Polka Ch. 尾丸ポルカ",
+      "published_at": "20261224",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/v456Xm68RQU",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "zsxJdopSBQM",
+      "title": "アイドルVTuberにドキッとする瞬間10連発♡ #holocountdown2026 #年末年始はホロライブと",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261224",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/zsxJdopSBQM",
       "status": "unreviewed",
       "note": null
     }

@@ -1,6 +1,6 @@
 {
   "target": "tokinosora",
-  "count": 886,
+  "count": 887,
   "appearances": [
     {
       "video_id": "lKd07PQLCLM",
@@ -9745,6 +9745,17 @@
       "published_at": "20261223",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/FHnnOaLcDvc",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "zsxJdopSBQM",
+      "title": "アイドルVTuberにドキッとする瞬間10連発♡ #holocountdown2026 #年末年始はホロライブと",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261224",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/zsxJdopSBQM",
       "status": "unreviewed",
       "note": null
     }

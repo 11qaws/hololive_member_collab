@@ -1,6 +1,6 @@
 {
   "target": "azki",
-  "count": 1188,
+  "count": 1190,
   "appearances": [
     {
       "video_id": "BADL5x3Ftzc",
@@ -13067,6 +13067,28 @@
       "published_at": "20261223",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/br9dUwGWzjk",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "HB3jWlo_3Sg",
+      "title": "【#クリスマスむかえ隊】メリーーークリスマアアアアアアアアス!!!🎄🎄🎄【戌神ころね/雪花ラミィ/AZKi】",
+      "channel_handle": "inugamikorone",
+      "channel_name": "Korone Ch. 戌神ころね",
+      "published_at": "20261224",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/HB3jWlo_3Sg",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "zueUP8ah2Tw",
+      "title": "推したら引けない恋でした",
+      "channel_handle": "hakuikoyori",
+      "channel_name": "Koyori ch. 博衣こより - holoX -",
+      "published_at": "20261201",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/zueUP8ah2Tw",
       "status": "unreviewed",
       "note": null
     }

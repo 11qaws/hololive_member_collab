@@ -1,6 +1,6 @@
 {
   "target": "houshoumarine",
-  "count": 1742,
+  "count": 1744,
   "appearances": [
     {
       "video_id": "o2FPFGroPQQ",
@@ -19161,6 +19161,28 @@
       "published_at": "20261215",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/OasGnMWYJT4",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "h1egCu2Zq4M",
+      "title": "【#メリクリホロパーティ2026】今年もホロメンとクリスマス3Dパーティ開催!!!【ホロライブ/白上フブキ】",
+      "channel_handle": "shirakamifubuki",
+      "channel_name": "フブキCh。白上フブキ",
+      "published_at": "20261223",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/h1egCu2Zq4M",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "3-yypQBZ5bU",
+      "title": "【3D】リアル凸待ち🎄みんなでクリスマスパーティしませんか?2026【ホロライブ/兎田ぺこら】",
+      "channel_handle": "usadapekora",
+      "channel_name": "Pekora Ch. 兎田ぺこら",
+      "published_at": "20261216",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/3-yypQBZ5bU",
       "status": "unreviewed",
       "note": null
     }

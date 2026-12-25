@@ -1,6 +1,6 @@
 {
   "target": "todorokihajime",
-  "count": 1378,
+  "count": 1381,
   "appearances": [
     {
       "video_id": "gxCeSioT-W8",
@@ -15157,6 +15157,39 @@
       "published_at": "20261223",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/638Fkf9jwJE",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "jdUt72moisa",
+      "title": "【holo Out, holo In 2026】hololive music gallery 2026",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261231",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/jdUt72moisa",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "YDzxxwDF55k",
+      "title": "【オフコラボ】ReGLOSSとクリパしよ~~~~!!!🎄【カメラ有】",
+      "channel_handle": "ichijouririka",
+      "channel_name": "Ririka Ch. 一条莉々華 ‐ ReGLOSS",
+      "published_at": "20261224",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/YDzxxwDF55k",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "M2aw-gbleBY",
+      "title": "【#ホロクリスマス歌枠リレー】ゴールまで駆け抜ける!【儒烏風亭らでん #ReGLOSS 】",
+      "channel_handle": "juufuuteiraden",
+      "channel_name": "Raden Ch. 儒烏風亭らでん ‐ ReGLOSS",
+      "published_at": "20261223",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/M2aw-gbleBY",
       "status": "unreviewed",
       "note": null
     }

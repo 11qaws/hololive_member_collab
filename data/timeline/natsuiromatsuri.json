@@ -1,6 +1,6 @@
 {
   "target": "natsuiromatsuri",
-  "count": 4152,
+  "count": 4154,
   "entries": [
     {
       "video_id": "QhiKqajK5OI",
@@ -39,6 +39,18 @@
       "paired_self": null
     },
     {
+      "video_id": "jdUt72moisa",
+      "title": "【holo Out, holo In 2026】hololive music gallery 2026",
+      "published_at": "20261231",
+      "url": "https://youtu.be/jdUt72moisa",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/jdUt72moisa/mqdefault.jpg",
+      "partner_handle": "hololive",
+      "partner_name": "hololive ホロライブ - VTuber Group",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
       "video_id": "v8xPKljwh4o",
       "title": "🎄Christmas Karaoke Relay🎶🎅",
       "published_at": "20261224",
@@ -47,6 +59,18 @@
       "thumbnail": "https://img.youtube.com/vi/v8xPKljwh4o/mqdefault.jpg",
       "partner_handle": "isakiriona",
       "partner_name": "Riona Ch. 響咲リオナ - FLOW GLOW",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "zsxJdopSBQM",
+      "title": "アイドルVTuberにドキッとする瞬間10連発♡ #holocountdown2026 #年末年始はホロライブと",
+      "published_at": "20261224",
+      "url": "https://youtu.be/zsxJdopSBQM",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/zsxJdopSBQM/mqdefault.jpg",
+      "partner_handle": "hololive",
+      "partner_name": "hololive ホロライブ - VTuber Group",
       "sub_entries": [],
       "paired_self": null
     },
@@ -65,7 +89,7 @@
     {
       "video_id": "FEIO3P2z7bQ",
       "title": "【歌枠】家庭教師ヒットマンREBORN!曲限定歌枠♬【ホロライブ/夏色まつり】",
-      "published_at": "20261221",
+      "published_at": "20261222",
       "url": "https://youtu.be/FEIO3P2z7bQ",
       "entry_type": "stream",
       "thumbnail": "https://img.youtube.com/vi/FEIO3P2z7bQ/mqdefault.jpg",

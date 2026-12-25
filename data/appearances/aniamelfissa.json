@@ -1,6 +1,6 @@
 {
   "target": "aniamelfissa",
-  "count": 1580,
+  "count": 1581,
   "appearances": [
     {
       "video_id": "BADL5x3Ftzc",
@@ -17379,6 +17379,17 @@
       "published_at": "20261218",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/V_uxdIZ1FGE",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "jdUt72moisa",
+      "title": "【holo Out, holo In 2026】hololive music gallery 2026",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261231",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/jdUt72moisa",
       "status": "unreviewed",
       "note": null
     }

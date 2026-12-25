@@ -1,6 +1,6 @@
 {
   "target": "ourokronii",
-  "count": 1108,
+  "count": 1110,
   "appearances": [
     {
       "video_id": "u5ice9Ud8Rk",
@@ -12187,6 +12187,28 @@
       "published_at": "20261222",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/Q7_RnzfQEXQ",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "ofLmFIVySNT",
+      "title": "【holo Out, holo In 2026】One Shot, One Story #2",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261231",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/ofLmFIVySNT",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "aPtoc0DEils",
+      "title": "【holo Out, holo In 2026】One Shot, One Story #1",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261231",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/aPtoc0DEils",
       "status": "unreviewed",
       "note": null
     }

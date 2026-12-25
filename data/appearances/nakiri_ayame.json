@@ -1,6 +1,6 @@
 {
   "target": "nakiri_ayame",
-  "count": 990,
+  "count": 992,
   "appearances": [
     {
       "video_id": "Z1_nnb7LxYs",
@@ -10889,6 +10889,28 @@
       "published_at": "20261223",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/rVizZ2S-y_c",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "lcLfZ5JaCK8",
+      "title": "【】ホロライブ2期生クリスマスパーティ【ホロライブ/大空スバル】",
+      "channel_handle": "oozora_subaru",
+      "channel_name": "Subaru Ch. 大空スバル",
+      "published_at": "20261221",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/lcLfZ5JaCK8",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "zsxJdopSBQM",
+      "title": "アイドルVTuberにドキッとする瞬間10連発♡ #holocountdown2026 #年末年始はホロライブと",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261224",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/zsxJdopSBQM",
       "status": "unreviewed",
       "note": null
     }

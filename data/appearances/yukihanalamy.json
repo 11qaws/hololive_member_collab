@@ -1,6 +1,6 @@
 {
   "target": "yukihanalamy",
-  "count": 1441,
+  "count": 1444,
   "appearances": [
     {
       "video_id": "aVnsgjemlxz",
@@ -15850,6 +15850,39 @@
       "published_at": "20261223",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/igB_b6xVzWI",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "HB3jWlo_3Sg",
+      "title": "【#クリスマスむかえ隊】メリーーークリスマアアアアアアアアス!!!🎄🎄🎄【戌神ころね/雪花ラミィ/AZKi】",
+      "channel_handle": "inugamikorone",
+      "channel_name": "Korone Ch. 戌神ころね",
+      "published_at": "20261224",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/HB3jWlo_3Sg",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "VoflpDU_lqE",
+      "title": "#ホロドリ の #SnowZnow クリスマス曲🎄1人で踊ってみた #踊ってみた #dance #shorts #ホロライブ #hololive #vtuber #ダンス #博衣こより",
+      "channel_handle": "hakuikoyori",
+      "channel_name": "Koyori ch. 博衣こより - holoX -",
+      "published_at": "20261224",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/VoflpDU_lqE",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "zueUP8ah2Tw",
+      "title": "推したら引けない恋でした",
+      "channel_handle": "hakuikoyori",
+      "channel_name": "Koyori ch. 博衣こより - holoX -",
+      "published_at": "20261201",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/zueUP8ah2Tw",
       "status": "unreviewed",
       "note": null
     }

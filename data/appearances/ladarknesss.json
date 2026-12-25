@@ -1,6 +1,6 @@
 {
   "target": "ladarknesss",
-  "count": 1119,
+  "count": 1121,
   "appearances": [
     {
       "video_id": "MGYmEH4oVgc",
@@ -12308,6 +12308,28 @@
       "published_at": "20261218",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/V_uxdIZ1FGE",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "4osAcFQei9g",
+      "title": "友達に\"超クールな\"プレゼント🎁してみた✨#マイクラリレー2026【風真いろは/ホロライブ】",
+      "channel_handle": "kazamairoha",
+      "channel_name": "Iroha ch. 風真いろは - holoX -",
+      "published_at": "20261224",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/4osAcFQei9g",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "y05CSNAF8qY",
+      "title": "【3Dオフコラボ】#あずいろ クリスマス会🎄リアル凸待ちあり!?【ホロライブ / AZKi / 風真いろは】",
+      "channel_handle": "azki",
+      "channel_name": "AZKi Channel",
+      "published_at": "20261223",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/y05CSNAF8qY",
       "status": "unreviewed",
       "note": null
     }

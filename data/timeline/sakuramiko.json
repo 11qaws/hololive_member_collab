@@ -1,6 +1,6 @@
 {
   "target": "sakuramiko",
-  "count": 5832,
+  "count": 5835,
   "entries": [
     {
       "video_id": "QhiKqajK5OI",
@@ -51,6 +51,18 @@
       "paired_self": null
     },
     {
+      "video_id": "RNSWRjIMAWc",
+      "title": "さくらみこ |  Station Live",
+      "published_at": "20261224",
+      "url": "https://youtu.be/RNSWRjIMAWc",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/RNSWRjIMAWc/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
       "video_id": "rkNI893vDgA",
       "title": "【オフコラボ】船長の2026年のベストバイをみんなに布教!!!【ホロライブ/宝鐘マリン・さくらみこ・白銀ノエル】",
       "published_at": "20261224",
@@ -87,6 +99,18 @@
       "paired_self": null
     },
     {
+      "video_id": "zsxJdopSBQM",
+      "title": "アイドルVTuberにドキッとする瞬間10連発♡ #holocountdown2026 #年末年始はホロライブと",
+      "published_at": "20261224",
+      "url": "https://youtu.be/zsxJdopSBQM",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/zsxJdopSBQM/mqdefault.jpg",
+      "partner_handle": "hololive",
+      "partner_name": "hololive ホロライブ - VTuber Group",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
       "video_id": "ScuH1AXGn88",
       "title": "【#ホロクリスマス歌枠リレー】めりーくりすます!🎄【ホロライブ/さくらみこ】",
       "published_at": "20261223",
@@ -119,6 +143,18 @@
       "thumbnail": "https://img.youtube.com/vi/FHnnOaLcDvc/mqdefault.jpg",
       "partner_handle": "robocosan",
       "partner_name": "Roboco Ch. - ロボ子",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "h1egCu2Zq4M",
+      "title": "【#メリクリホロパーティ2026】今年もホロメンとクリスマス3Dパーティ開催!!!【ホロライブ/白上フブキ】",
+      "published_at": "20261223",
+      "url": "https://youtu.be/h1egCu2Zq4M",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/h1egCu2Zq4M/mqdefault.jpg",
+      "partner_handle": "shirakamifubuki",
+      "partner_name": "フブキCh。白上フブキ",
       "sub_entries": [],
       "paired_self": null
     },
