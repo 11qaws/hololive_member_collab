@@ -1,6 +1,6 @@
 {
   "target": "tokinosora",
-  "count": 887,
+  "count": 889,
   "appearances": [
     {
       "video_id": "lKd07PQLCLM",
@@ -9756,6 +9756,28 @@
       "published_at": "20261224",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/zsxJdopSBQM",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "Ep-m_Uet_O0",
+      "title": "Merry Go Home",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261225",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/Ep-m_Uet_O0",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "TITYRrRucw4",
+      "title": "Merry Go Home (Instrumental)",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261225",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/TITYRrRucw4",
       "status": "unreviewed",
       "note": null
     }

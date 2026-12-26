@@ -1,6 +1,6 @@
 {
   "target": "ichijouririka",
-  "count": 3015,
+  "count": 3017,
   "entries": [
     {
       "video_id": "nHXh0p-xEQd",
@@ -23,6 +23,30 @@
       "thumbnail": "https://img.youtube.com/vi/UdLwgvlJqL5/mqdefault.jpg",
       "partner_handle": "hololive",
       "partner_name": "hololive ホロライブ - VTuber Group",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "7BnSaEafcDE",
+      "title": "【らでんわかりて選手権本選】重大発表あり!最もらでんを理解しているのは誰だ!?【儒烏風亭らでん #ReGLOSS 】",
+      "published_at": "20261225",
+      "url": "https://youtu.be/7BnSaEafcDE",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/7BnSaEafcDE/mqdefault.jpg",
+      "partner_handle": "juufuuteiraden",
+      "partner_name": "Raden Ch. 儒烏風亭らでん ‐ ReGLOSS",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "SzKFdSBoXng",
+      "title": "ReGLOSS 'Gratitune'  Performance Video from AR LIVE『X-ReCHORD』",
+      "published_at": "20261225",
+      "url": "https://youtu.be/SzKFdSBoXng",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/SzKFdSBoXng/mqdefault.jpg",
+      "partner_handle": "hololivedev_is",
+      "partner_name": "hololive ReGLOSS",
       "sub_entries": [],
       "paired_self": null
     },

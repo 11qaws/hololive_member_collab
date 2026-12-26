@@ -1,6 +1,6 @@
 {
   "target": "holoen_ceciliaimmergreen",
-  "count": 848,
+  "count": 849,
   "appearances": [
     {
       "video_id": "47DiEPu8w3w",
@@ -9327,6 +9327,17 @@
       "published_at": "20261231",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/aPtoc0DEils",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "98SD-9eknWk",
+      "title": "【HEAVY RAIN】maybe the origami killer was amongus all along",
+      "channel_handle": "holoen_gigimurin",
+      "channel_name": "Gigi Murin Ch. hololive",
+      "published_at": "20261225",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/98SD-9eknWk",
       "status": "unreviewed",
       "note": null
     }

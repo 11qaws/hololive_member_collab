@@ -1,6 +1,6 @@
 {
   "target": "otonosekanade",
-  "count": 1343,
+  "count": 1346,
   "appearances": [
     {
       "video_id": "Z2gNB4B4kLY",
@@ -14772,6 +14772,39 @@
       "published_at": "20261224",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/YDzxxwDF55k",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "7BnSaEafcDE",
+      "title": "【らでんわかりて選手権本選】重大発表あり!最もらでんを理解しているのは誰だ!?【儒烏風亭らでん #ReGLOSS 】",
+      "channel_handle": "juufuuteiraden",
+      "channel_name": "Raden Ch. 儒烏風亭らでん ‐ ReGLOSS",
+      "published_at": "20261225",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/7BnSaEafcDE",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "SzKFdSBoXng",
+      "title": "ReGLOSS 'Gratitune'  Performance Video from AR LIVE『X-ReCHORD』",
+      "channel_handle": "hololivedev_is",
+      "channel_name": "hololive ReGLOSS",
+      "published_at": "20261225",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/SzKFdSBoXng",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "MD0wBdZfdQo",
+      "title": "【3Dリアル凸待ち 】クリスマス一緒に過ごしてくれる人~?🎄【#綺々羅々ヴィヴィ #hololive  #FLOWGLOW】",
+      "channel_handle": "kikirara_vivi",
+      "channel_name": "Vivi Ch. 綺々羅々ヴィヴィ - FLOW GLOW",
+      "published_at": "20261224",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/MD0wBdZfdQo",
       "status": "unreviewed",
       "note": null
     }

@@ -1,6 +1,6 @@
 {
   "target": "azki",
-  "count": 1190,
+  "count": 1193,
   "appearances": [
     {
       "video_id": "BADL5x3Ftzc",
@@ -13089,6 +13089,39 @@
       "published_at": "20261201",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/zueUP8ah2Tw",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "Ep-m_Uet_O0",
+      "title": "Merry Go Home",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261225",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/Ep-m_Uet_O0",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "TITYRrRucw4",
+      "title": "Merry Go Home (Instrumental)",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261225",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/TITYRrRucw4",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "1Lz58-RXRUk",
+      "title": "修行パートの音楽が脳内で流れるシーン #存在しない架空のアニメ #hololive #ホロライブ #anime",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261225",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/1Lz58-RXRUk",
       "status": "unreviewed",
       "note": null
     }

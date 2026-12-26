@@ -1,6 +1,6 @@
 {
   "target": "shirakamifubuki",
-  "count": 3632,
+  "count": 3634,
   "appearances": [
     {
       "video_id": "wICLEm3Og28",
@@ -39951,6 +39951,28 @@
       "published_at": "20261224",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/zsxJdopSBQM",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "BEd3OIidgsM",
+      "title": "【対談企画】わらしべ対談!ゲスト：白上フブキ【#フブみこさん】",
+      "channel_handle": "sakuramiko",
+      "channel_name": "Miko Ch. さくらみこ",
+      "published_at": "20261226",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/BEd3OIidgsM",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "MD0wBdZfdQo",
+      "title": "【3Dリアル凸待ち 】クリスマス一緒に過ごしてくれる人~?🎄【#綺々羅々ヴィヴィ #hololive  #FLOWGLOW】",
+      "channel_handle": "kikirara_vivi",
+      "channel_name": "Vivi Ch. 綺々羅々ヴィヴィ - FLOW GLOW",
+      "published_at": "20261224",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/MD0wBdZfdQo",
       "status": "unreviewed",
       "note": null
     }

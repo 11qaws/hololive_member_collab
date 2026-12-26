@@ -1,6 +1,6 @@
 {
   "target": "momosuzunene",
-  "count": 1309,
+  "count": 1310,
   "appearances": [
     {
       "video_id": "KP63-KJkjvg",
@@ -14398,6 +14398,17 @@
       "published_at": "20261224",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/zsxJdopSBQM",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "MD0wBdZfdQo",
+      "title": "【3Dリアル凸待ち 】クリスマス一緒に過ごしてくれる人~?🎄【#綺々羅々ヴィヴィ #hololive  #FLOWGLOW】",
+      "channel_handle": "kikirara_vivi",
+      "channel_name": "Vivi Ch. 綺々羅々ヴィヴィ - FLOW GLOW",
+      "published_at": "20261224",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/MD0wBdZfdQo",
       "status": "unreviewed",
       "note": null
     }

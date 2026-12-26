@@ -1,6 +1,6 @@
 {
   "target": "juufuuteiraden",
-  "count": 995,
+  "count": 998,
   "appearances": [
     {
       "video_id": "azxyUy7t_gw",
@@ -10944,6 +10944,39 @@
       "published_at": "20261224",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/YDzxxwDF55k",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "5OZePJc8N8w",
+      "title": "#OHTORA ( @OHTORA  )さん と一緒に #Gratitune 踊ってみた✨  #ReGLOSS #ReGLOSS_ARLIVE #儒烏風亭らでん #轟はじめ #VTuber",
+      "channel_handle": "hololivedev_is",
+      "channel_name": "hololive ReGLOSS",
+      "published_at": "20261225",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/5OZePJc8N8w",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "SzKFdSBoXng",
+      "title": "ReGLOSS 'Gratitune'  Performance Video from AR LIVE『X-ReCHORD』",
+      "channel_handle": "hololivedev_is",
+      "channel_name": "hololive ReGLOSS",
+      "published_at": "20261225",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/SzKFdSBoXng",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "MD0wBdZfdQo",
+      "title": "【3Dリアル凸待ち 】クリスマス一緒に過ごしてくれる人~?🎄【#綺々羅々ヴィヴィ #hololive  #FLOWGLOW】",
+      "channel_handle": "kikirara_vivi",
+      "channel_name": "Vivi Ch. 綺々羅々ヴィヴィ - FLOW GLOW",
+      "published_at": "20261224",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/MD0wBdZfdQo",
       "status": "unreviewed",
       "note": null
     }

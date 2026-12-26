@@ -1,6 +1,6 @@
 {
   "target": "koganei_niko",
-  "count": 961,
+  "count": 962,
   "appearances": [
     {
       "video_id": "BADL5x3Ftzc",
@@ -10570,6 +10570,17 @@
       "published_at": "20261231",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/jdUt72moisa",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "vYb4_Cu-Pqc",
+      "title": "果たして2人のナルシストしりとりは成功するのか…@KoganeiNiko #vtuber #hololive #shorts",
+      "channel_handle": "isakiriona",
+      "channel_name": "Riona Ch. 響咲リオナ - FLOW GLOW",
+      "published_at": "20261225",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/vYb4_Cu-Pqc",
       "status": "unreviewed",
       "note": null
     }
