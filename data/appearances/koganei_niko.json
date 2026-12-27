@@ -1,6 +1,6 @@
 {
   "target": "koganei_niko",
-  "count": 962,
+  "count": 963,
   "appearances": [
     {
       "video_id": "BADL5x3Ftzc",
@@ -10581,6 +10581,17 @@
       "published_at": "20261225",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/vYb4_Cu-Pqc",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "khmiPFWoNT0",
+      "title": "ちびニコたんと…@KoganeiNiko #vtuber #hololive #shorts",
+      "channel_handle": "isakiriona",
+      "channel_name": "Riona Ch. 響咲リオナ - FLOW GLOW",
+      "published_at": "20261226",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/khmiPFWoNT0",
       "status": "unreviewed",
       "note": null
     }

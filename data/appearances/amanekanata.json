@@ -1,6 +1,6 @@
 {
   "target": "amanekanata",
-  "count": 1334,
+  "count": 1335,
   "appearances": [
     {
       "video_id": "c5qJc8ArTUo",
@@ -14673,6 +14673,17 @@
       "published_at": "20200830",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/J0cMTULJSks",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "nJm5yr_f5Qs",
+      "title": "僕らは今のなかで / 戌神ころね × 天音かなた(cover)",
+      "channel_handle": "inugamikorone",
+      "channel_name": "Korone Ch. 戌神ころね",
+      "published_at": "20261226",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/nJm5yr_f5Qs",
       "status": "unreviewed",
       "note": null
     }

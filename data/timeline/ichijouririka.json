@@ -1,6 +1,6 @@
 {
   "target": "ichijouririka",
-  "count": 3017,
+  "count": 3020,
   "entries": [
     {
       "video_id": "nHXh0p-xEQd",
@@ -23,6 +23,42 @@
       "thumbnail": "https://img.youtube.com/vi/UdLwgvlJqL5/mqdefault.jpg",
       "partner_handle": "hololive",
       "partner_name": "hololive ホロライブ - VTuber Group",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "ZaLGI4HcmFI",
+      "title": "【⁠#ホロドリ】にこりり大爆発!!!!!!【一条莉々華/hololive ReGLOSS】",
+      "published_at": "20261227",
+      "url": "https://youtu.be/ZaLGI4HcmFI",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/ZaLGI4HcmFI/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "KUiaA3pIwXQ",
+      "title": "【ホラゲー】バケモノ勝負とカチコミますか。ハイシン -Haishin-【一条莉々華/hololive ReGLOSS】",
+      "published_at": "20261226",
+      "url": "https://youtu.be/KUiaA3pIwXQ",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/KUiaA3pIwXQ/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "elSwKDbUkN4",
+      "title": "#OHTORA (@OHTORA )さん と一緒に #Gratitune 踊ってみた✨  #ReGLOSS #ReGLOSS_ARLIVE #音乃瀬奏 #一条莉々華 #VTuber",
+      "published_at": "20261226",
+      "url": "https://youtu.be/elSwKDbUkN4",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/elSwKDbUkN4/mqdefault.jpg",
+      "partner_handle": "hololivedev_is",
+      "partner_name": "hololive ReGLOSS",
       "sub_entries": [],
       "paired_self": null
     },
@@ -75,6 +111,18 @@
       "paired_self": null
     },
     {
+      "video_id": "sniwe2J1m7w",
+      "title": "盛り上がってるかあああ~~!!【#ホロクリスマス歌枠リレー】 #一条莉々華",
+      "published_at": "20261224",
+      "url": "https://youtu.be/sniwe2J1m7w",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/sniwe2J1m7w/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
       "video_id": "v8xPKljwh4o",
       "title": "🎄Christmas Karaoke Relay🎶🎅",
       "published_at": "20261224",
@@ -83,18 +131,6 @@
       "thumbnail": "https://img.youtube.com/vi/v8xPKljwh4o/mqdefault.jpg",
       "partner_handle": "isakiriona",
       "partner_name": "Riona Ch. 響咲リオナ - FLOW GLOW",
-      "sub_entries": [],
-      "paired_self": null
-    },
-    {
-      "video_id": "sniwe2J1m7w",
-      "title": "盛り上がってるかあああ~~!!【#ホロクリスマス歌枠リレー】 #一条莉々華",
-      "published_at": "20261223",
-      "url": "https://youtu.be/sniwe2J1m7w",
-      "entry_type": "stream",
-      "thumbnail": "https://img.youtube.com/vi/sniwe2J1m7w/mqdefault.jpg",
-      "partner_handle": "",
-      "partner_name": "",
       "sub_entries": [],
       "paired_self": null
     },

@@ -1,6 +1,6 @@
 {
   "target": "kosekibijou",
-  "count": 1606,
+  "count": 1610,
   "appearances": [
     {
       "video_id": "b0h8kilUBQk",
@@ -17665,6 +17665,50 @@
       "published_at": "20261226",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/29UDJci0nEI",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "EzRiO3FRqZM",
+      "title": "[New Audio Drama] You're human, right? | Children of the False Garden #holoAdvent",
+      "channel_handle": "hololiveenglish",
+      "channel_name": "hololive English",
+      "published_at": "20261227",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/EzRiO3FRqZM",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "v58q8W_rFUw",
+      "title": "【PHASMOPHOBIA】it sure is spooky how much we love advent 🐾  #holoAdvent 【FUWAWA SOLO】",
+      "channel_handle": "fuwawa_abyssgard",
+      "channel_name": "FUWAMOCO Ch. hololive",
+      "published_at": "20261226",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/v58q8W_rFUw",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "XFoXr7U1lm4",
+      "title": "There's a cabin in the woods and things happen to cabins in the woods 【Phasmophobia】",
+      "channel_handle": "shiorinovella",
+      "channel_name": "Shiori Novella Ch. hololive",
+      "published_at": "20261226",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/XFoXr7U1lm4",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "aqIseuEoqQ4",
+      "title": "Suddenly, there was an Advent ghost! | Phasmophobia",
+      "channel_handle": "nerissaravencroft",
+      "channel_name": "Nerissa Ravencroft Ch. hololive",
+      "published_at": "20261226",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/aqIseuEoqQ4",
       "status": "unreviewed",
       "note": null
     }

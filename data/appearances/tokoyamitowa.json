@@ -1,6 +1,6 @@
 {
   "target": "tokoyamitowa",
-  "count": 1748,
+  "count": 1749,
   "appearances": [
     {
       "video_id": "zRfugM7ZT4M",
@@ -19227,6 +19227,17 @@
       "published_at": "20261224",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/MD0wBdZfdQo",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "ylp_EXTOQZM",
+      "title": "【 Moona Learning! 】Words Around Recording Booth!【 iofi / hololive】",
+      "channel_handle": "airaniiofifteen",
+      "channel_name": "Airani Iofifteen Channel hololive",
+      "published_at": "20261226",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/ylp_EXTOQZM",
       "status": "unreviewed",
       "note": null
     }

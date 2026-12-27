@@ -1,6 +1,6 @@
 {
   "target": "robocosan",
-  "count": 1401,
+  "count": 1402,
   "appearances": [
     {
       "video_id": "HFxJG_uIOd8",
@@ -15410,6 +15410,17 @@
       "published_at": "20261225",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/TITYRrRucw4",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "NEBApr1VhYU",
+      "title": "【ホロじゃん】今年最後のガチャだあああああ【水宮枢/ホロライブ】",
+      "channel_handle": "mizumiya_su",
+      "channel_name": "Su Ch. 水宮枢 - FLOW GLOW",
+      "published_at": "20261225",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/NEBApr1VhYU",
       "status": "unreviewed",
       "note": null
     }

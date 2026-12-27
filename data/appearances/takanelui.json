@@ -1,6 +1,6 @@
 {
   "target": "takanelui",
-  "count": 1566,
+  "count": 1567,
   "appearances": [
     {
       "video_id": "zbaD2v5FtvQ",
@@ -17225,6 +17225,17 @@
       "published_at": "20261224",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/v8xPKljwh4o",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "bpGghcuWkPs",
+      "title": "【競馬/ホープフルS】有馬直前!!勝癖つけてこ!!!!いくぞおおおおお!!!!!【#輪堂千速 / #hololive #FLOWGLOW 】【#輪堂千速 / #hololive #FLOWGLOW 】",
+      "channel_handle": "rindo_chihaya",
+      "channel_name": "Chihaya Ch. 輪堂 千速 - FLOW GLOW",
+      "published_at": "20261226",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/bpGghcuWkPs",
       "status": "unreviewed",
       "note": null
     }

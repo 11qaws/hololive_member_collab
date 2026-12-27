@@ -1,6 +1,6 @@
 {
   "target": "takanelui",
-  "count": 4204,
+  "count": 4205,
   "entries": [
     {
       "video_id": "5yM0sRU5Oz-",
@@ -63,6 +63,18 @@
       "paired_self": null
     },
     {
+      "video_id": "bpGghcuWkPs",
+      "title": "【競馬/ホープフルS】有馬直前!!勝癖つけてこ!!!!いくぞおおおおお!!!!!【#輪堂千速 / #hololive #FLOWGLOW 】【#輪堂千速 / #hololive #FLOWGLOW 】",
+      "published_at": "20261226",
+      "url": "https://youtu.be/bpGghcuWkPs",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/bpGghcuWkPs/mqdefault.jpg",
+      "partner_handle": "rindo_chihaya",
+      "partner_name": "Chihaya Ch. 輪堂 千速 - FLOW GLOW",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
       "video_id": "U-WQ7xHVVtE",
       "title": "【 中山大障害&ホープフルS 】有馬記念直前の運試し!絶対勝つぞ!!!【鷹嶺ルイ/ホロライブ】",
       "published_at": "20261225",
@@ -87,21 +99,9 @@
       "paired_self": null
     },
     {
-      "video_id": "v8xPKljwh4o",
-      "title": "🎄Christmas Karaoke Relay🎶🎅",
-      "published_at": "20261224",
-      "url": "https://youtu.be/v8xPKljwh4o",
-      "entry_type": "collab",
-      "thumbnail": "https://img.youtube.com/vi/v8xPKljwh4o/mqdefault.jpg",
-      "partner_handle": "isakiriona",
-      "partner_name": "Riona Ch. 響咲リオナ - FLOW GLOW",
-      "sub_entries": [],
-      "paired_self": null
-    },
-    {
       "video_id": "RSJ8h-RVnNw",
       "title": "【 #ホロクリスマス歌枠リレー 】ソロライブのあの曲歌うZE☆【鷹嶺ルイ/ホロライブ】",
-      "published_at": "20261223",
+      "published_at": "20261224",
       "url": "https://youtu.be/RSJ8h-RVnNw",
       "entry_type": "stream",
       "thumbnail": "https://img.youtube.com/vi/RSJ8h-RVnNw/mqdefault.jpg",
@@ -113,12 +113,24 @@
     {
       "video_id": "L5O0ga9I7OY",
       "title": "【 同時視聴 】2026有馬記念 公開枠順抽選会みるぞ~!!!【鷹嶺ルイ/ホロライブ】",
-      "published_at": "20261223",
+      "published_at": "20261224",
       "url": "https://youtu.be/L5O0ga9I7OY",
       "entry_type": "stream",
       "thumbnail": "https://img.youtube.com/vi/L5O0ga9I7OY/mqdefault.jpg",
       "partner_handle": "",
       "partner_name": "",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "v8xPKljwh4o",
+      "title": "🎄Christmas Karaoke Relay🎶🎅",
+      "published_at": "20261224",
+      "url": "https://youtu.be/v8xPKljwh4o",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/v8xPKljwh4o/mqdefault.jpg",
+      "partner_handle": "isakiriona",
+      "partner_name": "Riona Ch. 響咲リオナ - FLOW GLOW",
       "sub_entries": [],
       "paired_self": null
     },

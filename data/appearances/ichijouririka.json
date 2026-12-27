@@ -1,6 +1,6 @@
 {
   "target": "ichijouririka",
-  "count": 1567,
+  "count": 1568,
   "appearances": [
     {
       "video_id": "RGlLewvi5i4",
@@ -17236,6 +17236,17 @@
       "published_at": "20261225",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/SzKFdSBoXng",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "elSwKDbUkN4",
+      "title": "#OHTORA (@OHTORA )さん と一緒に #Gratitune 踊ってみた✨  #ReGLOSS #ReGLOSS_ARLIVE #音乃瀬奏 #一条莉々華 #VTuber",
+      "channel_handle": "hololivedev_is",
+      "channel_name": "hololive ReGLOSS",
+      "published_at": "20261226",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/elSwKDbUkN4",
       "status": "unreviewed",
       "note": null
     }
