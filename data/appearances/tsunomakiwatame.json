@@ -1,6 +1,6 @@
 {
   "target": "tsunomakiwatame",
-  "count": 1915,
+  "count": 1916,
   "appearances": [
     {
       "video_id": "C58svASFnvI",
@@ -21064,6 +21064,17 @@
       "published_at": "20261224",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/v8xPKljwh4o",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "7zvsgGapUyk",
+      "title": "【holo Out, holo In 2026】Settling the score! Team Lui vs. Team Towa: The Great holo Park Battle",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261231",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/7zvsgGapUyk",
       "status": "unreviewed",
       "note": null
     }

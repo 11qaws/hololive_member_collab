@@ -1,6 +1,6 @@
 {
   "target": "shiroganenoel",
-  "count": 1873,
+  "count": 1874,
   "appearances": [
     {
       "video_id": "BADL5x3Ftzc",
@@ -20602,6 +20602,17 @@
       "published_at": "20261216",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/3-yypQBZ5bU",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "7zvsgGapUyk",
+      "title": "【holo Out, holo In 2026】Settling the score! Team Lui vs. Team Towa: The Great holo Park Battle",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261231",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/7zvsgGapUyk",
       "status": "unreviewed",
       "note": null
     }

@@ -1,6 +1,6 @@
 {
   "target": "takanelui",
-  "count": 1567,
+  "count": 1571,
   "appearances": [
     {
       "video_id": "zbaD2v5FtvQ",
@@ -17236,6 +17236,50 @@
       "published_at": "20261226",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/bpGghcuWkPs",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "7zvsgGapUyk",
+      "title": "【holo Out, holo In 2026】Settling the score! Team Lui vs. Team Towa: The Great holo Park Battle",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261231",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/7zvsgGapUyk",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "cAhG0C9GNK0",
+      "title": "【アニメ】アニメの世界に行こうとするやつ【化物語】",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261227",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/cAhG0C9GNK0",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "PWUsSmafuTY",
+      "title": "【有馬記念】夢に始まり、夢で締めくくる。【尾丸ポルカ/ホロライブ】",
+      "channel_handle": "omarupolka",
+      "channel_name": "Polka Ch. 尾丸ポルカ",
+      "published_at": "20261227",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/PWUsSmafuTY",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "NQDd5D2dVIo",
+      "title": "【競馬/有馬記念】遂に!!!有馬きた!!!!!貯金解放!!!!!!【#輪堂千速 / #hololive #FLOWGLOW 】【#輪堂千速 / #hololive #FLOWGLOW 】",
+      "channel_handle": "rindo_chihaya",
+      "channel_name": "Chihaya Ch. 輪堂 千速 - FLOW GLOW",
+      "published_at": "20261227",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/NQDd5D2dVIo",
       "status": "unreviewed",
       "note": null
     }

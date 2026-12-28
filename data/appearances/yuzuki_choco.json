@@ -1,6 +1,6 @@
 {
   "target": "yuzuki_choco",
-  "count": 1097,
+  "count": 1098,
   "appearances": [
     {
       "video_id": "QpYSkEMJeTM",
@@ -12066,6 +12066,17 @@
       "published_at": "20261221",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/lcLfZ5JaCK8",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "7zvsgGapUyk",
+      "title": "【holo Out, holo In 2026】Settling the score! Team Lui vs. Team Towa: The Great holo Park Battle",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261231",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/7zvsgGapUyk",
       "status": "unreviewed",
       "note": null
     }

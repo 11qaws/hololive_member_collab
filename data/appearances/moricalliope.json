@@ -1,6 +1,6 @@
 {
   "target": "moricalliope",
-  "count": 1561,
+  "count": 1562,
   "appearances": [
     {
       "video_id": "b0h8kilUBQk",
@@ -17170,6 +17170,17 @@
       "published_at": "20261222",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/Q7_RnzfQEXQ",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "kZwjt0axSQu",
+      "title": "【holo Out, holo In 2026】The Adults' One More Round Grand Prix",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261231",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/kZwjt0axSQu",
       "status": "unreviewed",
       "note": null
     }

@@ -1,6 +1,6 @@
 {
   "target": "kureijiollie",
-  "count": 1532,
+  "count": 1533,
   "appearances": [
     {
       "video_id": "VJXXXW8aKX4",
@@ -16851,6 +16851,17 @@
       "published_at": "20261210",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/PtF1IqMSMVI",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "OAON9AIGCr4",
+      "title": "【#ホロ鉄千】チーム対抗鉄千🔥~年の瀬に鉄を掘る人達~【風真いろは/ホロライブ】",
+      "channel_handle": "kazamairoha",
+      "channel_name": "Iroha ch. 風真いろは - holoX -",
+      "published_at": "20261227",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/OAON9AIGCr4",
       "status": "unreviewed",
       "note": null
     }

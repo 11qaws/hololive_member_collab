@@ -1,6 +1,6 @@
 {
   "target": "juufuuteiraden",
-  "count": 998,
+  "count": 1000,
   "appearances": [
     {
       "video_id": "azxyUy7t_gw",
@@ -10977,6 +10977,28 @@
       "published_at": "20261224",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/MD0wBdZfdQo",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "kZwjt0axSQu",
+      "title": "【holo Out, holo In 2026】The Adults' One More Round Grand Prix",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261231",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/kZwjt0axSQu",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "n3N5CF8dItw",
+      "title": "#ReGLOSS_ARLIVE での #Gratitune ✨ Performance Video公開中👀 #ReGLOSS #VTuber #Shorts",
+      "channel_handle": "hololivedev_is",
+      "channel_name": "hololive ReGLOSS",
+      "published_at": "20261227",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/n3N5CF8dItw",
       "status": "unreviewed",
       "note": null
     }

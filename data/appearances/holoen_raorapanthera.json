@@ -1,6 +1,6 @@
 {
   "target": "holoen_raorapanthera",
-  "count": 864,
+  "count": 865,
   "appearances": [
     {
       "video_id": "47DiEPu8w3w",
@@ -9503,6 +9503,17 @@
       "published_at": "20261222",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/Q7_RnzfQEXQ",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "9dhfcbj6Bcs",
+      "title": "【手書き】 ダイナソー!うしろ!ダイナソー!!! #vtuber #hololive #animation",
+      "channel_handle": "mizumiya_su",
+      "channel_name": "Su Ch. 水宮枢 - FLOW GLOW",
+      "published_at": "20261228",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/9dhfcbj6Bcs",
       "status": "unreviewed",
       "note": null
     }

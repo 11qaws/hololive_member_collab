@@ -1,6 +1,6 @@
 {
   "target": "holoen_ceciliaimmergreen",
-  "count": 1404,
+  "count": 1406,
   "entries": [
     {
       "video_id": "oq62Hmf6VCU",
@@ -47,6 +47,30 @@
       "thumbnail": "https://img.youtube.com/vi/aPtoc0DEils/mqdefault.jpg",
       "partner_handle": "hololive",
       "partner_name": "hololive ホロライブ - VTuber Group",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "KPt4WQdgTEs",
+      "title": "【CHRISTMAS WATCHALONG】I have never seen this movie! (Nightmare Before Christmas)",
+      "published_at": "20261227",
+      "url": "https://youtu.be/KPt4WQdgTEs",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/KPt4WQdgTEs/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "EFv50c3M96A",
+      "title": "The Lark in the Clear Air - members only【VIOLIN VERSION】",
+      "published_at": "20261227",
+      "url": "https://youtu.be/EFv50c3M96A",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/EFv50c3M96A/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
       "sub_entries": [],
       "paired_self": null
     },

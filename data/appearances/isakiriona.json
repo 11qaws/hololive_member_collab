@@ -1,6 +1,6 @@
 {
   "target": "isakiriona",
-  "count": 1362,
+  "count": 1364,
   "appearances": [
     {
       "video_id": "KP63-KJkjvg",
@@ -14981,6 +14981,28 @@
       "published_at": "20261224",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/MD0wBdZfdQo",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "7zvsgGapUyk",
+      "title": "【holo Out, holo In 2026】Settling the score! Team Lui vs. Team Towa: The Great holo Park Battle",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261231",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/7zvsgGapUyk",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "OAON9AIGCr4",
+      "title": "【#ホロ鉄千】チーム対抗鉄千🔥~年の瀬に鉄を掘る人達~【風真いろは/ホロライブ】",
+      "channel_handle": "kazamairoha",
+      "channel_name": "Iroha ch. 風真いろは - holoX -",
+      "published_at": "20261227",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/OAON9AIGCr4",
       "status": "unreviewed",
       "note": null
     }

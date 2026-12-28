@@ -1,6 +1,6 @@
 {
   "target": "ninomaeinanis",
-  "count": 1208,
+  "count": 1210,
   "appearances": [
     {
       "video_id": "b0h8kilUBQk",
@@ -13287,6 +13287,28 @@
       "published_at": "20261231",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/aPtoc0DEils",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "OAON9AIGCr4",
+      "title": "【#ホロ鉄千】チーム対抗鉄千🔥~年の瀬に鉄を掘る人達~【風真いろは/ホロライブ】",
+      "channel_handle": "kazamairoha",
+      "channel_name": "Iroha ch. 風真いろは - holoX -",
+      "published_at": "20261227",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/OAON9AIGCr4",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "7LjqpPH274o",
+      "title": "【MINECRAFT - TETSUSEN/鉄千】 DIGGING FOR A 1000 IRON!!! 【#ホロ鉄千】",
+      "channel_handle": "kureijiollie",
+      "channel_name": "Kureiji Ollie Ch. hololive",
+      "published_at": "20261224",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/7LjqpPH274o",
       "status": "unreviewed",
       "note": null
     }

@@ -1,6 +1,6 @@
 {
   "target": "ichijouririka",
-  "count": 1568,
+  "count": 1573,
   "appearances": [
     {
       "video_id": "RGlLewvi5i4",
@@ -17247,6 +17247,61 @@
       "published_at": "20261226",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/elSwKDbUkN4",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "kZwjt0axSQu",
+      "title": "【holo Out, holo In 2026】The Adults' One More Round Grand Prix",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261231",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/kZwjt0axSQu",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "Sd0hFVmL3Qz",
+      "title": "【holo Out, holo In 2026】hololive Mystery Kitchen ~Conquer the Fill-in-the-Blank Recipe!~",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261231",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/Sd0hFVmL3Qz",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "OAON9AIGCr4",
+      "title": "【#ホロ鉄千】チーム対抗鉄千🔥~年の瀬に鉄を掘る人達~【風真いろは/ホロライブ】",
+      "channel_handle": "kazamairoha",
+      "channel_name": "Iroha ch. 風真いろは - holoX -",
+      "published_at": "20261227",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/OAON9AIGCr4",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "ypJBDDlh6AM",
+      "title": "【新ボイス】今年も来年も、ずーっとあなたと!",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261225",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/ypJBDDlh6AM",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "n3N5CF8dItw",
+      "title": "#ReGLOSS_ARLIVE での #Gratitune ✨ Performance Video公開中👀 #ReGLOSS #VTuber #Shorts",
+      "channel_handle": "hololivedev_is",
+      "channel_name": "hololive ReGLOSS",
+      "published_at": "20261227",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/n3N5CF8dItw",
       "status": "unreviewed",
       "note": null
     }

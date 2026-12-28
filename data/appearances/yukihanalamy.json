@@ -1,6 +1,6 @@
 {
   "target": "yukihanalamy",
-  "count": 1444,
+  "count": 1445,
   "appearances": [
     {
       "video_id": "aVnsgjemlxz",
@@ -15883,6 +15883,17 @@
       "published_at": "20261201",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/zueUP8ah2Tw",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "R0ajl2zWLJN",
+      "title": "【holo Out, holo In 2026】Learn from Your Senpai! hololive Streaming Manual ~Newbie Training Edition~",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261231",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/R0ajl2zWLJN",
       "status": "unreviewed",
       "note": null
     }

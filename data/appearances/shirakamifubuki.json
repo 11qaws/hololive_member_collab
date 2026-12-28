@@ -1,6 +1,6 @@
 {
   "target": "shirakamifubuki",
-  "count": 3634,
+  "count": 3637,
   "appearances": [
     {
       "video_id": "wICLEm3Og28",
@@ -39973,6 +39973,39 @@
       "published_at": "20261224",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/MD0wBdZfdQo",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "MRRUQV69R6p",
+      "title": "【holo Out, holo In 2026】AyaFubuMi's Must-Watch Holiday Anime Picks!",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261231",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/MRRUQV69R6p",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "OAON9AIGCr4",
+      "title": "【#ホロ鉄千】チーム対抗鉄千🔥~年の瀬に鉄を掘る人達~【風真いろは/ホロライブ】",
+      "channel_handle": "kazamairoha",
+      "channel_name": "Iroha ch. 風真いろは - holoX -",
+      "published_at": "20261227",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/OAON9AIGCr4",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "PMkroS8jvhc",
+      "title": "【3D】白上フブキをわからせ隊☆!!!!!!!!!!!!!!!【ホロライブ/さくらみこ/大神ミオ/白上フブキ/星街すいせい】",
+      "channel_handle": "sakuramiko",
+      "channel_name": "Miko Ch. さくらみこ",
+      "published_at": "20261227",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/PMkroS8jvhc",
       "status": "unreviewed",
       "note": null
     }

@@ -1,6 +1,6 @@
 {
   "target": "hakosbaelz",
-  "count": 1342,
+  "count": 1344,
   "appearances": [
     {
       "video_id": "b0h8kilUBQk",
@@ -14761,6 +14761,28 @@
       "published_at": "20261224",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/v8xPKljwh4o",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "kZwjt0axSQu",
+      "title": "【holo Out, holo In 2026】The Adults' One More Round Grand Prix",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261231",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/kZwjt0axSQu",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "OAON9AIGCr4",
+      "title": "【#ホロ鉄千】チーム対抗鉄千🔥~年の瀬に鉄を掘る人達~【風真いろは/ホロライブ】",
+      "channel_handle": "kazamairoha",
+      "channel_name": "Iroha ch. 風真いろは - holoX -",
+      "published_at": "20261227",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/OAON9AIGCr4",
       "status": "unreviewed",
       "note": null
     }

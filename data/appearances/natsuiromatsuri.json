@@ -1,6 +1,6 @@
 {
   "target": "natsuiromatsuri",
-  "count": 1594,
+  "count": 1595,
   "appearances": [
     {
       "video_id": "h7XYjbvnoHc",
@@ -17533,6 +17533,17 @@
       "published_at": "20261224",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/zsxJdopSBQM",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "kZwjt0axSQu",
+      "title": "【holo Out, holo In 2026】The Adults' One More Round Grand Prix",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261231",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/kZwjt0axSQu",
       "status": "unreviewed",
       "note": null
     }

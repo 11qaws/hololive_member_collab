@@ -1,6 +1,6 @@
 {
   "target": "pavoliareine",
-  "count": 1056,
+  "count": 1057,
   "appearances": [
     {
       "video_id": "XqtmxbIUVAs",
@@ -11615,6 +11615,17 @@
       "published_at": "20261224",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/C5E3kxfmNjA",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "HaeeO8awX6k",
+      "title": "【Big Walk】Taking a (Beeg) Walk With the Girls 今日は歩くぞー!【hololive holoro | Anya】",
+      "channel_handle": "aniamelfissa",
+      "channel_name": "Anya Melfissa Ch. hololive",
+      "published_at": "20261227",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/HaeeO8awX6k",
       "status": "unreviewed",
       "note": null
     }

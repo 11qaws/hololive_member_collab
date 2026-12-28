@@ -1,6 +1,6 @@
 {
   "target": "kikirara_vivi",
-  "count": 1464,
+  "count": 1467,
   "appearances": [
     {
       "video_id": "Mj0dkQj0AHU",
@@ -16103,6 +16103,39 @@
       "published_at": "20261224",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/zsxJdopSBQM",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "kZwjt0axSQu",
+      "title": "【holo Out, holo In 2026】The Adults' One More Round Grand Prix",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261231",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/kZwjt0axSQu",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "_JLxKF83S-s",
+      "title": "【 #煩悩マシュマロ2026 】今年は新人ちゃんをゲストに迎えて!!煩悩108個供養!!【 ホロライブ / 宝鐘マリン・猫又おかゆ・綺々羅々ヴィヴィ・百灯キョーコ 】",
+      "channel_handle": "nekomataokayu",
+      "channel_name": "Okayu Ch. 猫又おかゆ",
+      "published_at": "20261227",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/_JLxKF83S-s",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "ypJBDDlh6AM",
+      "title": "【新ボイス】今年も来年も、ずーっとあなたと!",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261225",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/ypJBDDlh6AM",
       "status": "unreviewed",
       "note": null
     }

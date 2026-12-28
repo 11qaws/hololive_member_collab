@@ -1,6 +1,6 @@
 {
   "target": "hoshimachisuisei",
-  "count": 1533,
+  "count": 1534,
   "appearances": [
     {
       "video_id": "2qwcnPaszhA",
@@ -16862,6 +16862,17 @@
       "published_at": "20261225",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/TITYRrRucw4",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "PMkroS8jvhc",
+      "title": "【3D】白上フブキをわからせ隊☆!!!!!!!!!!!!!!!【ホロライブ/さくらみこ/大神ミオ/白上フブキ/星街すいせい】",
+      "channel_handle": "sakuramiko",
+      "channel_name": "Miko Ch. さくらみこ",
+      "published_at": "20261227",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/PMkroS8jvhc",
       "status": "unreviewed",
       "note": null
     }

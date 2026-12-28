@@ -1,6 +1,6 @@
 {
   "target": "omarupolka",
-  "count": 2046,
+  "count": 2050,
   "appearances": [
     {
       "video_id": "aVnsgjemlxz",
@@ -22505,6 +22505,50 @@
       "published_at": "20261226",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/4PqevUCKY1k",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "Sd0hFVmL3Qz",
+      "title": "【holo Out, holo In 2026】hololive Mystery Kitchen ~Conquer the Fill-in-the-Blank Recipe!~",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261231",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/Sd0hFVmL3Qz",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "ypJBDDlh6AM",
+      "title": "【新ボイス】今年も来年も、ずーっとあなたと!",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261225",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/ypJBDDlh6AM",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "PiTquChowZM",
+      "title": "【 有馬記念 】今年1番の大勝負…。大勝ちしますよ🎯【鷹嶺ルイ/ホロライブ】",
+      "channel_handle": "takanelui",
+      "channel_name": "Lui ch. 鷹嶺ルイ - holoX -",
+      "published_at": "20261226",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/PiTquChowZM",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "NQDd5D2dVIo",
+      "title": "【競馬/有馬記念】遂に!!!有馬きた!!!!!貯金解放!!!!!!【#輪堂千速 / #hololive #FLOWGLOW 】【#輪堂千速 / #hololive #FLOWGLOW 】",
+      "channel_handle": "rindo_chihaya",
+      "channel_name": "Chihaya Ch. 輪堂 千速 - FLOW GLOW",
+      "published_at": "20261227",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/NQDd5D2dVIo",
       "status": "unreviewed",
       "note": null
     }

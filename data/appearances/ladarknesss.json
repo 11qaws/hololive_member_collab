@@ -1,6 +1,6 @@
 {
   "target": "ladarknesss",
-  "count": 1121,
+  "count": 1122,
   "appearances": [
     {
       "video_id": "MGYmEH4oVgc",
@@ -12330,6 +12330,17 @@
       "published_at": "20261223",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/y05CSNAF8qY",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "cAhG0C9GNK0",
+      "title": "【アニメ】アニメの世界に行こうとするやつ【化物語】",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261227",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/cAhG0C9GNK0",
       "status": "unreviewed",
       "note": null
     }
