@@ -1,6 +1,6 @@
 {
   "target": "tsunomakiwatame",
-  "count": 1916,
+  "count": 1917,
   "appearances": [
     {
       "video_id": "C58svASFnvI",
@@ -21075,6 +21075,17 @@
       "published_at": "20261231",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/7zvsgGapUyk",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "pEDkqNEZUgs",
+      "title": "【因果応報】トリックアートのドッキリ仕掛けてみた!#角巻わためはまだ言えない #真似しないでね #hololive #ホロライブ",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261228",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/pEDkqNEZUgs",
       "status": "unreviewed",
       "note": null
     }

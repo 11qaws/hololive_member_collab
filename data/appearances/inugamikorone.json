@@ -1,6 +1,6 @@
 {
   "target": "inugamikorone",
-  "count": 1184,
+  "count": 1185,
   "appearances": [
     {
       "video_id": "iMqmBxo-Esw",
@@ -13023,6 +13023,17 @@
       "published_at": "20261220",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/7YMz-3W2HVs",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "AO642IAiDb4",
+      "title": "【】みんなで楽しい3Dすごろく!【ホロライブ/大空スバル】",
+      "channel_handle": "oozora_subaru",
+      "channel_name": "Subaru Ch. 大空スバル",
+      "published_at": "20261228",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/AO642IAiDb4",
       "status": "unreviewed",
       "note": null
     }

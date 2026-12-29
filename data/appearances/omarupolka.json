@@ -1,6 +1,6 @@
 {
   "target": "omarupolka",
-  "count": 2050,
+  "count": 2052,
   "appearances": [
     {
       "video_id": "aVnsgjemlxz",
@@ -22549,6 +22549,28 @@
       "published_at": "20261227",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/NQDd5D2dVIo",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "OkGRwxRKTaM",
+      "title": "【 #運試しポカジャン杯 】2026年最後に一番運が良く、豪華景品を手にするのは誰だ⁉️【博衣こよりほか/ホロライブ】",
+      "channel_handle": "hakuikoyori",
+      "channel_name": "Koyori ch. 博衣こより - holoX -",
+      "published_at": "20261228",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/OkGRwxRKTaM",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "pEDkqNEZUgs",
+      "title": "【因果応報】トリックアートのドッキリ仕掛けてみた!#角巻わためはまだ言えない #真似しないでね #hololive #ホロライブ",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261228",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/pEDkqNEZUgs",
       "status": "unreviewed",
       "note": null
     }

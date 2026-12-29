@@ -1,6 +1,6 @@
 {
   "target": "sakuramiko",
-  "count": 2507,
+  "count": 2508,
   "appearances": [
     {
       "video_id": "gxCeSioT-W8",
@@ -27576,6 +27576,17 @@
       "published_at": "20261231",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/7zvsgGapUyk",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "AO642IAiDb4",
+      "title": "【】みんなで楽しい3Dすごろく!【ホロライブ/大空スバル】",
+      "channel_handle": "oozora_subaru",
+      "channel_name": "Subaru Ch. 大空スバル",
+      "published_at": "20261228",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/AO642IAiDb4",
       "status": "unreviewed",
       "note": null
     }

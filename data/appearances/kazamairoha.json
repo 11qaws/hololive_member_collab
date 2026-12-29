@@ -1,6 +1,6 @@
 {
   "target": "kazamairoha",
-  "count": 1131,
+  "count": 1132,
   "appearances": [
     {
       "video_id": "h0jykfxgmj0",
@@ -12440,6 +12440,17 @@
       "published_at": "20261227",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/cAhG0C9GNK0",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "TMDk6YEYD2g",
+      "title": "【鉄千】鉄を1000個集めたら美味しいものが食べられるんですよね?【一条莉々華/hololive ReGLOSS】",
+      "channel_handle": "ichijouririka",
+      "channel_name": "Ririka Ch. 一条莉々華 ‐ ReGLOSS",
+      "published_at": "20261228",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/TMDk6YEYD2g",
       "status": "unreviewed",
       "note": null
     }

@@ -1,6 +1,6 @@
 {
   "target": "nerissaravencroft",
-  "count": 1175,
+  "count": 1179,
   "appearances": [
     {
       "video_id": "TB1o1nprSGI",
@@ -12924,6 +12924,50 @@
       "published_at": "20261226",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/XFoXr7U1lm4",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "T5m4IWuD_Cw",
+      "title": "いまも、ここに(『終焉の揺り籠』より)",
+      "channel_handle": "hololiveenglish",
+      "channel_name": "hololive English",
+      "published_at": "20261227",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/T5m4IWuD_Cw",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "lWEVTPwL1Gc",
+      "title": "いまも、ここに(『終焉の揺り籠』より) (Instrumental)",
+      "channel_handle": "hololiveenglish",
+      "channel_name": "hololive English",
+      "published_at": "20261227",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/lWEVTPwL1Gc",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "KPzuUQZYraI",
+      "title": "春呼びの詩(『雪降る静寂の時』より)",
+      "channel_handle": "hololiveenglish",
+      "channel_name": "hololive English",
+      "published_at": "20261227",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/KPzuUQZYraI",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "es4Wn9xJzsk",
+      "title": "春呼びの詩(『雪降る静寂の時』より) (Instrumental)",
+      "channel_handle": "hololiveenglish",
+      "channel_name": "hololive English",
+      "published_at": "20261227",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/es4Wn9xJzsk",
       "status": "unreviewed",
       "note": null
     }

@@ -1,6 +1,6 @@
 {
   "target": "moricalliope",
-  "count": 3951,
+  "count": 3954,
   "entries": [
     {
       "video_id": "5yM0sRU5Oz-",
@@ -35,6 +35,42 @@
       "thumbnail": "https://img.youtube.com/vi/kZwjt0axSQu/mqdefault.jpg",
       "partner_handle": "hololive",
       "partner_name": "hololive ホロライブ - VTuber Group",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "GX82k2GejDs",
+      "title": "【KINGDOM HEARTS -HD 1.5+2.5 ReMIX-】この世界が、本当に、本物なのか。pt. 1 (日本語) ※ネタバレあり#calliolive",
+      "published_at": "20261228",
+      "url": "https://youtu.be/GX82k2GejDs",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/GX82k2GejDs/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "fNng7jK7k7s",
+      "title": "【CHADCast】EPISODE 5 - END OF THE YEAR FESTIVE DRUNK KARAOKE【Self 3D Booth】",
+      "published_at": "20261228",
+      "url": "https://youtu.be/fNng7jK7k7s",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/fNng7jK7k7s/mqdefault.jpg",
+      "partner_handle": "irys",
+      "partner_name": "IRyS Ch. hololive",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "Cw94Sr0El3M",
+      "title": "【#大空警察26】大空警察2026やるしゅばあああああああああああああああああああああああああああああああああ!!!!!：oozora police 2026【ホロライブ/大空スバル】",
+      "published_at": "20261228",
+      "url": "https://youtu.be/Cw94Sr0El3M",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/Cw94Sr0El3M/mqdefault.jpg",
+      "partner_handle": "oozora_subaru",
+      "partner_name": "Subaru Ch. 大空スバル",
       "sub_entries": [],
       "paired_self": null
     },

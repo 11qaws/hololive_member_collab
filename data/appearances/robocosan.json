@@ -1,6 +1,6 @@
 {
   "target": "robocosan",
-  "count": 1402,
+  "count": 1405,
   "appearances": [
     {
       "video_id": "HFxJG_uIOd8",
@@ -15421,6 +15421,39 @@
       "published_at": "20261225",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/NEBApr1VhYU",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "u1Iy9a7hRQM",
+      "title": "【BOMBANANA!】Game Festival Practice!! TEAM AUTUMN!【hololive holoro | Anya Melfissa】",
+      "channel_handle": "aniamelfissa",
+      "channel_name": "Anya Melfissa Ch. hololive",
+      "published_at": "20261228",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/u1Iy9a7hRQM",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "hN1zs6wYfHc",
+      "title": "【BOMBANANA!】THE PRACTICE OF THE BEST DUO TRIO w/ @Robocosan and @AnyaMelfissa",
+      "channel_handle": "kobokanaeru",
+      "channel_name": "Kobo Kanaeru Ch. hololive",
+      "published_at": "20261229",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/hN1zs6wYfHc",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "Cw94Sr0El3M",
+      "title": "【#大空警察26】大空警察2026やるしゅばあああああああああああああああああああああああああああああああああ!!!!!：oozora police 2026【ホロライブ/大空スバル】",
+      "channel_handle": "oozora_subaru",
+      "channel_name": "Subaru Ch. 大空スバル",
+      "published_at": "20261228",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/Cw94Sr0El3M",
       "status": "unreviewed",
       "note": null
     }

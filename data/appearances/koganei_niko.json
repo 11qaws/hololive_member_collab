@@ -1,6 +1,6 @@
 {
   "target": "koganei_niko",
-  "count": 964,
+  "count": 967,
   "appearances": [
     {
       "video_id": "BADL5x3Ftzc",
@@ -10603,6 +10603,39 @@
       "published_at": "20261227",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/ZaLGI4HcmFI",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "pEDkqNEZUgs",
+      "title": "【因果応報】トリックアートのドッキリ仕掛けてみた!#角巻わためはまだ言えない #真似しないでね #hololive #ホロライブ",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261228",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/pEDkqNEZUgs",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "i1rE2KK5AA8",
+      "title": "☺️🐅握力No.1決定戦🏆",
+      "channel_handle": "dev_is_flowglow",
+      "channel_name": "hololive FLOW GLOW",
+      "published_at": "20261228",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/i1rE2KK5AA8",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "Y1OdONXfcjo",
+      "title": "めにしゅき♡ラッシュっしゅ! - 尾丸ポルカ/不知火フレア/儒烏風亭らでん/虎金妃笑虎(cover)",
+      "channel_handle": "omarupolka",
+      "channel_name": "Polka Ch. 尾丸ポルカ",
+      "published_at": "20261228",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/Y1OdONXfcjo",
       "status": "unreviewed",
       "note": null
     }

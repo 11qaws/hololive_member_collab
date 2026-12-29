@@ -1,6 +1,6 @@
 {
   "target": "yuzuki_choco",
-  "count": 1098,
+  "count": 1099,
   "appearances": [
     {
       "video_id": "QpYSkEMJeTM",
@@ -12077,6 +12077,17 @@
       "published_at": "20261231",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/7zvsgGapUyk",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "IBBfQL1-I94",
+      "title": "【#アキちょこナイパレ|第67回】 2027年初!おせちスペシャル!✨~深夜のひとくちラジオ~",
+      "channel_handle": "akirose",
+      "channel_name": "アキロゼCh。Vtuber/ホロライブ所属",
+      "published_at": "20261228",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/IBBfQL1-I94",
       "status": "unreviewed",
       "note": null
     }

@@ -1,6 +1,6 @@
 {
   "target": "kobokanaeru",
-  "count": 877,
+  "count": 880,
   "appearances": [
     {
       "video_id": "B8vLpzLFK-Q",
@@ -9646,6 +9646,39 @@
       "published_at": "20261223",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/oZfSClkQLjA",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "OkGRwxRKTaM",
+      "title": "【 #運試しポカジャン杯 】2026年最後に一番運が良く、豪華景品を手にするのは誰だ⁉️【博衣こよりほか/ホロライブ】",
+      "channel_handle": "hakuikoyori",
+      "channel_name": "Koyori ch. 博衣こより - holoX -",
+      "published_at": "20261228",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/OkGRwxRKTaM",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "u1Iy9a7hRQM",
+      "title": "【BOMBANANA!】Game Festival Practice!! TEAM AUTUMN!【hololive holoro | Anya Melfissa】",
+      "channel_handle": "aniamelfissa",
+      "channel_name": "Anya Melfissa Ch. hololive",
+      "published_at": "20261228",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/u1Iy9a7hRQM",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "6WLcdeaaklY",
+      "title": "【BOMBANANA!】新春ゲーム祭りチーム練🎍アーニャ、コボ?PUSH !! TRUST ME OK????! 【ホロライブ/ ロボ子さん 】",
+      "channel_handle": "robocosan",
+      "channel_name": "Roboco Ch. - ロボ子",
+      "published_at": "20261228",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/6WLcdeaaklY",
       "status": "unreviewed",
       "note": null
     }

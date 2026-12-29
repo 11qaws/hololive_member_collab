@@ -1,6 +1,6 @@
 {
   "target": "shiroganenoel",
-  "count": 1874,
+  "count": 1875,
   "appearances": [
     {
       "video_id": "BADL5x3Ftzc",
@@ -20613,6 +20613,17 @@
       "published_at": "20261231",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/7zvsgGapUyk",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "OkGRwxRKTaM",
+      "title": "【 #運試しポカジャン杯 】2026年最後に一番運が良く、豪華景品を手にするのは誰だ⁉️【博衣こよりほか/ホロライブ】",
+      "channel_handle": "hakuikoyori",
+      "channel_name": "Koyori ch. 博衣こより - holoX -",
+      "published_at": "20261228",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/OkGRwxRKTaM",
       "status": "unreviewed",
       "note": null
     }

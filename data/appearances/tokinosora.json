@@ -1,6 +1,6 @@
 {
   "target": "tokinosora",
-  "count": 889,
+  "count": 890,
   "appearances": [
     {
       "video_id": "lKd07PQLCLM",
@@ -9778,6 +9778,17 @@
       "published_at": "20261225",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/TITYRrRucw4",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "OkGRwxRKTaM",
+      "title": "【 #運試しポカジャン杯 】2026年最後に一番運が良く、豪華景品を手にするのは誰だ⁉️【博衣こよりほか/ホロライブ】",
+      "channel_handle": "hakuikoyori",
+      "channel_name": "Koyori ch. 博衣こより - holoX -",
+      "published_at": "20261228",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/OkGRwxRKTaM",
       "status": "unreviewed",
       "note": null
     }

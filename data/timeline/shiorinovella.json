@@ -1,6 +1,6 @@
 {
   "target": "shiorinovella",
-  "count": 2141,
+  "count": 2147,
   "entries": [
     {
       "video_id": "oq62Hmf6VCU",
@@ -39,12 +39,48 @@
       "paired_self": null
     },
     {
+      "video_id": "iIUv46lTYR0",
+      "title": "Going back into the dish that is your dungeon 【Deep Dish Dungeon】",
+      "published_at": "20261229",
+      "url": "https://youtu.be/iIUv46lTYR0",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/iIUv46lTYR0/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
       "video_id": "E2ZelQb8bww",
       "title": "Getting schooled again in the art of street fighting 【STREET FIGHTER 6】",
       "published_at": "20261228",
       "url": "https://youtu.be/E2ZelQb8bww",
       "entry_type": "stream",
       "thumbnail": "https://img.youtube.com/vi/E2ZelQb8bww/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "Cw94Sr0El3M",
+      "title": "【#大空警察26】大空警察2026やるしゅばあああああああああああああああああああああああああああああああああ!!!!!：oozora police 2026【ホロライブ/大空スバル】",
+      "published_at": "20261228",
+      "url": "https://youtu.be/Cw94Sr0El3M",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/Cw94Sr0El3M/mqdefault.jpg",
+      "partner_handle": "oozora_subaru",
+      "partner_name": "Subaru Ch. 大空スバル",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "XFoXr7U1lm4",
+      "title": "There's a cabin in the woods and things happen to cabins in the woods 【Phasmophobia】",
+      "published_at": "20261227",
+      "url": "https://youtu.be/XFoXr7U1lm4",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/XFoXr7U1lm4/mqdefault.jpg",
       "partner_handle": "",
       "partner_name": "",
       "sub_entries": [],
@@ -63,14 +99,50 @@
       "paired_self": null
     },
     {
-      "video_id": "XFoXr7U1lm4",
-      "title": "There's a cabin in the woods and things happen to cabins in the woods 【Phasmophobia】",
-      "published_at": "20261226",
-      "url": "https://youtu.be/XFoXr7U1lm4",
-      "entry_type": "stream",
-      "thumbnail": "https://img.youtube.com/vi/XFoXr7U1lm4/mqdefault.jpg",
-      "partner_handle": "",
-      "partner_name": "",
+      "video_id": "T5m4IWuD_Cw",
+      "title": "いまも、ここに(『終焉の揺り籠』より)",
+      "published_at": "20261227",
+      "url": "https://youtu.be/T5m4IWuD_Cw",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/T5m4IWuD_Cw/mqdefault.jpg",
+      "partner_handle": "hololiveenglish",
+      "partner_name": "hololive English",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "lWEVTPwL1Gc",
+      "title": "いまも、ここに(『終焉の揺り籠』より) (Instrumental)",
+      "published_at": "20261227",
+      "url": "https://youtu.be/lWEVTPwL1Gc",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/lWEVTPwL1Gc/mqdefault.jpg",
+      "partner_handle": "hololiveenglish",
+      "partner_name": "hololive English",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "KPzuUQZYraI",
+      "title": "春呼びの詩(『雪降る静寂の時』より)",
+      "published_at": "20261227",
+      "url": "https://youtu.be/KPzuUQZYraI",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/KPzuUQZYraI/mqdefault.jpg",
+      "partner_handle": "hololiveenglish",
+      "partner_name": "hololive English",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "es4Wn9xJzsk",
+      "title": "春呼びの詩(『雪降る静寂の時』より) (Instrumental)",
+      "published_at": "20261227",
+      "url": "https://youtu.be/es4Wn9xJzsk",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/es4Wn9xJzsk/mqdefault.jpg",
+      "partner_handle": "hololiveenglish",
+      "partner_name": "hololive English",
       "sub_entries": [],
       "paired_self": null
     },

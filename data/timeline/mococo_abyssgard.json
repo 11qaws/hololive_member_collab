@@ -1,6 +1,6 @@
 {
   "target": "mococo_abyssgard",
-  "count": 2428,
+  "count": 2432,
   "entries": [
     {
       "video_id": "nHXh0p-xEQd",
@@ -39,6 +39,18 @@
       "paired_self": null
     },
     {
+      "video_id": "v58q8W_rFUw",
+      "title": "【PHASMOPHOBIA】it sure is spooky how much we love advent 🐾  #holoAdvent 【FUWAWA SOLO】",
+      "published_at": "20261227",
+      "url": "https://youtu.be/v58q8W_rFUw",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/v58q8W_rFUw/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
       "video_id": "EzRiO3FRqZM",
       "title": "[New Audio Drama] You're human, right? | Children of the False Garden #holoAdvent",
       "published_at": "20261227",
@@ -51,14 +63,50 @@
       "paired_self": null
     },
     {
-      "video_id": "v58q8W_rFUw",
-      "title": "【PHASMOPHOBIA】it sure is spooky how much we love advent 🐾  #holoAdvent 【FUWAWA SOLO】",
-      "published_at": "20261226",
-      "url": "https://youtu.be/v58q8W_rFUw",
-      "entry_type": "stream",
-      "thumbnail": "https://img.youtube.com/vi/v58q8W_rFUw/mqdefault.jpg",
-      "partner_handle": "",
-      "partner_name": "",
+      "video_id": "T5m4IWuD_Cw",
+      "title": "いまも、ここに(『終焉の揺り籠』より)",
+      "published_at": "20261227",
+      "url": "https://youtu.be/T5m4IWuD_Cw",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/T5m4IWuD_Cw/mqdefault.jpg",
+      "partner_handle": "hololiveenglish",
+      "partner_name": "hololive English",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "lWEVTPwL1Gc",
+      "title": "いまも、ここに(『終焉の揺り籠』より) (Instrumental)",
+      "published_at": "20261227",
+      "url": "https://youtu.be/lWEVTPwL1Gc",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/lWEVTPwL1Gc/mqdefault.jpg",
+      "partner_handle": "hololiveenglish",
+      "partner_name": "hololive English",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "KPzuUQZYraI",
+      "title": "春呼びの詩(『雪降る静寂の時』より)",
+      "published_at": "20261227",
+      "url": "https://youtu.be/KPzuUQZYraI",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/KPzuUQZYraI/mqdefault.jpg",
+      "partner_handle": "hololiveenglish",
+      "partner_name": "hololive English",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "es4Wn9xJzsk",
+      "title": "春呼びの詩(『雪降る静寂の時』より) (Instrumental)",
+      "published_at": "20261227",
+      "url": "https://youtu.be/es4Wn9xJzsk",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/es4Wn9xJzsk/mqdefault.jpg",
+      "partner_handle": "hololiveenglish",
+      "partner_name": "hololive English",
       "sub_entries": [],
       "paired_self": null
     },

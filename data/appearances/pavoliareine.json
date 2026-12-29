@@ -1,6 +1,6 @@
 {
   "target": "pavoliareine",
-  "count": 1057,
+  "count": 1058,
   "appearances": [
     {
       "video_id": "XqtmxbIUVAs",
@@ -11626,6 +11626,17 @@
       "published_at": "20261227",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/HaeeO8awX6k",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "Cw94Sr0El3M",
+      "title": "【#大空警察26】大空警察2026やるしゅばあああああああああああああああああああああああああああああああああ!!!!!：oozora police 2026【ホロライブ/大空スバル】",
+      "channel_handle": "oozora_subaru",
+      "channel_name": "Subaru Ch. 大空スバル",
+      "published_at": "20261228",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/Cw94Sr0El3M",
       "status": "unreviewed",
       "note": null
     }

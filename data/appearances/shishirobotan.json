@@ -1,6 +1,6 @@
 {
   "target": "shishirobotan",
-  "count": 1690,
+  "count": 1691,
   "appearances": [
     {
       "video_id": "aVnsgjemlxz",
@@ -18589,6 +18589,17 @@
       "published_at": "20261227",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/OAON9AIGCr4",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "pEDkqNEZUgs",
+      "title": "【因果応報】トリックアートのドッキリ仕掛けてみた!#角巻わためはまだ言えない #真似しないでね #hololive #ホロライブ",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261228",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/pEDkqNEZUgs",
       "status": "unreviewed",
       "note": null
     }

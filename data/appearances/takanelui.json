@@ -1,6 +1,6 @@
 {
   "target": "takanelui",
-  "count": 1571,
+  "count": 1572,
   "appearances": [
     {
       "video_id": "zbaD2v5FtvQ",
@@ -17280,6 +17280,17 @@
       "published_at": "20261227",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/NQDd5D2dVIo",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "Uf11CVUwv_c",
+      "title": "【告知あり】@アソビ大全で対決者募集!!!!!!!!!【ホロライブ/さくらみこ】",
+      "channel_handle": "sakuramiko",
+      "channel_name": "Miko Ch. さくらみこ",
+      "published_at": "20261228",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/Uf11CVUwv_c",
       "status": "unreviewed",
       "note": null
     }

@@ -1,6 +1,6 @@
 {
   "target": "juufuuteiraden",
-  "count": 1000,
+  "count": 1003,
   "appearances": [
     {
       "video_id": "azxyUy7t_gw",
@@ -10999,6 +10999,39 @@
       "published_at": "20261227",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/n3N5CF8dItw",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "OkGRwxRKTaM",
+      "title": "【 #運試しポカジャン杯 】2026年最後に一番運が良く、豪華景品を手にするのは誰だ⁉️【博衣こよりほか/ホロライブ】",
+      "channel_handle": "hakuikoyori",
+      "channel_name": "Koyori ch. 博衣こより - holoX -",
+      "published_at": "20261228",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/OkGRwxRKTaM",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "VDvg5ICjZu4",
+      "title": "#ReGLOSS_ARLIVE ダンサーさんと一緒に #Gratitune 踊ってみた✨  #ReGLOSS #音乃瀬奏 #儒烏風亭らでん #VTuber  #Shorts",
+      "channel_handle": "hololivedev_is",
+      "channel_name": "hololive ReGLOSS",
+      "published_at": "20261228",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/VDvg5ICjZu4",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "Y1OdONXfcjo",
+      "title": "めにしゅき♡ラッシュっしゅ! - 尾丸ポルカ/不知火フレア/儒烏風亭らでん/虎金妃笑虎(cover)",
+      "channel_handle": "omarupolka",
+      "channel_name": "Polka Ch. 尾丸ポルカ",
+      "published_at": "20261228",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/Y1OdONXfcjo",
       "status": "unreviewed",
       "note": null
     }
