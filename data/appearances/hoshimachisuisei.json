@@ -1,6 +1,6 @@
 {
   "target": "hoshimachisuisei",
-  "count": 1534,
+  "count": 1536,
   "appearances": [
     {
       "video_id": "2qwcnPaszhA",
@@ -16873,6 +16873,28 @@
       "published_at": "20261227",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/PMkroS8jvhc",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "mYog-FN5M9E",
+      "title": "【世界のアソビ大全51】ホロメン各位!ヨットしないか!?【ホロライブ/白上フブキ】",
+      "channel_handle": "shirakamifubuki",
+      "channel_name": "フブキCh。白上フブキ",
+      "published_at": "20261229",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/mYog-FN5M9E",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "MMRkXBFCWDA",
+      "title": "【 #わためふれあい凸待ち 】角巻わため7周年記念!凸待ちします!!告知あり!!【角巻わため/ホロライブ4期生】",
+      "channel_handle": "tsunomakiwatame",
+      "channel_name": "Watame Ch. 角巻わため",
+      "published_at": "20261227",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/MMRkXBFCWDA",
       "status": "unreviewed",
       "note": null
     }

@@ -1,6 +1,6 @@
 {
   "target": "oozora_subaru",
-  "count": 2205,
+  "count": 2208,
   "appearances": [
     {
       "video_id": "_pr72KtKeXw",
@@ -24254,6 +24254,39 @@
       "published_at": "20261231",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/Sd0hFVmL3Qz",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "rQHvX_ea0vC",
+      "title": "【holo Out, holo In 2026】COUNTDOWN LIVE 2026▷2027",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261231",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/rQHvX_ea0vC",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "C1exsAKEiGM",
+      "title": "【筑前煮】毎年恒例、今年はスバルがお手伝いに来てくれる予定✨【ホロライブ/大神ミオ】",
+      "channel_handle": "ookamimio",
+      "channel_name": "Mio Channel 大神ミオ",
+      "published_at": "20261229",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/C1exsAKEiGM",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "MMRkXBFCWDA",
+      "title": "【 #わためふれあい凸待ち 】角巻わため7周年記念!凸待ちします!!告知あり!!【角巻わため/ホロライブ4期生】",
+      "channel_handle": "tsunomakiwatame",
+      "channel_name": "Watame Ch. 角巻わため",
+      "published_at": "20261227",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/MMRkXBFCWDA",
       "status": "unreviewed",
       "note": null
     }

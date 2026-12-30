@@ -1,6 +1,6 @@
 {
   "target": "irys",
-  "count": 1189,
+  "count": 1192,
   "appearances": [
     {
       "video_id": "TB1o1nprSGI",
@@ -13078,6 +13078,39 @@
       "published_at": "20261218",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/z2Dwg2stYZE",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "8LIivYJT5X4",
+      "title": "【重大発表あり!】2027年、羊が何かを企んでいる……!?🐏🎍【角巻わため/ホロライブ】",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261221",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/8LIivYJT5X4",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "rQHvX_ea0vC",
+      "title": "【holo Out, holo In 2026】COUNTDOWN LIVE 2026▷2027",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261231",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/rQHvX_ea0vC",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "YSIb4V9R24I",
+      "title": "glamping…in the Congo?? #hololive #anime #animation #storytime #chadcast #vtuber",
+      "channel_handle": "moricalliope",
+      "channel_name": "Mori Calliope Ch. hololive",
+      "published_at": "20261229",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/YSIb4V9R24I",
       "status": "unreviewed",
       "note": null
     }

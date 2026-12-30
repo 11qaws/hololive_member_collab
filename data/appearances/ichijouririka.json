@@ -1,6 +1,6 @@
 {
   "target": "ichijouririka",
-  "count": 1574,
+  "count": 1576,
   "appearances": [
     {
       "video_id": "RGlLewvi5i4",
@@ -17313,6 +17313,28 @@
       "published_at": "20261228",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/Cw94Sr0El3M",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "rQHvX_ea0vC",
+      "title": "【holo Out, holo In 2026】COUNTDOWN LIVE 2026▷2027",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261231",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/rQHvX_ea0vC",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "7lNx_s2cCTY",
+      "title": "【 #ホロ鉄千 】チーム弐❕Minecraft今年も鉄掘る【水宮枢/ホロライブ】",
+      "channel_handle": "mizumiya_su",
+      "channel_name": "Su Ch. 水宮枢 - FLOW GLOW",
+      "published_at": "20261229",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/7lNx_s2cCTY",
       "status": "unreviewed",
       "note": null
     }

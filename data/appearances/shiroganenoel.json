@@ -1,6 +1,6 @@
 {
   "target": "shiroganenoel",
-  "count": 1875,
+  "count": 1878,
   "appearances": [
     {
       "video_id": "BADL5x3Ftzc",
@@ -20624,6 +20624,39 @@
       "published_at": "20261228",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/OkGRwxRKTaM",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "rQHvX_ea0vC",
+      "title": "【holo Out, holo In 2026】COUNTDOWN LIVE 2026▷2027",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261231",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/rQHvX_ea0vC",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "ReErTs5nBf8",
+      "title": "【 #運試しポカジャン杯  】ポカジャンしまくるぞおおお!!【音乃瀬奏】#ReGLOSS #ホロドリ",
+      "channel_handle": "otonosekanade",
+      "channel_name": "Kanade Ch. 音乃瀬奏 ‐ ReGLOSS",
+      "published_at": "20261229",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/ReErTs5nBf8",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "IzFzdmyk3xA",
+      "title": "【#ホロドリ】ポカジャン教えて~!年末運試しポカジャン杯!?【#綺々羅々ヴィヴィ #hololive  #FLOWGLOW】",
+      "channel_handle": "kikirara_vivi",
+      "channel_name": "Vivi Ch. 綺々羅々ヴィヴィ - FLOW GLOW",
+      "published_at": "20261229",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/IzFzdmyk3xA",
       "status": "unreviewed",
       "note": null
     }

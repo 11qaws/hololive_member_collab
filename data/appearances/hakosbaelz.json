@@ -1,6 +1,6 @@
 {
   "target": "hakosbaelz",
-  "count": 1345,
+  "count": 1347,
   "appearances": [
     {
       "video_id": "b0h8kilUBQk",
@@ -14794,6 +14794,28 @@
       "published_at": "20261228",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/fNng7jK7k7s",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "rQHvX_ea0vC",
+      "title": "【holo Out, holo In 2026】COUNTDOWN LIVE 2026▷2027",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261231",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/rQHvX_ea0vC",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "YSIb4V9R24I",
+      "title": "glamping…in the Congo?? #hololive #anime #animation #storytime #chadcast #vtuber",
+      "channel_handle": "moricalliope",
+      "channel_name": "Mori Calliope Ch. hololive",
+      "published_at": "20261229",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/YSIb4V9R24I",
       "status": "unreviewed",
       "note": null
     }

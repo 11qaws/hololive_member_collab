@@ -1,6 +1,6 @@
 {
   "target": "takanashikiara",
-  "count": 1158,
+  "count": 1159,
   "appearances": [
     {
       "video_id": "sT4tuLP6UJQ",
@@ -12737,6 +12737,17 @@
       "published_at": "20261224",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/v8xPKljwh4o",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "rQHvX_ea0vC",
+      "title": "【holo Out, holo In 2026】COUNTDOWN LIVE 2026▷2027",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261231",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/rQHvX_ea0vC",
       "status": "unreviewed",
       "note": null
     }

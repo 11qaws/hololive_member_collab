@@ -1,6 +1,6 @@
 {
   "target": "ladarknesss",
-  "count": 1124,
+  "count": 1127,
   "appearances": [
     {
       "video_id": "MGYmEH4oVgc",
@@ -12363,6 +12363,39 @@
       "published_at": "20261228",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/Cw94Sr0El3M",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "rQHvX_ea0vC",
+      "title": "【holo Out, holo In 2026】COUNTDOWN LIVE 2026▷2027",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261231",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/rQHvX_ea0vC",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "cUmr4rqTYyw",
+      "title": "【hololive Dreams | ホロドリ #運試しポカジャン杯】LET'S GO! 今年の運の良さがここで決まる。【hololive holoro | Anya】",
+      "channel_handle": "aniamelfissa",
+      "channel_name": "Anya Melfissa Ch. hololive",
+      "published_at": "20261229",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/cUmr4rqTYyw",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "ReErTs5nBf8",
+      "title": "【 #運試しポカジャン杯  】ポカジャンしまくるぞおおお!!【音乃瀬奏】#ReGLOSS #ホロドリ",
+      "channel_handle": "otonosekanade",
+      "channel_name": "Kanade Ch. 音乃瀬奏 ‐ ReGLOSS",
+      "published_at": "20261229",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/ReErTs5nBf8",
       "status": "unreviewed",
       "note": null
     }

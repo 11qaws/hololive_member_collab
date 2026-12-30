@@ -1,6 +1,6 @@
 {
   "target": "shirakamifubuki",
-  "count": 3638,
+  "count": 3639,
   "appearances": [
     {
       "video_id": "wICLEm3Og28",
@@ -40017,6 +40017,17 @@
       "published_at": "20261228",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/Cw94Sr0El3M",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "MMRkXBFCWDA",
+      "title": "【 #わためふれあい凸待ち 】角巻わため7周年記念!凸待ちします!!告知あり!!【角巻わため/ホロライブ4期生】",
+      "channel_handle": "tsunomakiwatame",
+      "channel_name": "Watame Ch. 角巻わため",
+      "published_at": "20261227",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/MMRkXBFCWDA",
       "status": "unreviewed",
       "note": null
     }

@@ -1,6 +1,6 @@
 {
   "target": "hakuikoyori",
-  "count": 1512,
+  "count": 1518,
   "appearances": [
     {
       "video_id": "NBOtojTB5bI",
@@ -16631,6 +16631,72 @@
       "published_at": "20261228",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/WnXaCJhhP1E",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "rQHvX_ea0vC",
+      "title": "【holo Out, holo In 2026】COUNTDOWN LIVE 2026▷2027",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261231",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/rQHvX_ea0vC",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "cUmr4rqTYyw",
+      "title": "【hololive Dreams | ホロドリ #運試しポカジャン杯】LET'S GO! 今年の運の良さがここで決まる。【hololive holoro | Anya】",
+      "channel_handle": "aniamelfissa",
+      "channel_name": "Anya Melfissa Ch. hololive",
+      "published_at": "20261229",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/cUmr4rqTYyw",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "IPzJFSXx6H0",
+      "title": "【#運試しポカジャン杯】 ときのそらの枠です!【ときのそら/ホロライブ】#ホロドリ",
+      "channel_handle": "tokinosora",
+      "channel_name": "SoraCh. ときのそらチャンネル",
+      "published_at": "20261229",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/IPzJFSXx6H0",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "ReErTs5nBf8",
+      "title": "【 #運試しポカジャン杯  】ポカジャンしまくるぞおおお!!【音乃瀬奏】#ReGLOSS #ホロドリ",
+      "channel_handle": "otonosekanade",
+      "channel_name": "Kanade Ch. 音乃瀬奏 ‐ ReGLOSS",
+      "published_at": "20261229",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/ReErTs5nBf8",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "hTMKcfsFvLM",
+      "title": "【 #運試しポカジャン杯 】2026年!最後の運試し!豪運こい!!【響咲リオナ/ホロライブ】#ホロドリ",
+      "channel_handle": "isakiriona",
+      "channel_name": "Riona Ch. 響咲リオナ - FLOW GLOW",
+      "published_at": "20261229",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/hTMKcfsFvLM",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "IzFzdmyk3xA",
+      "title": "【#ホロドリ】ポカジャン教えて~!年末運試しポカジャン杯!?【#綺々羅々ヴィヴィ #hololive  #FLOWGLOW】",
+      "channel_handle": "kikirara_vivi",
+      "channel_name": "Vivi Ch. 綺々羅々ヴィヴィ - FLOW GLOW",
+      "published_at": "20261229",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/IzFzdmyk3xA",
       "status": "unreviewed",
       "note": null
     }

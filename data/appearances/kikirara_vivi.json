@@ -1,6 +1,6 @@
 {
   "target": "kikirara_vivi",
-  "count": 1469,
+  "count": 1472,
   "appearances": [
     {
       "video_id": "Mj0dkQj0AHU",
@@ -16158,6 +16158,39 @@
       "published_at": "20261228",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/i1rE2KK5AA8",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "rQHvX_ea0vC",
+      "title": "【holo Out, holo In 2026】COUNTDOWN LIVE 2026▷2027",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261231",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/rQHvX_ea0vC",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "MMRkXBFCWDA",
+      "title": "【 #わためふれあい凸待ち 】角巻わため7周年記念!凸待ちします!!告知あり!!【角巻わため/ホロライブ4期生】",
+      "channel_handle": "tsunomakiwatame",
+      "channel_name": "Watame Ch. 角巻わため",
+      "published_at": "20261227",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/MMRkXBFCWDA",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "ReErTs5nBf8",
+      "title": "【 #運試しポカジャン杯  】ポカジャンしまくるぞおおお!!【音乃瀬奏】#ReGLOSS #ホロドリ",
+      "channel_handle": "otonosekanade",
+      "channel_name": "Kanade Ch. 音乃瀬奏 ‐ ReGLOSS",
+      "published_at": "20261229",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/ReErTs5nBf8",
       "status": "unreviewed",
       "note": null
     }

@@ -1,6 +1,6 @@
 {
   "target": "shishirobotan",
-  "count": 1691,
+  "count": 1693,
   "appearances": [
     {
       "video_id": "aVnsgjemlxz",
@@ -18600,6 +18600,28 @@
       "published_at": "20261228",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/pEDkqNEZUgs",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "rQHvX_ea0vC",
+      "title": "【holo Out, holo In 2026】COUNTDOWN LIVE 2026▷2027",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261231",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/rQHvX_ea0vC",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "MMRkXBFCWDA",
+      "title": "【 #わためふれあい凸待ち 】角巻わため7周年記念!凸待ちします!!告知あり!!【角巻わため/ホロライブ4期生】",
+      "channel_handle": "tsunomakiwatame",
+      "channel_name": "Watame Ch. 角巻わため",
+      "published_at": "20261227",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/MMRkXBFCWDA",
       "status": "unreviewed",
       "note": null
     }

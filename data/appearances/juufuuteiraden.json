@@ -1,6 +1,6 @@
 {
   "target": "juufuuteiraden",
-  "count": 1003,
+  "count": 1006,
   "appearances": [
     {
       "video_id": "azxyUy7t_gw",
@@ -11032,6 +11032,39 @@
       "published_at": "20261228",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/Y1OdONXfcjo",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "rQHvX_ea0vC",
+      "title": "【holo Out, holo In 2026】COUNTDOWN LIVE 2026▷2027",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261231",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/rQHvX_ea0vC",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "ReErTs5nBf8",
+      "title": "【 #運試しポカジャン杯  】ポカジャンしまくるぞおおお!!【音乃瀬奏】#ReGLOSS #ホロドリ",
+      "channel_handle": "otonosekanade",
+      "channel_name": "Kanade Ch. 音乃瀬奏 ‐ ReGLOSS",
+      "published_at": "20261229",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/ReErTs5nBf8",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "hTMKcfsFvLM",
+      "title": "【 #運試しポカジャン杯 】2026年!最後の運試し!豪運こい!!【響咲リオナ/ホロライブ】#ホロドリ",
+      "channel_handle": "isakiriona",
+      "channel_name": "Riona Ch. 響咲リオナ - FLOW GLOW",
+      "published_at": "20261229",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/hTMKcfsFvLM",
       "status": "unreviewed",
       "note": null
     }

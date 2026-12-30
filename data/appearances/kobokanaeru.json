@@ -1,6 +1,6 @@
 {
   "target": "kobokanaeru",
-  "count": 880,
+  "count": 884,
   "appearances": [
     {
       "video_id": "B8vLpzLFK-Q",
@@ -9679,6 +9679,50 @@
       "published_at": "20261228",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/6WLcdeaaklY",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "rQHvX_ea0vC",
+      "title": "【holo Out, holo In 2026】COUNTDOWN LIVE 2026▷2027",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261231",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/rQHvX_ea0vC",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "xQbjBGtJ4nY",
+      "title": "【Deep Dish Dungeon】Deep Dish Fantasy With @ShioriNovella @KoboKanaeru ​",
+      "channel_handle": "ourokronii",
+      "channel_name": "Ouro Kronii Ch. hololive",
+      "published_at": "20261230",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/xQbjBGtJ4nY",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "iIUv46lTYR0",
+      "title": "Going back into the dish that is your dungeon 【Deep Dish Dungeon】",
+      "channel_handle": "shiorinovella",
+      "channel_name": "Shiori Novella Ch. hololive",
+      "published_at": "20261229",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/iIUv46lTYR0",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "IPzJFSXx6H0",
+      "title": "【#運試しポカジャン杯】 ときのそらの枠です!【ときのそら/ホロライブ】#ホロドリ",
+      "channel_handle": "tokinosora",
+      "channel_name": "SoraCh. ときのそらチャンネル",
+      "published_at": "20261229",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/IPzJFSXx6H0",
       "status": "unreviewed",
       "note": null
     }

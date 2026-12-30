@@ -1,6 +1,6 @@
 {
   "target": "tokoyamitowa",
-  "count": 1751,
+  "count": 1753,
   "appearances": [
     {
       "video_id": "zRfugM7ZT4M",
@@ -19260,6 +19260,28 @@
       "published_at": "20261228",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/AO642IAiDb4",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "rQHvX_ea0vC",
+      "title": "【holo Out, holo In 2026】COUNTDOWN LIVE 2026▷2027",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261231",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/rQHvX_ea0vC",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "IYJjqgaVHG0",
+      "title": "トワ先輩かわいそう…!!【#一条莉々華の限界飯】",
+      "channel_handle": "ichijouririka",
+      "channel_name": "Ririka Ch. 一条莉々華 ‐ ReGLOSS",
+      "published_at": "20261230",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/IYJjqgaVHG0",
       "status": "unreviewed",
       "note": null
     }

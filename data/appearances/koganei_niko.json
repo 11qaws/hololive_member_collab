@@ -1,6 +1,6 @@
 {
   "target": "koganei_niko",
-  "count": 967,
+  "count": 969,
   "appearances": [
     {
       "video_id": "BADL5x3Ftzc",
@@ -10636,6 +10636,28 @@
       "published_at": "20261228",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/Y1OdONXfcjo",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "rQHvX_ea0vC",
+      "title": "【holo Out, holo In 2026】COUNTDOWN LIVE 2026▷2027",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261231",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/rQHvX_ea0vC",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "da8UBvtyfsQ",
+      "title": "【晩酌】伊豆旅行記&イーガンズで乾杯!!【儒烏風亭らでん / 虎金妃笑虎】",
+      "channel_handle": "juufuuteiraden",
+      "channel_name": "Raden Ch. 儒烏風亭らでん ‐ ReGLOSS",
+      "published_at": "20261229",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/da8UBvtyfsQ",
       "status": "unreviewed",
       "note": null
     }

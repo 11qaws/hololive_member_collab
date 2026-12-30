@@ -1,6 +1,6 @@
 {
   "target": "omarupolka",
-  "count": 2052,
+  "count": 2054,
   "appearances": [
     {
       "video_id": "aVnsgjemlxz",
@@ -22571,6 +22571,28 @@
       "published_at": "20261228",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/pEDkqNEZUgs",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "rQHvX_ea0vC",
+      "title": "【holo Out, holo In 2026】COUNTDOWN LIVE 2026▷2027",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261231",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/rQHvX_ea0vC",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "IPzJFSXx6H0",
+      "title": "【#運試しポカジャン杯】 ときのそらの枠です!【ときのそら/ホロライブ】#ホロドリ",
+      "channel_handle": "tokinosora",
+      "channel_name": "SoraCh. ときのそらチャンネル",
+      "published_at": "20261229",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/IPzJFSXx6H0",
       "status": "unreviewed",
       "note": null
     }

@@ -1,6 +1,6 @@
 {
   "target": "moricalliope",
-  "count": 3954,
+  "count": 3960,
   "entries": [
     {
       "video_id": "5yM0sRU5Oz-",
@@ -35,6 +35,78 @@
       "thumbnail": "https://img.youtube.com/vi/kZwjt0axSQu/mqdefault.jpg",
       "partner_handle": "hololive",
       "partner_name": "hololive ホロライブ - VTuber Group",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "rQHvX_ea0vC",
+      "title": "【holo Out, holo In 2026】COUNTDOWN LIVE 2026▷2027",
+      "published_at": "20261231",
+      "url": "https://youtu.be/rQHvX_ea0vC",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/rQHvX_ea0vC/mqdefault.jpg",
+      "partner_handle": "hololive",
+      "partner_name": "hololive ホロライブ - VTuber Group",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "3apWIm330no",
+      "title": "【HAPPY NEW YEAR 2027】Shrine Visit and Singing!! #calliolive",
+      "published_at": "20261230",
+      "url": "https://youtu.be/3apWIm330no",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/3apWIm330no/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "IS8w6kNHzIA",
+      "title": "【agreeee】mori calliope dies for your sins #calliolive",
+      "published_at": "20261230",
+      "url": "https://youtu.be/IS8w6kNHzIA",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/IS8w6kNHzIA/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "VrqmrtgeYQ8",
+      "title": "【member's only】JANUARY CONCERT! new mic, who is this? #calliolive",
+      "published_at": "20261230",
+      "url": "https://youtu.be/VrqmrtgeYQ8",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/VrqmrtgeYQ8/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "fqyIq3XmuWw",
+      "title": "【HANDCAM】keyboard typin'!! typin' on the mori board!! #calliolive #pr #ふもコレ",
+      "published_at": "20261230",
+      "url": "https://youtu.be/fqyIq3XmuWw",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/fqyIq3XmuWw/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "YSIb4V9R24I",
+      "title": "glamping…in the Congo?? #hololive #anime #animation #storytime #chadcast #vtuber",
+      "published_at": "20261229",
+      "url": "https://youtu.be/YSIb4V9R24I",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/YSIb4V9R24I/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
       "sub_entries": [],
       "paired_self": null
     },

@@ -1,6 +1,6 @@
 {
   "target": "momosuzunene",
-  "count": 1312,
+  "count": 1313,
   "appearances": [
     {
       "video_id": "KP63-KJkjvg",
@@ -14431,6 +14431,17 @@
       "published_at": "20261227",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/OAON9AIGCr4",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "rQHvX_ea0vC",
+      "title": "【holo Out, holo In 2026】COUNTDOWN LIVE 2026▷2027",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261231",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/rQHvX_ea0vC",
       "status": "unreviewed",
       "note": null
     }

@@ -1,6 +1,6 @@
 {
   "target": "yukihanalamy",
-  "count": 3494,
+  "count": 3497,
   "entries": [
     {
       "video_id": "oq62Hmf6VCU",
@@ -35,6 +35,42 @@
       "thumbnail": "https://img.youtube.com/vi/R0ajl2zWLJN/mqdefault.jpg",
       "partner_handle": "hololive",
       "partner_name": "hololive ホロライブ - VTuber Group",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "rQHvX_ea0vC",
+      "title": "【holo Out, holo In 2026】COUNTDOWN LIVE 2026▷2027",
+      "published_at": "20261231",
+      "url": "https://youtu.be/rQHvX_ea0vC",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/rQHvX_ea0vC/mqdefault.jpg",
+      "partner_handle": "hololive",
+      "partner_name": "hololive ホロライブ - VTuber Group",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "vWvTw3A_yeU",
+      "title": "【2026→2027】カウントダウン!一緒に新年迎えよう~!!【​雪花ラミィ /ホロライブ】",
+      "published_at": "20261230",
+      "url": "https://youtu.be/vWvTw3A_yeU",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/vWvTw3A_yeU/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "775WpE2Qtag",
+      "title": "【 ゼルダの伝説 時のオカリナ 】#09 完全初見!今年最後のゼルダ行くぞ~!!【​雪花ラミィ /ホロライブ】",
+      "published_at": "20261230",
+      "url": "https://youtu.be/775WpE2Qtag",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/775WpE2Qtag/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
       "sub_entries": [],
       "paired_self": null
     },

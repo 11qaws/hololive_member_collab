@@ -1,6 +1,6 @@
 {
   "target": "ninomaeinanis",
-  "count": 1210,
+  "count": 1212,
   "appearances": [
     {
       "video_id": "b0h8kilUBQk",
@@ -13309,6 +13309,28 @@
       "published_at": "20261224",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/7LjqpPH274o",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "rQHvX_ea0vC",
+      "title": "【holo Out, holo In 2026】COUNTDOWN LIVE 2026▷2027",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261231",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/rQHvX_ea0vC",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "YNTfLcecOpg",
+      "title": "【Minecraft】All I Want for New Year Is Iron【hololive | moona】",
+      "channel_handle": "moona_hoshinova",
+      "channel_name": "Moona Hoshinova hololive",
+      "published_at": "20261229",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/YNTfLcecOpg",
       "status": "unreviewed",
       "note": null
     }

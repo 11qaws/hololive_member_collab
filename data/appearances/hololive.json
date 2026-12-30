@@ -1,6 +1,6 @@
 {
   "target": "hololive",
-  "count": 204,
+  "count": 205,
   "appearances": [
     {
       "video_id": "Ky9t_UymVxw",
@@ -2243,6 +2243,17 @@
       "published_at": "20261228",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/IBBfQL1-I94",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "JmLQzGoZAPs",
+      "title": "【Watchalong】ゆくホロくるホロ & COUNTDOWN LIVE 2026▷2027",
+      "channel_handle": "vestia_zeta",
+      "channel_name": "Vestia Zeta Ch. hololive",
+      "published_at": "20261230",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/JmLQzGoZAPs",
       "status": "unreviewed",
       "note": null
     }

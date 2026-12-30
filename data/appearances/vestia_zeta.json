@@ -1,6 +1,6 @@
 {
   "target": "vestia_zeta",
-  "count": 1144,
+  "count": 1146,
   "appearances": [
     {
       "video_id": "rY7cYZcQd8c",
@@ -12583,6 +12583,28 @@
       "published_at": "20261228",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/OkGRwxRKTaM",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "rQHvX_ea0vC",
+      "title": "【holo Out, holo In 2026】COUNTDOWN LIVE 2026▷2027",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261231",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/rQHvX_ea0vC",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "cUmr4rqTYyw",
+      "title": "【hololive Dreams | ホロドリ #運試しポカジャン杯】LET'S GO! 今年の運の良さがここで決まる。【hololive holoro | Anya】",
+      "channel_handle": "aniamelfissa",
+      "channel_name": "Anya Melfissa Ch. hololive",
+      "published_at": "20261229",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/cUmr4rqTYyw",
       "status": "unreviewed",
       "note": null
     }

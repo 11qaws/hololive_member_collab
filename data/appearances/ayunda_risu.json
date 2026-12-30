@@ -1,6 +1,6 @@
 {
   "target": "ayunda_risu",
-  "count": 1164,
+  "count": 1166,
   "appearances": [
     {
       "video_id": "1YmpbSWWDaI",
@@ -12803,6 +12803,28 @@
       "published_at": "20261228",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/Cw94Sr0El3M",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "rQHvX_ea0vC",
+      "title": "【holo Out, holo In 2026】COUNTDOWN LIVE 2026▷2027",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261231",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/rQHvX_ea0vC",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "2mhEQfuwV2I",
+      "title": "【ETS 2】TRUUUUCKKKKK【 iofi / hololive】",
+      "channel_handle": "airaniiofifteen",
+      "channel_name": "Airani Iofifteen Channel hololive",
+      "published_at": "20261230",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/2mhEQfuwV2I",
       "status": "unreviewed",
       "note": null
     }

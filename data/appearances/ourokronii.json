@@ -1,6 +1,6 @@
 {
   "target": "ourokronii",
-  "count": 1110,
+  "count": 1113,
   "appearances": [
     {
       "video_id": "u5ice9Ud8Rk",
@@ -12209,6 +12209,39 @@
       "published_at": "20261231",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/aPtoc0DEils",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "rQHvX_ea0vC",
+      "title": "【holo Out, holo In 2026】COUNTDOWN LIVE 2026▷2027",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261231",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/rQHvX_ea0vC",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "iIUv46lTYR0",
+      "title": "Going back into the dish that is your dungeon 【Deep Dish Dungeon】",
+      "channel_handle": "shiorinovella",
+      "channel_name": "Shiori Novella Ch. hololive",
+      "published_at": "20261229",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/iIUv46lTYR0",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "GFmgM2bMUrk",
+      "title": "We see the aura✨✨😎💯🔥#aura #aurafarming #train #fail #hololive",
+      "channel_handle": "hololiveenglish",
+      "channel_name": "hololive English",
+      "published_at": "20261230",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/GFmgM2bMUrk",
       "status": "unreviewed",
       "note": null
     }

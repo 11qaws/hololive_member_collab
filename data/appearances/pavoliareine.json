@@ -1,6 +1,6 @@
 {
   "target": "pavoliareine",
-  "count": 1058,
+  "count": 1059,
   "appearances": [
     {
       "video_id": "XqtmxbIUVAs",
@@ -11637,6 +11637,17 @@
       "published_at": "20261228",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/Cw94Sr0El3M",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "rQHvX_ea0vC",
+      "title": "【holo Out, holo In 2026】COUNTDOWN LIVE 2026▷2027",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261231",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/rQHvX_ea0vC",
       "status": "unreviewed",
       "note": null
     }

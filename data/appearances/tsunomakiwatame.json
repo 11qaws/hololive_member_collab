@@ -1,6 +1,6 @@
 {
   "target": "tsunomakiwatame",
-  "count": 1917,
+  "count": 1920,
   "appearances": [
     {
       "video_id": "C58svASFnvI",
@@ -21086,6 +21086,39 @@
       "published_at": "20261228",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/pEDkqNEZUgs",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "rQHvX_ea0vC",
+      "title": "【holo Out, holo In 2026】COUNTDOWN LIVE 2026▷2027",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261231",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/rQHvX_ea0vC",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "voyC1Tu_NEs",
+      "title": "【歌枠】 夜にまったり歌っていこうか【ときのそら/ホロライブ】",
+      "channel_handle": "tokinosora",
+      "channel_name": "SoraCh. ときのそらチャンネル",
+      "published_at": "20261229",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/voyC1Tu_NEs",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "hrIMLhWod4Y",
+      "title": "今年最後の配信!!!!!!!!!!!!!!!!【星街すいせい / #ほしまちすたじお】",
+      "channel_handle": "hoshimachisuisei",
+      "channel_name": "Suisei Channel",
+      "published_at": "20261229",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/hrIMLhWod4Y",
       "status": "unreviewed",
       "note": null
     }
