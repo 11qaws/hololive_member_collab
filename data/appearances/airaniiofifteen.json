@@ -1,6 +1,6 @@
 {
   "target": "airaniiofifteen",
-  "count": 1196,
+  "count": 1200,
   "appearances": [
     {
       "video_id": "1YmpbSWWDaI",
@@ -13155,6 +13155,50 @@
       "published_at": "20261231",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/rQHvX_ea0vC",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "1hEmuJOxNTI",
+      "title": "【年末超特番】ゆくホロくるホロ & COUNTDOWN LIVE 2026▷2027",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261116",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/1hEmuJOxNTI",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "dSmuZxqzl6k",
+      "title": "【hololive Dreams】Lets try and check IoRisu gacha luck !!!【#holodori #ホロドリ】",
+      "channel_handle": "ayunda_risu",
+      "channel_name": "Ayunda Risu Ch. hololive",
+      "published_at": "20261231",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/dSmuZxqzl6k",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "iO6HpTtHXac",
+      "title": "【hololive Dreams】IoRisu is back playing holodori !!!【#holodori #ホロドリ】",
+      "channel_handle": "ayunda_risu",
+      "channel_name": "Ayunda Risu Ch. hololive",
+      "published_at": "20261230",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/iO6HpTtHXac",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "A4XSvChobrM",
+      "title": "#IORISU Trucking ~!!!!!!",
+      "channel_handle": "ayunda_risu",
+      "channel_name": "Ayunda Risu Ch. hololive",
+      "published_at": "20261230",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/A4XSvChobrM",
       "status": "unreviewed",
       "note": null
     }

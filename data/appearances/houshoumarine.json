@@ -1,6 +1,6 @@
 {
   "target": "houshoumarine",
-  "count": 1747,
+  "count": 1749,
   "appearances": [
     {
       "video_id": "o2FPFGroPQQ",
@@ -19216,6 +19216,28 @@
       "published_at": "20261229",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/1nOV5h2YssM",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "VBnggasAqBY",
+      "title": "【2026大晦日】今年も年越しは3期生と一緒!みんなで新年を迎えるぞ~!!!ぺこ!【ホロライブ/兎田ぺこら/不知火フレア/白銀ノエル/宝鐘マリン】",
+      "channel_handle": "usadapekora",
+      "channel_name": "Pekora Ch. 兎田ぺこら",
+      "published_at": "20261230",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/VBnggasAqBY",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "NThMtvUW-i4",
+      "title": "【MV】兎田ぺこら/宝鐘マリン/輪堂千速 「ただいま おかえり 帰れる場所」 | ガンダム×ホロライブコラボMV第1弾",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261227",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/NThMtvUW-i4",
       "status": "unreviewed",
       "note": null
     }

@@ -1,6 +1,6 @@
 {
   "target": "otonosekanade",
-  "count": 2451,
+  "count": 2455,
   "entries": [
     {
       "video_id": "QhiKqajK5OI",
@@ -63,6 +63,18 @@
       "paired_self": null
     },
     {
+      "video_id": "iDq7dM5INic",
+      "title": "【 年越し 】COUNTDOWN LIVE 2026▷2027同時視聴!!【音乃瀬奏】#ReGLOSS",
+      "published_at": "20261231",
+      "url": "https://youtu.be/iDq7dM5INic",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/iDq7dM5INic/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
       "video_id": "rQHvX_ea0vC",
       "title": "【holo Out, holo In 2026】COUNTDOWN LIVE 2026▷2027",
       "published_at": "20261231",
@@ -95,6 +107,18 @@
       "thumbnail": "https://img.youtube.com/vi/wr90MlFwspM/mqdefault.jpg",
       "partner_handle": "",
       "partner_name": "",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "XVIdQmUJOmc",
+      "title": "【#ReGLOSS名言カルタ】これまでの名言を詰め込んだ巨大カルタで本気バトル!?   #ReGLOSS #VTuber #Shorts",
+      "published_at": "20261230",
+      "url": "https://youtu.be/XVIdQmUJOmc",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/XVIdQmUJOmc/mqdefault.jpg",
+      "partner_handle": "hololivedev_is",
+      "partner_name": "hololive ReGLOSS",
       "sub_entries": [],
       "paired_self": null
     },
@@ -189,6 +213,18 @@
       "url": "https://youtu.be/VDvg5ICjZu4",
       "entry_type": "collab",
       "thumbnail": "https://img.youtube.com/vi/VDvg5ICjZu4/mqdefault.jpg",
+      "partner_handle": "hololivedev_is",
+      "partner_name": "hololive ReGLOSS",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "bP4yieSGhOQ",
+      "title": "【2027】新年から大暴れ!!巨大カルタでガチ争奪戦!【#ReGLOSS名言カルタ】",
+      "published_at": "20261228",
+      "url": "https://youtu.be/bP4yieSGhOQ",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/bP4yieSGhOQ/mqdefault.jpg",
       "partner_handle": "hololivedev_is",
       "partner_name": "hololive ReGLOSS",
       "sub_entries": [],
@@ -1043,6 +1079,18 @@
       "thumbnail": "https://img.youtube.com/vi/OEVnjgkzn-0/mqdefault.jpg",
       "partner_handle": "hololivedev_is",
       "partner_name": "hololive ReGLOSS",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "1hEmuJOxNTI",
+      "title": "【年末超特番】ゆくホロくるホロ & COUNTDOWN LIVE 2026▷2027",
+      "published_at": "20261116",
+      "url": "https://youtu.be/1hEmuJOxNTI",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/1hEmuJOxNTI/mqdefault.jpg",
+      "partner_handle": "hololive",
+      "partner_name": "hololive ホロライブ - VTuber Group",
       "sub_entries": [],
       "paired_self": null
     },

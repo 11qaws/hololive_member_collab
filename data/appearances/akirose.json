@@ -1,6 +1,6 @@
 {
   "target": "akirose",
-  "count": 1351,
+  "count": 1352,
   "appearances": [
     {
       "video_id": "h0jykfxgmj0",
@@ -14860,6 +14860,17 @@
       "published_at": "20261228",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/Cw94Sr0El3M",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "nRk3mAhrtbE",
+      "title": "【#ホロ格付け2027】後輩が先輩を好き勝手に格付け??!ホロライブ!先輩格付けランキング!【ホロライブ/大空スバル】",
+      "channel_handle": "oozora_subaru",
+      "channel_name": "Subaru Ch. 大空スバル",
+      "published_at": "20261230",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/nRk3mAhrtbE",
       "status": "unreviewed",
       "note": null
     }

@@ -1,6 +1,6 @@
 {
   "target": "hakosbaelz",
-  "count": 1347,
+  "count": 1349,
   "appearances": [
     {
       "video_id": "b0h8kilUBQk",
@@ -14816,6 +14816,28 @@
       "published_at": "20261229",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/YSIb4V9R24I",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "1hEmuJOxNTI",
+      "title": "【年末超特番】ゆくホロくるホロ & COUNTDOWN LIVE 2026▷2027",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261116",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/1hEmuJOxNTI",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "7HbUrLBM49Y",
+      "title": "【1000 IRON CHALLENGE #ホロ鉄千】0,1 luck = 1 iron. luck give me now! 運をくださーい!!【Minecraft】",
+      "channel_handle": "kaelakovalskia",
+      "channel_name": "Kaela Kovalskia Ch. hololive",
+      "published_at": "20261230",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/7HbUrLBM49Y",
       "status": "unreviewed",
       "note": null
     }

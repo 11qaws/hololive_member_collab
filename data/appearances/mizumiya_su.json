@@ -1,6 +1,6 @@
 {
   "target": "mizumiya_su",
-  "count": 1442,
+  "count": 1444,
   "appearances": [
     {
       "video_id": "cHJXLXU79Nc",
@@ -15861,6 +15861,28 @@
       "published_at": "20261227",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/MMRkXBFCWDA",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "1hEmuJOxNTI",
+      "title": "【年末超特番】ゆくホロくるホロ & COUNTDOWN LIVE 2026▷2027",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261116",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/1hEmuJOxNTI",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "TO5QCFV3Lcc",
+      "title": "【 #ホロ鉄千 】チーム弐!!!鉄を集めろおおお!!!【音乃瀬奏】#ReGLOSS",
+      "channel_handle": "otonosekanade",
+      "channel_name": "Kanade Ch. 音乃瀬奏 ‐ ReGLOSS",
+      "published_at": "20261230",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/TO5QCFV3Lcc",
       "status": "unreviewed",
       "note": null
     }

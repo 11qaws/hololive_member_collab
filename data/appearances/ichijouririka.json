@@ -1,6 +1,6 @@
 {
   "target": "ichijouririka",
-  "count": 1576,
+  "count": 1580,
   "appearances": [
     {
       "video_id": "RGlLewvi5i4",
@@ -17335,6 +17335,50 @@
       "published_at": "20261229",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/7lNx_s2cCTY",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "bP4yieSGhOQ",
+      "title": "【2027】新年から大暴れ!!巨大カルタでガチ争奪戦!【#ReGLOSS名言カルタ】",
+      "channel_handle": "hololivedev_is",
+      "channel_name": "hololive ReGLOSS",
+      "published_at": "20261228",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/bP4yieSGhOQ",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "1hEmuJOxNTI",
+      "title": "【年末超特番】ゆくホロくるホロ & COUNTDOWN LIVE 2026▷2027",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261116",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/1hEmuJOxNTI",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "TO5QCFV3Lcc",
+      "title": "【 #ホロ鉄千 】チーム弐!!!鉄を集めろおおお!!!【音乃瀬奏】#ReGLOSS",
+      "channel_handle": "otonosekanade",
+      "channel_name": "Kanade Ch. 音乃瀬奏 ‐ ReGLOSS",
+      "published_at": "20261230",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/TO5QCFV3Lcc",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "XVIdQmUJOmc",
+      "title": "【#ReGLOSS名言カルタ】これまでの名言を詰め込んだ巨大カルタで本気バトル!?   #ReGLOSS #VTuber #Shorts",
+      "channel_handle": "hololivedev_is",
+      "channel_name": "hololive ReGLOSS",
+      "published_at": "20261230",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/XVIdQmUJOmc",
       "status": "unreviewed",
       "note": null
     }

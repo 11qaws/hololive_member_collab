@@ -1,6 +1,6 @@
 {
   "target": "yuzuki_choco",
-  "count": 1100,
+  "count": 1103,
   "appearances": [
     {
       "video_id": "QpYSkEMJeTM",
@@ -12099,6 +12099,39 @@
       "published_at": "20261231",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/rQHvX_ea0vC",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "8LIivYJT5X4",
+      "title": "【重大発表あり!】2027年、羊が何かを企んでいる……!?🐏🎍【角巻わため/ホロライブ】",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261221",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/8LIivYJT5X4",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "1hEmuJOxNTI",
+      "title": "【年末超特番】ゆくホロくるホロ & COUNTDOWN LIVE 2026▷2027",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261116",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/1hEmuJOxNTI",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "CzvwIH12cxM",
+      "title": "【あるある】年末にVTuberが帰省した時に経験すること #hololive #ホロライブ",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261230",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/CzvwIH12cxM",
       "status": "unreviewed",
       "note": null
     }

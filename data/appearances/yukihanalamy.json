@@ -1,6 +1,6 @@
 {
   "target": "yukihanalamy",
-  "count": 1446,
+  "count": 1448,
   "appearances": [
     {
       "video_id": "aVnsgjemlxz",
@@ -15905,6 +15905,28 @@
       "published_at": "20261231",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/rQHvX_ea0vC",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "nRk3mAhrtbE",
+      "title": "【#ホロ格付け2027】後輩が先輩を好き勝手に格付け??!ホロライブ!先輩格付けランキング!【ホロライブ/大空スバル】",
+      "channel_handle": "oozora_subaru",
+      "channel_name": "Subaru Ch. 大空スバル",
+      "published_at": "20261230",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/nRk3mAhrtbE",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "1hEmuJOxNTI",
+      "title": "【年末超特番】ゆくホロくるホロ & COUNTDOWN LIVE 2026▷2027",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261116",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/1hEmuJOxNTI",
       "status": "unreviewed",
       "note": null
     }

@@ -1,6 +1,6 @@
 {
   "target": "mococo_abyssgard",
-  "count": 2433,
+  "count": 2436,
   "entries": [
     {
       "video_id": "nHXh0p-xEQd",
@@ -47,6 +47,30 @@
       "thumbnail": "https://img.youtube.com/vi/rQHvX_ea0vC/mqdefault.jpg",
       "partner_handle": "hololive",
       "partner_name": "hololive ホロライブ - VTuber Group",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "Y9LH4PetTx0",
+      "title": "【HITMAN】ending the year with a violent bang 🐾🩵 【FUWAWA SOLO】",
+      "published_at": "20261230",
+      "url": "https://youtu.be/Y9LH4PetTx0",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/Y9LH4PetTx0/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "7FDb_XIKcuY",
+      "title": "【WATCHALONG: ELF】we all have a little elf inside of us 🐾🩵 【MEMBERS ONLY】",
+      "published_at": "20261230",
+      "url": "https://youtu.be/7FDb_XIKcuY",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/7FDb_XIKcuY/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
       "sub_entries": [],
       "paired_self": null
     },
@@ -443,6 +467,18 @@
       "thumbnail": "https://img.youtube.com/vi/0MD-iYNKS7k/mqdefault.jpg",
       "partner_handle": "hololiveenglish",
       "partner_name": "hololive English",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "1hEmuJOxNTI",
+      "title": "【年末超特番】ゆくホロくるホロ & COUNTDOWN LIVE 2026▷2027",
+      "published_at": "20261116",
+      "url": "https://youtu.be/1hEmuJOxNTI",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/1hEmuJOxNTI/mqdefault.jpg",
+      "partner_handle": "hololive",
+      "partner_name": "hololive ホロライブ - VTuber Group",
       "sub_entries": [],
       "paired_self": null
     },

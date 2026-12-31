@@ -1,6 +1,6 @@
 {
   "target": "amanekanata",
-  "count": 1335,
+  "count": 1336,
   "appearances": [
     {
       "video_id": "c5qJc8ArTUo",
@@ -14684,6 +14684,17 @@
       "published_at": "20261226",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/nJm5yr_f5Qs",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "9Cgc66t2kBk",
+      "title": "【Ark: Survival Evolved】へなちょこ悪魔がかなた様からもらったつよつよティラノブリして繁殖する!【ホロライブ/癒月ちょこ】",
+      "channel_handle": "yuzuki_choco",
+      "channel_name": "Choco Ch. 癒月ちょこ",
+      "published_at": "20200804",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/9Cgc66t2kBk",
       "status": "unreviewed",
       "note": null
     }

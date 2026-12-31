@@ -1,6 +1,6 @@
 {
   "target": "akirose",
-  "count": 3582,
+  "count": 3588,
   "entries": [
     {
       "video_id": "5yM0sRU5Oz-",
@@ -27,12 +27,36 @@
       "paired_self": null
     },
     {
+      "video_id": "nRk3mAhrtbE",
+      "title": "【#ホロ格付け2027】後輩が先輩を好き勝手に格付け??!ホロライブ!先輩格付けランキング!【ホロライブ/大空スバル】",
+      "published_at": "20261230",
+      "url": "https://youtu.be/nRk3mAhrtbE",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/nRk3mAhrtbE/mqdefault.jpg",
+      "partner_handle": "oozora_subaru",
+      "partner_name": "Subaru Ch. 大空スバル",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
       "video_id": "IBBfQL1-I94",
       "title": "【#アキちょこナイパレ|第67回】 2027年初!おせちスペシャル!✨~深夜のひとくちラジオ~",
       "published_at": "20261228",
       "url": "https://youtu.be/IBBfQL1-I94",
       "entry_type": "stream",
       "thumbnail": "https://img.youtube.com/vi/IBBfQL1-I94/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "VKx-NjpJdyU",
+      "title": "【#アキちょこナイパレ|第66回】 今年もありがとう!2026年最後のナイパレ✨~深夜のひとくちラジオ~",
+      "published_at": "20261228",
+      "url": "https://youtu.be/VKx-NjpJdyU",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/VKx-NjpJdyU/mqdefault.jpg",
       "partner_handle": "",
       "partner_name": "",
       "sub_entries": [],
@@ -57,18 +81,6 @@
       "url": "https://youtu.be/V_uxdIZ1FGE",
       "entry_type": "stream",
       "thumbnail": "https://img.youtube.com/vi/V_uxdIZ1FGE/mqdefault.jpg",
-      "partner_handle": "",
-      "partner_name": "",
-      "sub_entries": [],
-      "paired_self": null
-    },
-    {
-      "video_id": "VKx-NjpJdyU",
-      "title": "【#アキちょこナイパレ|第66回】 今年もありがとう!2026年最後のナイパレ✨~深夜のひとくちラジオ~",
-      "published_at": "20261221",
-      "url": "https://youtu.be/VKx-NjpJdyU",
-      "entry_type": "stream",
-      "thumbnail": "https://img.youtube.com/vi/VKx-NjpJdyU/mqdefault.jpg",
       "partner_handle": "",
       "partner_name": "",
       "sub_entries": [],
@@ -38715,6 +38727,18 @@
       "paired_self": null
     },
     {
+      "video_id": "8DEJR6RjvYM",
+      "title": "【#ホロライブスプラ大会】初心者3人で団結して勝ちにいくよ！！【アキロゼ/Vtuber】",
+      "published_at": "20191219",
+      "url": "https://youtu.be/8DEJR6RjvYM",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/8DEJR6RjvYM/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
       "video_id": "Bi_YNnaOimk",
       "title": "【#ホロライブスプラ大会】優勝しか興味がないぺこ!!!!!!【ホロライブ/兎田ぺこら】",
       "published_at": "20191219",
@@ -38843,6 +38867,54 @@
       "thumbnail": "https://img.youtube.com/vi/XpJ3s6yIJMQ/mqdefault.jpg",
       "partner_handle": "natsuiromatsuri",
       "partner_name": "Matsuri Channel 夏色まつり",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "MTKUSC6oUKg",
+      "title": "【スプラトゥーン２】脱！初心者の壁！イカ忍者したい！！【ホロライブ大会練習】",
+      "published_at": "20191218",
+      "url": "https://youtu.be/MTKUSC6oUKg",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/MTKUSC6oUKg/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "hf3GuO8M1VE",
+      "title": "【スプラトゥーン２】初コラボだ！！ぺこら&amp;るしあとチーム練【ホロライブ大会練習】",
+      "published_at": "20191218",
+      "url": "https://youtu.be/hf3GuO8M1VE",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/hf3GuO8M1VE/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "EEEanscDlyk",
+      "title": "【悲報】5万人記念配信しようとしたら収益化がなくなっていた件【ホロライブ/アキロゼ】",
+      "published_at": "20191212",
+      "url": "https://youtu.be/EEEanscDlyk",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/EEEanscDlyk/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "_Tbg1Xyf8Ks",
+      "title": "【お絵かき心理テスト】何かいてるかわからないって言われるんですが、心理テストできますか？【アキロゼ/夏色まつり】",
+      "published_at": "20191211",
+      "url": "https://youtu.be/_Tbg1Xyf8Ks",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/_Tbg1Xyf8Ks/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
       "sub_entries": [],
       "paired_self": null
     },

@@ -1,6 +1,6 @@
 {
   "target": "isakiriona",
-  "count": 1370,
+  "count": 1373,
   "appearances": [
     {
       "video_id": "KP63-KJkjvg",
@@ -15069,6 +15069,39 @@
       "published_at": "20261231",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/rQHvX_ea0vC",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "1hEmuJOxNTI",
+      "title": "【年末超特番】ゆくホロくるホロ & COUNTDOWN LIVE 2026▷2027",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261116",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/1hEmuJOxNTI",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "Jjfd8iwqHqA",
+      "title": "【 ホロドリ】リオニコでホロドリ勝負!【虎金妃笑虎/響咲リオナ】",
+      "channel_handle": "koganei_niko",
+      "channel_name": "Niko Ch. 虎金妃笑虎 - FLOW GLOW",
+      "published_at": "20261230",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/Jjfd8iwqHqA",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "5vQcSrQD4QA",
+      "title": "リオーナの新曲「Reverberate」でLET'S GROOVE!What a Cool Song!~ #shorts #vtuber #響咲リオナ #Reverberate",
+      "channel_handle": "aniamelfissa",
+      "channel_name": "Anya Melfissa Ch. hololive",
+      "published_at": "20261230",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/5vQcSrQD4QA",
       "status": "unreviewed",
       "note": null
     }

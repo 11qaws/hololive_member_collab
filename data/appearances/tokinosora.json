@@ -1,6 +1,6 @@
 {
   "target": "tokinosora",
-  "count": 892,
+  "count": 893,
   "appearances": [
     {
       "video_id": "lKd07PQLCLM",
@@ -9811,6 +9811,17 @@
       "published_at": "20261227",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/MMRkXBFCWDA",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "CzvwIH12cxM",
+      "title": "【あるある】年末にVTuberが帰省した時に経験すること #hololive #ホロライブ",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261230",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/CzvwIH12cxM",
       "status": "unreviewed",
       "note": null
     }

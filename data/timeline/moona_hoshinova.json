@@ -1,6 +1,6 @@
 {
   "target": "moona_hoshinova",
-  "count": 2748,
+  "count": 2752,
   "entries": [
     {
       "video_id": "5yM0sRU5Oz-",
@@ -51,8 +51,44 @@
       "paired_self": null
     },
     {
+      "video_id": "RGmF4N9vcdQ",
+      "title": "【Hololive Dreams】Do the Puka Puka Fight with Me! Part 2【hololive | moona】",
+      "published_at": "20261230",
+      "url": "https://youtu.be/RGmF4N9vcdQ",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/RGmF4N9vcdQ/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "Ny3Fg8Nq1sE",
+      "title": "【Hololive Dreams】Do the Puka Puka Fight with Me! PART 1【hololive | moona】",
+      "published_at": "20261230",
+      "url": "https://youtu.be/Ny3Fg8Nq1sE",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/Ny3Fg8Nq1sE/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "ARGS4b7Hm-w",
+      "title": "【#ホロ鉄千】THE 1000 IRON CHALLENGE....!!!!",
+      "published_at": "20261230",
+      "url": "https://youtu.be/ARGS4b7Hm-w",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/ARGS4b7Hm-w/mqdefault.jpg",
+      "partner_handle": "ninomaeinanis",
+      "partner_name": "Ninomae Ina'nis Ch. hololive",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
       "video_id": "YNTfLcecOpg",
-      "title": "【Minecraft】All I Want for New Year Is Iron【hololive | moona】",
+      "title": "【Minecraft】#ホロ鉄千 All I Want for New Year Is Iron【hololive | moona】",
       "published_at": "20261229",
       "url": "https://youtu.be/YNTfLcecOpg",
       "entry_type": "stream",
@@ -333,6 +369,18 @@
       "url": "https://youtu.be/fwKyf3sRw5k",
       "entry_type": "collab",
       "thumbnail": "https://img.youtube.com/vi/fwKyf3sRw5k/mqdefault.jpg",
+      "partner_handle": "hololive",
+      "partner_name": "hololive ホロライブ - VTuber Group",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "1hEmuJOxNTI",
+      "title": "【年末超特番】ゆくホロくるホロ & COUNTDOWN LIVE 2026▷2027",
+      "published_at": "20261116",
+      "url": "https://youtu.be/1hEmuJOxNTI",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/1hEmuJOxNTI/mqdefault.jpg",
       "partner_handle": "hololive",
       "partner_name": "hololive ホロライブ - VTuber Group",
       "sub_entries": [],

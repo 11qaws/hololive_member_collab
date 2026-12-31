@@ -1,6 +1,6 @@
 {
   "target": "mococo_abyssgard",
-  "count": 1286,
+  "count": 1287,
   "appearances": [
     {
       "video_id": "TB1o1nprSGI",
@@ -14145,6 +14145,17 @@
       "published_at": "20261231",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/rQHvX_ea0vC",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "1hEmuJOxNTI",
+      "title": "【年末超特番】ゆくホロくるホロ & COUNTDOWN LIVE 2026▷2027",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261116",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/1hEmuJOxNTI",
       "status": "unreviewed",
       "note": null
     }

@@ -1,6 +1,6 @@
 {
   "target": "tokinosora",
-  "count": 3336,
+  "count": 3338,
   "entries": [
     {
       "video_id": "5yM0sRU5Oz-",
@@ -45,6 +45,30 @@
       "url": "https://youtu.be/rQHvX_ea0vC",
       "entry_type": "collab",
       "thumbnail": "https://img.youtube.com/vi/rQHvX_ea0vC/mqdefault.jpg",
+      "partner_handle": "hololive",
+      "partner_name": "hololive ホロライブ - VTuber Group",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "YqapM-Y1K4U",
+      "title": "【Vampire Survivors】深夜にまったり遊んでいく!【ときのそら/ホロライブ】",
+      "published_at": "20261230",
+      "url": "https://youtu.be/YqapM-Y1K4U",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/YqapM-Y1K4U/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "CzvwIH12cxM",
+      "title": "【あるある】年末にVTuberが帰省した時に経験すること #hololive #ホロライブ",
+      "published_at": "20261230",
+      "url": "https://youtu.be/CzvwIH12cxM",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/CzvwIH12cxM/mqdefault.jpg",
       "partner_handle": "hololive",
       "partner_name": "hololive ホロライブ - VTuber Group",
       "sub_entries": [],

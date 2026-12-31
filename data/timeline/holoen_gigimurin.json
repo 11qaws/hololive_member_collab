@@ -1,6 +1,6 @@
 {
   "target": "holoen_gigimurin",
-  "count": 1668,
+  "count": 1669,
   "entries": [
     {
       "video_id": "oq62Hmf6VCU",
@@ -89,7 +89,7 @@
     {
       "video_id": "7jgQfD6p5Fg",
       "title": "【DEADLOCK】we deserve this",
-      "published_at": "20261228",
+      "published_at": "20261229",
       "url": "https://youtu.be/7jgQfD6p5Fg",
       "entry_type": "stream",
       "thumbnail": "https://img.youtube.com/vi/7jgQfD6p5Fg/mqdefault.jpg",
@@ -539,6 +539,18 @@
       "thumbnail": "https://img.youtube.com/vi/wPe0DW46bRY/mqdefault.jpg",
       "partner_handle": "nerissaravencroft",
       "partner_name": "Nerissa Ravencroft Ch. hololive",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "1hEmuJOxNTI",
+      "title": "【年末超特番】ゆくホロくるホロ & COUNTDOWN LIVE 2026▷2027",
+      "published_at": "20261116",
+      "url": "https://youtu.be/1hEmuJOxNTI",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/1hEmuJOxNTI/mqdefault.jpg",
+      "partner_handle": "hololive",
+      "partner_name": "hololive ホロライブ - VTuber Group",
       "sub_entries": [],
       "paired_self": null
     },

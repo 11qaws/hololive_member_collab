@@ -1,6 +1,6 @@
 {
   "target": "ourokronii",
-  "count": 1113,
+  "count": 1115,
   "appearances": [
     {
       "video_id": "u5ice9Ud8Rk",
@@ -12242,6 +12242,28 @@
       "published_at": "20261230",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/GFmgM2bMUrk",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "1hEmuJOxNTI",
+      "title": "【年末超特番】ゆくホロくるホロ & COUNTDOWN LIVE 2026▷2027",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261116",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/1hEmuJOxNTI",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "DAvBszmNkBQ",
+      "title": "【WOULD YOU RATHER】Year-End Drinking Party with PIZZATIME! ~",
+      "channel_handle": "holoen_raorapanthera",
+      "channel_name": "Raora Panthera Ch. hololive",
+      "published_at": "20261230",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/DAvBszmNkBQ",
       "status": "unreviewed",
       "note": null
     }
