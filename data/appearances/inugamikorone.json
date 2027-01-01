@@ -1,6 +1,6 @@
 {
   "target": "inugamikorone",
-  "count": 1185,
+  "count": 1186,
   "appearances": [
     {
       "video_id": "iMqmBxo-Esw",
@@ -13034,6 +13034,17 @@
       "published_at": "20261228",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/AO642IAiDb4",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "VZ0FTdXxE_4",
+      "title": "【#みこちと初日の出】みこちと初日の出2027みるにぇ!🌅35pライブカメラあり‼️【ホロライブ/さくらみこ】",
+      "channel_handle": "sakuramiko",
+      "channel_name": "Miko Ch. さくらみこ",
+      "published_at": "20261231",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/VZ0FTdXxE_4",
       "status": "unreviewed",
       "note": null
     }

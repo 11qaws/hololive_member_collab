@@ -1,6 +1,6 @@
 {
   "target": "rindo_chihaya",
-  "count": 2526,
+  "count": 2529,
   "entries": [
     {
       "video_id": "S0sVsWiJTcs",
@@ -51,6 +51,30 @@
       "paired_self": null
     },
     {
+      "video_id": "uajO1oVjw4Q",
+      "title": "【Detroit: Become Human 】新年1発目はデトロイト!!!!選択するぞ!!!【#輪堂千速 / #hololive #FLOWGLOW 】",
+      "published_at": "20261231",
+      "url": "https://youtu.be/uajO1oVjw4Q",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/uajO1oVjw4Q/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "j-9u-4EGz5M",
+      "title": "【雑談/CHAT 】2027!あけましておめでとう!!!!!!!!!【#輪堂千速 / #hololive #FLOWGLOW 】",
+      "published_at": "20261231",
+      "url": "https://youtu.be/j-9u-4EGz5M",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/j-9u-4EGz5M/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
       "video_id": "MjFIikDsvtg",
       "title": "【マネちゃんセレクション切り抜き】めrrrrろんぱん!!#shorts #切り抜き",
       "published_at": "20261231",
@@ -83,6 +107,18 @@
       "thumbnail": "https://img.youtube.com/vi/rQHvX_ea0vC/mqdefault.jpg",
       "partner_handle": "hololive",
       "partner_name": "hololive ホロライブ - VTuber Group",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "L67RXEGsRnw",
+      "title": "【運ゲー】第七回 サイコロ9個ゾロ目出す配信!! 7個で告知あり!!【白上フブキ/ホロライブ",
+      "published_at": "20261231",
+      "url": "https://youtu.be/L67RXEGsRnw",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/L67RXEGsRnw/mqdefault.jpg",
+      "partner_handle": "shirakamifubuki",
+      "partner_name": "フブキCh。白上フブキ",
       "sub_entries": [],
       "paired_self": null
     },

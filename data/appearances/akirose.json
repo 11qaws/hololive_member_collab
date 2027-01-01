@@ -1,6 +1,6 @@
 {
   "target": "akirose",
-  "count": 1352,
+  "count": 1360,
   "appearances": [
     {
       "video_id": "h0jykfxgmj0",
@@ -14871,6 +14871,94 @@
       "published_at": "20261230",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/nRk3mAhrtbE",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "1hEmuJOxNTI",
+      "title": "【年末超特番】ゆくホロくるホロ & COUNTDOWN LIVE 2026▷2027",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261116",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/1hEmuJOxNTI",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "VeSGhjDdX9w",
+      "title": "【#獅白杯2nd / Day1】獅白杯2nd STREET FIGHTER 6 powered by GALLERIA Day1【獅白ぼたん/ホロライブ】",
+      "channel_handle": "shishirobotan",
+      "channel_name": "Botan Ch.獅白ぼたん",
+      "published_at": "20241013",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/VeSGhjDdX9w",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "SsurGH2N8ck",
+      "title": "【 #ホロARK 】ホロARK7日目!!レイドやイベントなどなど【常闇トワ/ホロライブ】",
+      "channel_handle": "tokoyamitowa",
+      "channel_name": "Towa Ch. 常闇トワ",
+      "published_at": "20240729",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/SsurGH2N8ck",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "WISmLW6o3TE",
+      "title": "【#獅白杯】獅白杯 STREET FIGHTER 6 powered by GALLERIA【獅白ぼたん/ホロライブ】",
+      "channel_handle": "shishirobotan",
+      "channel_name": "Botan Ch.獅白ぼたん",
+      "published_at": "20240331",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/WISmLW6o3TE",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "KIHw-ZQmR2s",
+      "title": "【 #ホロ麻雀チーム大会 】運命のチーム抽選会ッ!!!🀄✨【博衣こより/ホロライブ】",
+      "channel_handle": "hakuikoyori",
+      "channel_name": "Koyori ch. 博衣こより - holoX -",
+      "published_at": "20240325",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/KIHw-ZQmR2s",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "JQpi7iiR5lc",
+      "title": "【#ホロライブの壺】妖精さん達がお悩み解決!!!!!ホロライバーの主張!!!!!!!【ホロライブ】",
+      "channel_handle": "oozora_subaru",
+      "channel_name": "Subaru Ch. 大空スバル",
+      "published_at": "20231230",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/JQpi7iiR5lc",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "CFrIX1tPSBY",
+      "title": "【ホロライブ画伯クイズ】画伯の絵だけを見て何を描いているか当てられますか？【ホロライブ】",
+      "channel_handle": "natsuiromatsuri",
+      "channel_name": "Matsuri Channel 夏色まつり",
+      "published_at": "20191220",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/CFrIX1tPSBY",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "gIL4BedD0eg",
+      "title": "【#ホロライブスプラ大会】Aチームには勝利の女神がついてる！？",
+      "channel_handle": "hoshimachisuisei",
+      "channel_name": "Suisei Channel",
+      "published_at": "20191219",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/gIL4BedD0eg",
       "status": "unreviewed",
       "note": null
     }

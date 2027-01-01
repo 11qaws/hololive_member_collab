@@ -1,6 +1,6 @@
 {
   "target": "ookamimio",
-  "count": 4302,
+  "count": 4309,
   "entries": [
     {
       "video_id": "5yM0sRU5Oz-",
@@ -69,6 +69,78 @@
       "url": "https://youtu.be/rQHvX_ea0vC",
       "entry_type": "collab",
       "thumbnail": "https://img.youtube.com/vi/rQHvX_ea0vC/mqdefault.jpg",
+      "partner_handle": "hololive",
+      "partner_name": "hololive ホロライブ - VTuber Group",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "XL8gO3O8uLQ",
+      "title": "新春🌸ホロライブアソビ大全最強最弱王決定戦🎍【#ホロアソビ大全最強最弱王】",
+      "published_at": "20261231",
+      "url": "https://youtu.be/XL8gO3O8uLQ",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/XL8gO3O8uLQ/mqdefault.jpg",
+      "partner_handle": "sakuramiko",
+      "partner_name": "Miko Ch. さくらみこ",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "CDXv7Mzhl7I",
+      "title": "【抽選会】新春🌸ホロライブアソビ大全最強最弱王決定戦抽選トーナメント&説明会🎍【#ホロアソビ大全最強最弱王】",
+      "published_at": "20261231",
+      "url": "https://youtu.be/CDXv7Mzhl7I",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/CDXv7Mzhl7I/mqdefault.jpg",
+      "partner_handle": "sakuramiko",
+      "partner_name": "Miko Ch. さくらみこ",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "htlMTH3y5WU",
+      "title": "鬼獣乱舞",
+      "published_at": "20261231",
+      "url": "https://youtu.be/htlMTH3y5WU",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/htlMTH3y5WU/mqdefault.jpg",
+      "partner_handle": "hololive",
+      "partner_name": "hololive ホロライブ - VTuber Group",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "nQTNpa4te5g",
+      "title": "鬼獣乱舞 (Instrumental)",
+      "published_at": "20261231",
+      "url": "https://youtu.be/nQTNpa4te5g",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/nQTNpa4te5g/mqdefault.jpg",
+      "partner_handle": "hololive",
+      "partner_name": "hololive ホロライブ - VTuber Group",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "L67RXEGsRnw",
+      "title": "【運ゲー】第七回 サイコロ9個ゾロ目出す配信!! 7個で告知あり!!【白上フブキ/ホロライブ",
+      "published_at": "20261231",
+      "url": "https://youtu.be/L67RXEGsRnw",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/L67RXEGsRnw/mqdefault.jpg",
+      "partner_handle": "shirakamifubuki",
+      "partner_name": "フブキCh。白上フブキ",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "JMOxvo-cZr0",
+      "title": "【MV】鬼獣乱舞 / いろはにほへっと あやふぶみ【 #いろはにほへっとあやふぶみ 】",
+      "published_at": "20261231",
+      "url": "https://youtu.be/JMOxvo-cZr0",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/JMOxvo-cZr0/mqdefault.jpg",
       "partner_handle": "hololive",
       "partner_name": "hololive ホロライブ - VTuber Group",
       "sub_entries": [],
@@ -45611,6 +45683,18 @@
       "thumbnail": "https://img.youtube.com/vi/XpJ3s6yIJMQ/mqdefault.jpg",
       "partner_handle": "natsuiromatsuri",
       "partner_name": "Matsuri Channel 夏色まつり",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "8DEJR6RjvYM",
+      "title": "【#ホロライブスプラ大会】初心者3人で団結して勝ちにいくよ！！【アキロゼ/Vtuber】",
+      "published_at": "20191219",
+      "url": "https://youtu.be/8DEJR6RjvYM",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/8DEJR6RjvYM/mqdefault.jpg",
+      "partner_handle": "akirose",
+      "partner_name": "アキロゼCh。Vtuber/ホロライブ所属",
       "sub_entries": [],
       "paired_self": null
     },

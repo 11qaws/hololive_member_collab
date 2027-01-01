@@ -1,6 +1,6 @@
 {
   "target": "robocosan",
-  "count": 1407,
+  "count": 1410,
   "appearances": [
     {
       "video_id": "HFxJG_uIOd8",
@@ -15476,6 +15476,39 @@
       "published_at": "20261230",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/CzvwIH12cxM",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "WrdbAriAPps",
+      "title": "【公式凸待ち】同時視聴!ARスタジオ見守り配信【#年末年始はホロライブと】",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261222",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/WrdbAriAPps",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "1hEmuJOxNTI",
+      "title": "【年末超特番】ゆくホロくるホロ & COUNTDOWN LIVE 2026▷2027",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261116",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/1hEmuJOxNTI",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "8DEJR6RjvYM",
+      "title": "【#ホロライブスプラ大会】初心者3人で団結して勝ちにいくよ！！【アキロゼ/Vtuber】",
+      "channel_handle": "akirose",
+      "channel_name": "アキロゼCh。Vtuber/ホロライブ所属",
+      "published_at": "20191219",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/8DEJR6RjvYM",
       "status": "unreviewed",
       "note": null
     }

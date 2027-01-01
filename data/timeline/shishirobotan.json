@@ -1,6 +1,6 @@
 {
   "target": "shishirobotan",
-  "count": 3525,
+  "count": 3527,
   "entries": [
     {
       "video_id": "oq62Hmf6VCU",
@@ -11,6 +11,18 @@
       "thumbnail": "https://img.youtube.com/vi/oq62Hmf6VCU/mqdefault.jpg",
       "partner_handle": "hololive",
       "partner_name": "hololive ホロライブ - VTuber Group",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "R_gpEYCwt3o",
+      "title": "【ゲーム福袋 開封2027】PS2&PS3ソフト合計100本福袋を開ける正月配信🎍【獅白ぼたん/ホロライブ】",
+      "published_at": "20261231",
+      "url": "https://youtu.be/R_gpEYCwt3o",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/R_gpEYCwt3o/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
       "sub_entries": [],
       "paired_self": null
     },
@@ -167,6 +179,18 @@
       "thumbnail": "https://img.youtube.com/vi/Urti94kGcqk/mqdefault.jpg",
       "partner_handle": "",
       "partner_name": "",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "WrdbAriAPps",
+      "title": "【公式凸待ち】同時視聴!ARスタジオ見守り配信【#年末年始はホロライブと】",
+      "published_at": "20261222",
+      "url": "https://youtu.be/WrdbAriAPps",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/WrdbAriAPps/mqdefault.jpg",
+      "partner_handle": "hololive",
+      "partner_name": "hololive ホロライブ - VTuber Group",
       "sub_entries": [],
       "paired_self": null
     },

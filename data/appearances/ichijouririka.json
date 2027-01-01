@@ -1,6 +1,6 @@
 {
   "target": "ichijouririka",
-  "count": 1580,
+  "count": 1582,
   "appearances": [
     {
       "video_id": "RGlLewvi5i4",
@@ -17379,6 +17379,28 @@
       "published_at": "20261230",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/XVIdQmUJOmc",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "AAguqWr4twQ",
+      "title": "#ReGLOSS_ARLIVE での #Gratitune ✨ アーカイブチケットは1/5まで...! #ReGLOSS #VTuber #Shorts",
+      "channel_handle": "hololivedev_is",
+      "channel_name": "hololive ReGLOSS",
+      "published_at": "20261231",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/AAguqWr4twQ",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "WrdbAriAPps",
+      "title": "【公式凸待ち】同時視聴!ARスタジオ見守り配信【#年末年始はホロライブと】",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261222",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/WrdbAriAPps",
       "status": "unreviewed",
       "note": null
     }

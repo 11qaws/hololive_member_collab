@@ -1,6 +1,6 @@
 {
   "target": "tokinosora",
-  "count": 893,
+  "count": 894,
   "appearances": [
     {
       "video_id": "lKd07PQLCLM",
@@ -9822,6 +9822,17 @@
       "published_at": "20261230",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/CzvwIH12cxM",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "1hEmuJOxNTI",
+      "title": "【年末超特番】ゆくホロくるホロ & COUNTDOWN LIVE 2026▷2027",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261116",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/1hEmuJOxNTI",
       "status": "unreviewed",
       "note": null
     }

@@ -1,6 +1,6 @@
 {
   "target": "hoshimachisuisei",
-  "count": 1536,
+  "count": 1537,
   "appearances": [
     {
       "video_id": "2qwcnPaszhA",
@@ -16895,6 +16895,17 @@
       "published_at": "20261227",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/MMRkXBFCWDA",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "8DEJR6RjvYM",
+      "title": "【#ホロライブスプラ大会】初心者3人で団結して勝ちにいくよ！！【アキロゼ/Vtuber】",
+      "channel_handle": "akirose",
+      "channel_name": "アキロゼCh。Vtuber/ホロライブ所属",
+      "published_at": "20191219",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/8DEJR6RjvYM",
       "status": "unreviewed",
       "note": null
     }

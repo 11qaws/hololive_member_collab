@@ -1,6 +1,6 @@
 {
   "target": "tokoyamitowa",
-  "count": 1754,
+  "count": 1755,
   "appearances": [
     {
       "video_id": "zRfugM7ZT4M",
@@ -19293,6 +19293,17 @@
       "published_at": "20261116",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/1hEmuJOxNTI",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "WrdbAriAPps",
+      "title": "【公式凸待ち】同時視聴!ARスタジオ見守り配信【#年末年始はホロライブと】",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261222",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/WrdbAriAPps",
       "status": "unreviewed",
       "note": null
     }

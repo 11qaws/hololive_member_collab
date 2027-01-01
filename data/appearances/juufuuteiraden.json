@@ -1,6 +1,6 @@
 {
   "target": "juufuuteiraden",
-  "count": 1010,
+  "count": 1011,
   "appearances": [
     {
       "video_id": "azxyUy7t_gw",
@@ -11109,6 +11109,17 @@
       "published_at": "20261230",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/XVIdQmUJOmc",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "AAguqWr4twQ",
+      "title": "#ReGLOSS_ARLIVE での #Gratitune ✨ アーカイブチケットは1/5まで...! #ReGLOSS #VTuber #Shorts",
+      "channel_handle": "hololivedev_is",
+      "channel_name": "hololive ReGLOSS",
+      "published_at": "20261231",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/AAguqWr4twQ",
       "status": "unreviewed",
       "note": null
     }

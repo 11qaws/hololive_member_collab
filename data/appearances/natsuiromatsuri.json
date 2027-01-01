@@ -1,6 +1,6 @@
 {
   "target": "natsuiromatsuri",
-  "count": 1602,
+  "count": 1605,
   "appearances": [
     {
       "video_id": "h7XYjbvnoHc",
@@ -17621,6 +17621,39 @@
       "published_at": "20261230",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/CzvwIH12cxM",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "9h1tBRC2sCY",
+      "title": "【2026▷2027年越し】一緒に年越し🎍今年の目標振り返り&来年の目標決め& #holocountdown2026 ミラー配信も📺【博衣こより/ホロライブ】",
+      "channel_handle": "hakuikoyori",
+      "channel_name": "Koyori ch. 博衣こより - holoX -",
+      "published_at": "20261230",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/9h1tBRC2sCY",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "8DEJR6RjvYM",
+      "title": "【#ホロライブスプラ大会】初心者3人で団結して勝ちにいくよ！！【アキロゼ/Vtuber】",
+      "channel_handle": "akirose",
+      "channel_name": "アキロゼCh。Vtuber/ホロライブ所属",
+      "published_at": "20191219",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/8DEJR6RjvYM",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "_Tbg1Xyf8Ks",
+      "title": "【お絵かき心理テスト】何かいてるかわからないって言われるんですが、心理テストできますか？【アキロゼ/夏色まつり】",
+      "channel_handle": "akirose",
+      "channel_name": "アキロゼCh。Vtuber/ホロライブ所属",
+      "published_at": "20191211",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/_Tbg1Xyf8Ks",
       "status": "unreviewed",
       "note": null
     }

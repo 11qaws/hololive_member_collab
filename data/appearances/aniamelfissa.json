@@ -1,6 +1,6 @@
 {
   "target": "aniamelfissa",
-  "count": 1593,
+  "count": 1595,
   "appearances": [
     {
       "video_id": "BADL5x3Ftzc",
@@ -17522,6 +17522,28 @@
       "published_at": "20261229",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/Ev_tHeH_uJM",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "p5w-jjnlZHo",
+      "title": "【Dumb Ways to Build】STAGE 3 IKZ",
+      "channel_handle": "kobokanaeru",
+      "channel_name": "Kobo Kanaeru Ch. hololive",
+      "published_at": "20270101",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/p5w-jjnlZHo",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "WrdbAriAPps",
+      "title": "【公式凸待ち】同時視聴!ARスタジオ見守り配信【#年末年始はホロライブと】",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261222",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/WrdbAriAPps",
       "status": "unreviewed",
       "note": null
     }

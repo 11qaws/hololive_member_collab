@@ -1,6 +1,6 @@
 {
   "target": "houshoumarine",
-  "count": 1749,
+  "count": 1751,
   "appearances": [
     {
       "video_id": "o2FPFGroPQQ",
@@ -19238,6 +19238,28 @@
       "published_at": "20261227",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/NThMtvUW-i4",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "1hEmuJOxNTI",
+      "title": "【年末超特番】ゆくホロくるホロ & COUNTDOWN LIVE 2026▷2027",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261116",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/1hEmuJOxNTI",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "8DEJR6RjvYM",
+      "title": "【#ホロライブスプラ大会】初心者3人で団結して勝ちにいくよ！！【アキロゼ/Vtuber】",
+      "channel_handle": "akirose",
+      "channel_name": "アキロゼCh。Vtuber/ホロライブ所属",
+      "published_at": "20191219",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/8DEJR6RjvYM",
       "status": "unreviewed",
       "note": null
     }

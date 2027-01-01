@@ -1,6 +1,6 @@
 {
   "target": "nakiri_ayame",
-  "count": 996,
+  "count": 1000,
   "appearances": [
     {
       "video_id": "Z1_nnb7LxYs",
@@ -10955,6 +10955,50 @@
       "published_at": "20261116",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/1hEmuJOxNTI",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "htlMTH3y5WU",
+      "title": "鬼獣乱舞",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261231",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/htlMTH3y5WU",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "nQTNpa4te5g",
+      "title": "鬼獣乱舞 (Instrumental)",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261231",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/nQTNpa4te5g",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "JMOxvo-cZr0",
+      "title": "【MV】鬼獣乱舞 / いろはにほへっと あやふぶみ【 #いろはにほへっとあやふぶみ 】",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261231",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/JMOxvo-cZr0",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "8DEJR6RjvYM",
+      "title": "【#ホロライブスプラ大会】初心者3人で団結して勝ちにいくよ！！【アキロゼ/Vtuber】",
+      "channel_handle": "akirose",
+      "channel_name": "アキロゼCh。Vtuber/ホロライブ所属",
+      "published_at": "20191219",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/8DEJR6RjvYM",
       "status": "unreviewed",
       "note": null
     }

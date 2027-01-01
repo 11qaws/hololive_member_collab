@@ -1,6 +1,6 @@
 {
   "target": "mizumiya_su",
-  "count": 1444,
+  "count": 1445,
   "appearances": [
     {
       "video_id": "cHJXLXU79Nc",
@@ -15883,6 +15883,17 @@
       "published_at": "20261230",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/TO5QCFV3Lcc",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "WrdbAriAPps",
+      "title": "【公式凸待ち】同時視聴!ARスタジオ見守り配信【#年末年始はホロライブと】",
+      "channel_handle": "hololive",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "published_at": "20261222",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/WrdbAriAPps",
       "status": "unreviewed",
       "note": null
     }

@@ -1,6 +1,6 @@
 {
   "target": "irys",
-  "count": 1193,
+  "count": 1200,
   "appearances": [
     {
       "video_id": "TB1o1nprSGI",
@@ -13122,6 +13122,83 @@
       "published_at": "20261116",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/1hEmuJOxNTI",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "8hmYZFLFLD4",
+      "title": "Caesura of Despair by IRyS #holoENshorts #Shorts",
+      "channel_handle": "hololiveenglish",
+      "channel_name": "hololive English",
+      "published_at": "20211228",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/8hmYZFLFLD4",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "mX2WFZdOFEY",
+      "title": "A Cruel Angel's Thesis - Covered by IRyS #holoENshorts #Shorts",
+      "channel_handle": "hololiveenglish",
+      "channel_name": "hololive English",
+      "published_at": "20211226",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/mX2WFZdOFEY",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "NaFTl3iTwGM",
+      "title": "IRySoSilky #holoENshorts #Shorts",
+      "channel_handle": "hololiveenglish",
+      "channel_name": "hololive English",
+      "published_at": "20211224",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/NaFTl3iTwGM",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "D-bQrpCAp24",
+      "title": "IRyS and Baelz Have a Lovers' Quarrell #holoENshorts #Shorts",
+      "channel_handle": "hololiveenglish",
+      "channel_name": "hololive English",
+      "published_at": "20211219",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/D-bQrpCAp24",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "tW2_1sQBZ0k",
+      "title": "IRyS Kills All of Council in Among Us #holoENshorts #Shorts",
+      "channel_handle": "hololiveenglish",
+      "channel_name": "hololive English",
+      "published_at": "20211122",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/tW2_1sQBZ0k",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "YeB6U2hDl5E",
+      "title": "Hope is Coming For You... feat. IRyS #holoENshorts #Shorts",
+      "channel_handle": "hololiveenglish",
+      "channel_name": "hololive English",
+      "published_at": "20211113",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/YeB6U2hDl5E",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "T1gWEXGWRNs",
+      "title": "Introducing #holoENshorts! #Shorts",
+      "channel_handle": "hololiveenglish",
+      "channel_name": "hololive English",
+      "published_at": "20211102",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/T1gWEXGWRNs",
       "status": "unreviewed",
       "note": null
     }

@@ -1,6 +1,6 @@
 {
   "target": "yukihanalamy",
-  "count": 3499,
+  "count": 3500,
   "entries": [
     {
       "video_id": "oq62Hmf6VCU",
@@ -191,6 +191,18 @@
       "thumbnail": "https://img.youtube.com/vi/igB_b6xVzWI/mqdefault.jpg",
       "partner_handle": "hakuikoyori",
       "partner_name": "Koyori ch. 博衣こより - holoX -",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "WrdbAriAPps",
+      "title": "【公式凸待ち】同時視聴!ARスタジオ見守り配信【#年末年始はホロライブと】",
+      "published_at": "20261222",
+      "url": "https://youtu.be/WrdbAriAPps",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/WrdbAriAPps/mqdefault.jpg",
+      "partner_handle": "hololive",
+      "partner_name": "hololive ホロライブ - VTuber Group",
       "sub_entries": [],
       "paired_self": null
     },

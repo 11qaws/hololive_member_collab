@@ -1,6 +1,6 @@
 {
   "target": "yuzuki_choco",
-  "count": 1103,
+  "count": 1105,
   "appearances": [
     {
       "video_id": "QpYSkEMJeTM",
@@ -12132,6 +12132,28 @@
       "published_at": "20261230",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/CzvwIH12cxM",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "F9BPPhEQ1h4",
+      "title": "【#ホロARKママ友】りべんじ🔥最強生物リーパーキングをみんなで産んでテイムする【ホロライブ/桐生ココ/白銀ノエル/癒月ちょこ/アキロゼ/天音かなた/角巻わため/兎田ぺこら/ロボ子さん/さくらみこ】",
+      "channel_handle": "sakuramiko",
+      "channel_name": "Miko Ch. さくらみこ",
+      "published_at": "20200510",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/F9BPPhEQ1h4",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "8DEJR6RjvYM",
+      "title": "【#ホロライブスプラ大会】初心者3人で団結して勝ちにいくよ！！【アキロゼ/Vtuber】",
+      "channel_handle": "akirose",
+      "channel_name": "アキロゼCh。Vtuber/ホロライブ所属",
+      "published_at": "20191219",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/8DEJR6RjvYM",
       "status": "unreviewed",
       "note": null
     }
