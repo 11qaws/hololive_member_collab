@@ -1,6 +1,6 @@
 {
   "target": "holoen_erbloodflame",
-  "count": 631,
+  "count": 632,
   "appearances": [
     {
       "video_id": "TYkOI8OwCPY",
@@ -6940,6 +6940,17 @@
       "published_at": "20261116",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/1hEmuJOxNTI",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "ASfYHVhgxv0",
+      "title": "Story time! #prank #fyp #hololive",
+      "channel_handle": "hololiveenglish",
+      "channel_name": "hololive English",
+      "published_at": "20270102",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/ASfYHVhgxv0",
       "status": "unreviewed",
       "note": null
     }

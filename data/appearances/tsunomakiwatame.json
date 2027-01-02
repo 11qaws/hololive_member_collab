@@ -1,6 +1,6 @@
 {
   "target": "tsunomakiwatame",
-  "count": 1922,
+  "count": 1923,
   "appearances": [
     {
       "video_id": "C58svASFnvI",
@@ -21141,6 +21141,17 @@
       "published_at": "20261116",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/1hEmuJOxNTI",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "coeWztk4Z20",
+      "title": "【占い凸待ち】タロット占いで2027年の運勢を占う!【ホロライブ/大神ミオ】",
+      "channel_handle": "ookamimio",
+      "channel_name": "Mio Channel 大神ミオ",
+      "published_at": "20261231",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/coeWztk4Z20",
       "status": "unreviewed",
       "note": null
     }

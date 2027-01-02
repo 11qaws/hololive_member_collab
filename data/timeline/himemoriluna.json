@@ -1,6 +1,6 @@
 {
   "target": "himemoriluna",
-  "count": 3587,
+  "count": 3588,
   "entries": [
     {
       "video_id": "QhiKqajK5OI",
@@ -23,6 +23,18 @@
       "thumbnail": "https://img.youtube.com/vi/nHXh0p-xEQd/mqdefault.jpg",
       "partner_handle": "hololive",
       "partner_name": "hololive ホロライブ - VTuber Group",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "REPCVp-mQpY",
+      "title": "【 かまいたちの夜 特別篇 】こんや、12じ、だれかがしぬ『かまいたちの夜』に挑むのら!!!#2【姫森ルーナ/ホロライブ】",
+      "published_at": "20270101",
+      "url": "https://youtu.be/REPCVp-mQpY",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/REPCVp-mQpY/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
       "sub_entries": [],
       "paired_self": null
     },

@@ -1,6 +1,6 @@
 {
   "target": "hoshimachisuisei",
-  "count": 1537,
+  "count": 1538,
   "appearances": [
     {
       "video_id": "2qwcnPaszhA",
@@ -16906,6 +16906,17 @@
       "published_at": "20191219",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/8DEJR6RjvYM",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "XL8gO3O8uLQ",
+      "title": "新春🌸ホロライブアソビ大全最強最弱王決定戦🎍【#ホロアソビ大全最強最弱王】",
+      "channel_handle": "sakuramiko",
+      "channel_name": "Miko Ch. さくらみこ",
+      "published_at": "20261231",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/XL8gO3O8uLQ",
       "status": "unreviewed",
       "note": null
     }

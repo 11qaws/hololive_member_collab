@@ -1,6 +1,6 @@
 {
   "target": "hololiveenglish",
-  "count": 11,
+  "count": 12,
   "appearances": [
     {
       "video_id": "CYce1mozNRo",
@@ -120,6 +120,17 @@
       "published_at": "20261217",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/3tPRkiaIrXQ",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "oy9ThoZWmBs",
+      "title": "【ACE COMBAT 8: WINGS OF THEVE】WE FLY",
+      "channel_handle": "irys",
+      "channel_name": "IRyS Ch. hololive",
+      "published_at": "20270102",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/oy9ThoZWmBs",
       "status": "unreviewed",
       "note": null
     }

@@ -1,6 +1,6 @@
 {
   "target": "kobokanaeru",
-  "count": 885,
+  "count": 887,
   "appearances": [
     {
       "video_id": "B8vLpzLFK-Q",
@@ -9734,6 +9734,28 @@
       "published_at": "20261116",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/1hEmuJOxNTI",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "-Nb5-nY41qw",
+      "title": "【Dumb Ways to Build】oh no oh no",
+      "channel_handle": "kaelakovalskia",
+      "channel_name": "Kaela Kovalskia Ch. hololive",
+      "published_at": "20270101",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/-Nb5-nY41qw",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "az_vL8VCvtg",
+      "title": "【hololive Dreams | #ホロドリ #holodori】hololive Dreaming! With Kobocil【hololive holoro | Anya】",
+      "channel_handle": "aniamelfissa",
+      "channel_name": "Anya Melfissa Ch. hololive",
+      "published_at": "20270101",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/az_vL8VCvtg",
       "status": "unreviewed",
       "note": null
     }

@@ -1,6 +1,6 @@
 {
   "target": "nakiri_ayame",
-  "count": 1000,
+  "count": 1001,
   "appearances": [
     {
       "video_id": "Z1_nnb7LxYs",
@@ -10999,6 +10999,17 @@
       "published_at": "20191219",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/8DEJR6RjvYM",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "_25H3g6kCTg",
+      "title": "【爆買い!】あやめちゃんとトワ様と、アットコスメ貸切してお気に入りアイテムを購入🛍【ルイ姉、今日なにする?】#12",
+      "channel_handle": "takanelui",
+      "channel_name": "Lui ch. 鷹嶺ルイ - holoX -",
+      "published_at": "20270101",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/_25H3g6kCTg",
       "status": "unreviewed",
       "note": null
     }

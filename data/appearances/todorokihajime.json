@@ -1,6 +1,6 @@
 {
   "target": "todorokihajime",
-  "count": 1392,
+  "count": 1395,
   "appearances": [
     {
       "video_id": "gxCeSioT-W8",
@@ -15311,6 +15311,39 @@
       "published_at": "20261231",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/AAguqWr4twQ",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "XL8gO3O8uLQ",
+      "title": "新春🌸ホロライブアソビ大全最強最弱王決定戦🎍【#ホロアソビ大全最強最弱王】",
+      "channel_handle": "sakuramiko",
+      "channel_name": "Miko Ch. さくらみこ",
+      "published_at": "20261231",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/XL8gO3O8uLQ",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "T89J_Eocmms",
+      "title": "#ReGLOSS_ARLIVE で初披露した Worth it ✨ アーカイブでぜひご覧ください👀 #ReGLOSS #儒烏風亭らでん #轟はじめ #VTuber #Shorts",
+      "channel_handle": "hololivedev_is",
+      "channel_name": "hololive ReGLOSS",
+      "published_at": "20270101",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/T89J_Eocmms",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "coeWztk4Z20",
+      "title": "【占い凸待ち】タロット占いで2027年の運勢を占う!【ホロライブ/大神ミオ】",
+      "channel_handle": "ookamimio",
+      "channel_name": "Mio Channel 大神ミオ",
+      "published_at": "20261231",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/coeWztk4Z20",
       "status": "unreviewed",
       "note": null
     }

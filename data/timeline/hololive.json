@@ -1,7 +1,19 @@
 {
   "target": "hololive",
-  "count": 2942,
+  "count": 2943,
   "entries": [
+    {
+      "video_id": "5JIPtF68_VU",
+      "title": "【アニメ】ひつじの快進撃はっじまるよ~!",
+      "published_at": "20270102",
+      "url": "https://youtu.be/5JIPtF68_VU",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/5JIPtF68_VU/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
+      "sub_entries": [],
+      "paired_self": null
+    },
     {
       "video_id": "7hx5RitgAKY",
       "title": "【今なら回せる!?】ホロライブ開運待ち受けガチャ #hololive #激無限鳥居テラMAX",
@@ -244,7 +256,7 @@
     },
     {
       "video_id": "8LIivYJT5X4",
-      "title": "【重大発表あり!】2027年、羊が何かを企んでいる……!?🐏🎍【角巻わため/ホロライブ】",
+      "title": "【重大発表】2027年は未年!「超ドドド級羊祭!」始動!!🐏【角巻わため/ホロライブ】",
       "published_at": "20261221",
       "url": "https://youtu.be/8LIivYJT5X4",
       "entry_type": "stream",

@@ -1,6 +1,6 @@
 {
   "target": "airaniiofifteen",
-  "count": 1200,
+  "count": 1201,
   "appearances": [
     {
       "video_id": "1YmpbSWWDaI",
@@ -13199,6 +13199,17 @@
       "published_at": "20261230",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/A4XSvChobrM",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "hudPUnF2i8w",
+      "title": "【hololive Dreams】We're back with IoRisu holodori ~!!!【#holodori #ホロドリ】",
+      "channel_handle": "ayunda_risu",
+      "channel_name": "Ayunda Risu Ch. hololive",
+      "published_at": "20270101",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/hudPUnF2i8w",
       "status": "unreviewed",
       "note": null
     }

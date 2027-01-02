@@ -1,6 +1,6 @@
 {
   "target": "rindo_chihaya",
-  "count": 1576,
+  "count": 1578,
   "appearances": [
     {
       "video_id": "Mj0dkQj0AHU",
@@ -17335,6 +17335,28 @@
       "published_at": "20261231",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/L67RXEGsRnw",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "esQ01EHngts",
+      "title": "【お年玉あり!?】巨大だるま落とし&福笑いで初笑いするぞぉぉぉ!!!🎍【#FG新春スペシャル】",
+      "channel_handle": "dev_is_flowglow",
+      "channel_name": "hololive FLOW GLOW",
+      "published_at": "20261230",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/esQ01EHngts",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "XL8gO3O8uLQ",
+      "title": "新春🌸ホロライブアソビ大全最強最弱王決定戦🎍【#ホロアソビ大全最強最弱王】",
+      "channel_handle": "sakuramiko",
+      "channel_name": "Miko Ch. さくらみこ",
+      "published_at": "20261231",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/XL8gO3O8uLQ",
       "status": "unreviewed",
       "note": null
     }

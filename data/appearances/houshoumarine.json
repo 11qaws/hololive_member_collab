@@ -1,6 +1,6 @@
 {
   "target": "houshoumarine",
-  "count": 1751,
+  "count": 1752,
   "appearances": [
     {
       "video_id": "o2FPFGroPQQ",
@@ -19260,6 +19260,17 @@
       "published_at": "20191219",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/8DEJR6RjvYM",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "y9uD5dn_twY",
+      "title": "どんな未来が こちらを覗いてるかな #hololive #shorts #兎田ぺこら #宝鐘マリン #綺々羅々ヴィヴィ",
+      "channel_handle": "usadapekora",
+      "channel_name": "Pekora Ch. 兎田ぺこら",
+      "published_at": "20270101",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/y9uD5dn_twY",
       "status": "unreviewed",
       "note": null
     }

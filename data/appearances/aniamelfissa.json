@@ -1,6 +1,6 @@
 {
   "target": "aniamelfissa",
-  "count": 1595,
+  "count": 1600,
   "appearances": [
     {
       "video_id": "BADL5x3Ftzc",
@@ -17544,6 +17544,61 @@
       "published_at": "20261222",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/WrdbAriAPps",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "-Nb5-nY41qw",
+      "title": "【Dumb Ways to Build】oh no oh no",
+      "channel_handle": "kaelakovalskia",
+      "channel_name": "Kaela Kovalskia Ch. hololive",
+      "published_at": "20270101",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/-Nb5-nY41qw",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "XL8gO3O8uLQ",
+      "title": "新春🌸ホロライブアソビ大全最強最弱王決定戦🎍【#ホロアソビ大全最強最弱王】",
+      "channel_handle": "sakuramiko",
+      "channel_name": "Miko Ch. さくらみこ",
+      "published_at": "20261231",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/XL8gO3O8uLQ",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "38xD29afxvU",
+      "title": "【hololive Dreams】OMET vs VIEWERS: 10 accumulated WINS to end the stream 😎👍【#holodori】",
+      "channel_handle": "kaelakovalskia",
+      "channel_name": "Kaela Kovalskia Ch. hololive",
+      "published_at": "20270101",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/38xD29afxvU",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "ABjeuVxE-bM",
+      "title": "【hololive Dreams】daily holodori #holodori #ホロドリ",
+      "channel_handle": "kobokanaeru",
+      "channel_name": "Kobo Kanaeru Ch. hololive",
+      "published_at": "20270101",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/ABjeuVxE-bM",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "coeWztk4Z20",
+      "title": "【占い凸待ち】タロット占いで2027年の運勢を占う!【ホロライブ/大神ミオ】",
+      "channel_handle": "ookamimio",
+      "channel_name": "Mio Channel 大神ミオ",
+      "published_at": "20261231",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/coeWztk4Z20",
       "status": "unreviewed",
       "note": null
     }

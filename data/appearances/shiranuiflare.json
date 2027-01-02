@@ -1,6 +1,6 @@
 {
   "target": "shiranuiflare",
-  "count": 1651,
+  "count": 1652,
   "appearances": [
     {
       "video_id": "BADL5x3Ftzc",
@@ -18160,6 +18160,17 @@
       "published_at": "20261230",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/B6Bj8l1mpd0",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "Jf49icMNYXE",
+      "title": "【 R.E.P.O. 】2027年!!R.E.P.O.初めです!!!【角巻わため/ホロライブ4期生】",
+      "channel_handle": "tsunomakiwatame",
+      "channel_name": "Watame Ch. 角巻わため",
+      "published_at": "20270102",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/Jf49icMNYXE",
       "status": "unreviewed",
       "note": null
     }

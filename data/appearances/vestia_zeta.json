@@ -1,6 +1,6 @@
 {
   "target": "vestia_zeta",
-  "count": 1148,
+  "count": 1149,
   "appearances": [
     {
       "video_id": "rY7cYZcQd8c",
@@ -12627,6 +12627,17 @@
       "published_at": "20261222",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/WrdbAriAPps",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "XL8gO3O8uLQ",
+      "title": "新春🌸ホロライブアソビ大全最強最弱王決定戦🎍【#ホロアソビ大全最強最弱王】",
+      "channel_handle": "sakuramiko",
+      "channel_name": "Miko Ch. さくらみこ",
+      "published_at": "20261231",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/XL8gO3O8uLQ",
       "status": "unreviewed",
       "note": null
     }

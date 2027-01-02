@@ -1,6 +1,6 @@
 {
   "target": "shirakamifubuki",
-  "count": 3648,
+  "count": 3650,
   "appearances": [
     {
       "video_id": "wICLEm3Og28",
@@ -40127,6 +40127,28 @@
       "published_at": "20191219",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/8DEJR6RjvYM",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "YW6_uHLgz0k",
+      "title": "角巻わため新曲『わためのドドド☆パーリナイ』ホロメン全員出演MV公開中🎉みんなの好きなシーンはどこかな?✨#shorts",
+      "channel_handle": "tsunomakiwatame",
+      "channel_name": "Watame Ch. 角巻わため",
+      "published_at": "20270102",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/YW6_uHLgz0k",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "q8D8CRtB38s",
+      "title": "わためのドドド☆パーリナイ/角巻わため【original】",
+      "channel_handle": "tsunomakiwatame",
+      "channel_name": "Watame Ch. 角巻わため",
+      "published_at": "20270101",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/q8D8CRtB38s",
       "status": "unreviewed",
       "note": null
     }

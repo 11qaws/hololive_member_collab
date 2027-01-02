@@ -1,6 +1,6 @@
 {
   "target": "ourokronii",
-  "count": 1128,
+  "count": 1129,
   "appearances": [
     {
       "video_id": "u5ice9Ud8Rk",
@@ -12407,6 +12407,17 @@
       "published_at": "20211102",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/T1gWEXGWRNs",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "ASfYHVhgxv0",
+      "title": "Story time! #prank #fyp #hololive",
+      "channel_handle": "hololiveenglish",
+      "channel_name": "hololive English",
+      "published_at": "20270102",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/ASfYHVhgxv0",
       "status": "unreviewed",
       "note": null
     }

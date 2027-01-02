@@ -1,6 +1,6 @@
 {
   "target": "omarupolka",
-  "count": 2058,
+  "count": 2061,
   "appearances": [
     {
       "video_id": "aVnsgjemlxz",
@@ -22637,6 +22637,39 @@
       "published_at": "20261222",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/WrdbAriAPps",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "Jf49icMNYXE",
+      "title": "【 R.E.P.O. 】2027年!!R.E.P.O.初めです!!!【角巻わため/ホロライブ4期生】",
+      "channel_handle": "tsunomakiwatame",
+      "channel_name": "Watame Ch. 角巻わため",
+      "published_at": "20270102",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/Jf49icMNYXE",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "GzGJ1Qc3CaI",
+      "title": "【 #ホロREPO 】あけましておめでとうございますホロフルパREPOｯ【常闇トワ視点/ホロライブ】",
+      "channel_handle": "tokoyamitowa",
+      "channel_name": "Towa Ch. 常闇トワ",
+      "published_at": "20270102",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/GzGJ1Qc3CaI",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "XL8gO3O8uLQ",
+      "title": "新春🌸ホロライブアソビ大全最強最弱王決定戦🎍【#ホロアソビ大全最強最弱王】",
+      "channel_handle": "sakuramiko",
+      "channel_name": "Miko Ch. さくらみこ",
+      "published_at": "20261231",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/XL8gO3O8uLQ",
       "status": "unreviewed",
       "note": null
     }

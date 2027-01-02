@@ -1,6 +1,6 @@
 {
   "target": "kikirara_vivi",
-  "count": 1474,
+  "count": 1478,
   "appearances": [
     {
       "video_id": "Mj0dkQj0AHU",
@@ -16213,6 +16213,50 @@
       "published_at": "20261222",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/WrdbAriAPps",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "esQ01EHngts",
+      "title": "【お年玉あり!?】巨大だるま落とし&福笑いで初笑いするぞぉぉぉ!!!🎍【#FG新春スペシャル】",
+      "channel_handle": "dev_is_flowglow",
+      "channel_name": "hololive FLOW GLOW",
+      "published_at": "20261230",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/esQ01EHngts",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "XL8gO3O8uLQ",
+      "title": "新春🌸ホロライブアソビ大全最強最弱王決定戦🎍【#ホロアソビ大全最強最弱王】",
+      "channel_handle": "sakuramiko",
+      "channel_name": "Miko Ch. さくらみこ",
+      "published_at": "20261231",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/XL8gO3O8uLQ",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "y9uD5dn_twY",
+      "title": "どんな未来が こちらを覗いてるかな #hololive #shorts #兎田ぺこら #宝鐘マリン #綺々羅々ヴィヴィ",
+      "channel_handle": "usadapekora",
+      "channel_name": "Pekora Ch. 兎田ぺこら",
+      "published_at": "20270101",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/y9uD5dn_twY",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "coeWztk4Z20",
+      "title": "【占い凸待ち】タロット占いで2027年の運勢を占う!【ホロライブ/大神ミオ】",
+      "channel_handle": "ookamimio",
+      "channel_name": "Mio Channel 大神ミオ",
+      "published_at": "20261231",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/coeWztk4Z20",
       "status": "unreviewed",
       "note": null
     }

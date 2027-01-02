@@ -1,7 +1,31 @@
 {
   "target": "hololiveenglish",
-  "count": 816,
+  "count": 818,
   "entries": [
+    {
+      "video_id": "ASfYHVhgxv0",
+      "title": "Story time! #prank #fyp #hololive",
+      "published_at": "20270102",
+      "url": "https://youtu.be/ASfYHVhgxv0",
+      "entry_type": "stream",
+      "thumbnail": "https://img.youtube.com/vi/ASfYHVhgxv0/mqdefault.jpg",
+      "partner_handle": "",
+      "partner_name": "",
+      "sub_entries": [],
+      "paired_self": null
+    },
+    {
+      "video_id": "oy9ThoZWmBs",
+      "title": "【ACE COMBAT 8: WINGS OF THEVE】WE FLY",
+      "published_at": "20270102",
+      "url": "https://youtu.be/oy9ThoZWmBs",
+      "entry_type": "collab",
+      "thumbnail": "https://img.youtube.com/vi/oy9ThoZWmBs/mqdefault.jpg",
+      "partner_handle": "irys",
+      "partner_name": "IRyS Ch. hololive",
+      "sub_entries": [],
+      "paired_self": null
+    },
     {
       "video_id": "GFmgM2bMUrk",
       "title": "We see the aura✨✨😎💯🔥#aura #aurafarming #train #fail #hololive",

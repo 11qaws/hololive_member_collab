@@ -1,6 +1,6 @@
 {
   "target": "ayunda_risu",
-  "count": 1169,
+  "count": 1171,
   "appearances": [
     {
       "video_id": "1YmpbSWWDaI",
@@ -12858,6 +12858,28 @@
       "published_at": "20261230",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/vfUWda-c6Fc",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "5So9cjW5N0Y",
+      "title": "【#holodori 】ADA TIPIIIIII with @ayundarisu 【 iofi / hololive】",
+      "channel_handle": "airaniiofifteen",
+      "channel_name": "Airani Iofifteen Channel hololive",
+      "published_at": "20270102",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/5So9cjW5N0Y",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "lfqCOXXvVLg",
+      "title": "【#holodori 】Practice with @ayundarisu 【 iofi / hololive】",
+      "channel_handle": "airaniiofifteen",
+      "channel_name": "Airani Iofifteen Channel hololive",
+      "published_at": "20270101",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/lfqCOXXvVLg",
       "status": "unreviewed",
       "note": null
     }

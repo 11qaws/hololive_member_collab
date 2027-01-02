@@ -1,6 +1,6 @@
 {
   "target": "pavoliareine",
-  "count": 1061,
+  "count": 1062,
   "appearances": [
     {
       "video_id": "XqtmxbIUVAs",
@@ -11670,6 +11670,17 @@
       "published_at": "20261231",
       "detection_method": "holodex_collab",
       "url": "https://youtu.be/gOk5BRo6nrw",
+      "status": "unreviewed",
+      "note": null
+    },
+    {
+      "video_id": "XL8gO3O8uLQ",
+      "title": "新春🌸ホロライブアソビ大全最強最弱王決定戦🎍【#ホロアソビ大全最強最弱王】",
+      "channel_handle": "sakuramiko",
+      "channel_name": "Miko Ch. さくらみこ",
+      "published_at": "20261231",
+      "detection_method": "holodex_collab",
+      "url": "https://youtu.be/XL8gO3O8uLQ",
       "status": "unreviewed",
       "note": null
     }
